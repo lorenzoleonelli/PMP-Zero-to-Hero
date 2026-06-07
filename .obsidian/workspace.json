@@ -94,7 +94,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +103,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Riferimenti a README"
+              "title": "Riferimenti"
             }
           },
           {
@@ -113,12 +112,11 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Collegamenti in uscita da README"
+              "title": "Collegamenti in uscita"
             }
           },
           {
@@ -156,13 +154,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "Senza nome.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Struttura di README"
+              "title": "Struttura di Senza nome"
             }
           }
         ]
@@ -184,10 +182,11 @@
       "github-sync:Sync with Remote": false
     }
   },
-  "active": "160a7d6420932d5f",
+  "active": "1fb89be0d111002e",
   "lastOpenFiles": [
-    "DOMAIN1_ PEOPLE/Task1_ Develop a common vision.md",
-    "DOMAIN1_ PEOPLE/Task2_ Manage conflicts.md",
-    "README.md"
+    "README.md",
+    "Senza nome.md",
+    "DOMAIN1 - PEOPLE/Task1_ Develop a common vision.md",
+    "DOMAIN1 - PEOPLE/Task2_ Manage conflicts.md"
   ]
 }
