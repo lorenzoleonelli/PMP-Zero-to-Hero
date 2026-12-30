@@ -22,7 +22,7 @@ choose2 Which two actions best protect compliance with the grant conditions? Cho
 The grant ends in two months and the platform will continue. What should be settled now?
 + Who operates and pays for it, with handover of knowledge and access
 - Which developer keeps the passwords personally
-- Whether to delete the documentation
+- Whether to delete the documentation to save on storage
 - Nothing until the grant has ended
 = Transition and running costs must be owned before the funding stops.
 
@@ -65,7 +65,7 @@ The users of a product are busy clinicians who cannot attend two-hour reviews. W
 + Arrange short sessions and observation that fit their work
 - Proceed without their feedback
 - Require attendance through their director
-- Use the developers as substitute users
+- Use the developers as substitute users for the rest of the project
 = Engagement should fit the stakeholder.
 
 @@ 2.6 P
@@ -104,7 +104,7 @@ Which practice most directly finds integration faults early?
 Two organizations run a joint project, each with its own approval rules. What should be established first?
 + An agreed governance arrangement stating who decides what and which rules apply
 - A single team chat
-- The colour of reports
+- The colour of reports and layout of the monthly status reports for both
 - Separate plans with no shared authority
 = Joint work needs agreed authority before decisions arise.
 
@@ -152,7 +152,7 @@ A sponsor asks for work to start at once and planning to follow later. What shou
 A rumour says the project will close two offices. It is untrue. What should the project manager do?
 + With the sponsor, state the facts promptly through trusted channels and invite questions
 - Ignore it
-- Forbid discussion
+- Forbid discussion until the decision about the offices is formally made
 - Confirm it to appear open
 = Silence lets rumours grow. Accurate, timely communication answers them.
 
@@ -213,7 +213,7 @@ Which document best shows that every requirement is covered by a test?
 + Requirements traceability matrix
 - Stakeholder register
 - Network diagram
-- Resource calendar
+- Resource calendar list
 = Traceability links each need to its delivery and verification.
 
 @@ 3.2 P
@@ -236,7 +236,7 @@ Two groups of users want opposite things, and both are important. What should th
 A project is cancelled halfway. What should the project manager do?
 + Carry out closure: record the state of work, settle contracts, capture lessons and release people
 - Walk away
-- Continue quietly
+- Continue quietly and release the budget when someone finally asks for it
 - Destroy the records and release the team immediately to other work
 = Cancelled projects are closed properly.
 
@@ -252,7 +252,7 @@ A company with a strict command culture asks a new team to work in an agile way.
 A product owner and developers argue repeatedly over whether work is finished. What would best prevent this?
 + An agreed definition of done and acceptance criteria
 - A second product owner
-- Longer sprints
+- Longer sprints for the team
 - Fewer reviews
 = Shared criteria replace opinion.
 
@@ -353,7 +353,7 @@ During a release planning session, the team cannot agree what the release is for
 @@ 3.4 P
 An issue has been open for two months with no progress. What is most likely missing?
 + A named owner with an action and a date
-- A longer description
+- A longer description of the issue
 - A second issue log
 - A higher number in the register
 = Items without ownership age.
@@ -362,7 +362,7 @@ An issue has been open for two months with no progress. What is most likely miss
 Status colours are chosen by each lead's opinion, and reports are green until late failures. What should the project manager do?
 + Define colour rules based on forecasts and evidence
 - Ban red status
-- Report only once a quarter
+- Report only once a quarter so that leads have time to fix problems
 - Let the sponsor choose the colours
 = Written rules make status checkable.
 
@@ -393,7 +393,7 @@ A team finds an opportunity to reuse a tested component that would save two spri
 @@ 2.1 H
 An integrated review finds that no plan includes data migration. What should the project manager do?
 + Add it with an owner, estimate and dependencies, using change control if baselines are affected
-- Assume operations will do it
+- Assume operations will do it as part of running the new system after go-live
 - Put it in the closure checklist so that it is not forgotten at the end
 - Leave it until go-live
 = A gap needs an owner and a place in the plan.
@@ -410,7 +410,7 @@ A sponsor bypasses the product owner and asks developers to change priorities. W
 A technology used by the product will lose security support next year. What should the project manager do?
 + Assess the impact and plan replacement through the backlog or change control as appropriate
 - Wait until support ends
-- Remove all security testing
+- Remove all security testing so that the dependency on support no longer matters
 - Tell users it is no longer a concern
 = A dated external change calls for planned action.
 
@@ -494,5 +494,5 @@ Two parts of a hybrid project report progress in different ways, and the sponsor
 + Create one view built on shared milestones and outcomes, fed by each team's own measures
 - Force both teams to use story points
 - Send the sponsor both sets of raw data
-- Report only the part that is on track
+- Report only the part that is on track and describe the other part once it has recovered
 = Integration gives one honest picture without distorting how each team works.

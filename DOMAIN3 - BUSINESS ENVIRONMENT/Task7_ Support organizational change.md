@@ -389,7 +389,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 4.** A new sponsor takes over. What should the project manager do **first**?
 
-- A. Continue without contact.
+- A. Continue without contact until it ends.
 - B. Meet them to brief on the case, status and decisions, and understand their priorities.
 - C. Stop the project.
 - D. Change the scope to guess their wishes.
@@ -452,7 +452,7 @@ What should be done for Sales?
 - A. Share of notes entered electronically and use of paper workarounds
 - B. Number of memos
 - C. Length of the project plan
-- D. Cost of the servers
+- D. Cost of the servers needed to run it
 
 **Question 12. (Choose two.)** Which are Kotter steps?
 
@@ -466,7 +466,7 @@ What should be done for Sales?
 
 - A. Nothing
 - B. A request for more memos explaining the reasons
-- C. A larger logo
+- C. A larger logo on the slides
 - D. The risk of change saturation, with options to sequence work
 
 **Question 14.** Rumours suggest job cuts. The decision is not yet made. What is **best**?

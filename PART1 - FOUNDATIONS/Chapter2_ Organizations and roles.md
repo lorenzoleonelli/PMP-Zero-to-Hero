@@ -194,7 +194,7 @@ Whatever the structure, four values from PMI's Code of Ethics and Professional C
 **Question 8.** Which is a common weakness of a matrix?
 
 - A. Competing priorities from two managers
-- B. No specialists at all
+- B. No specialists at all in the team
 - C. No projects possible
 - D. No need to communicate
 

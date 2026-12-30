@@ -457,7 +457,7 @@ Choose one answer unless the question says otherwise.
 **Question 4.** A steering committee complains that reports are long and decisions are unclear. What should the project manager do **first**?
 
 - A. Send reports more often.
-- B. Add a detailed appendix.
+- B. Add a detailed appendix so that nothing is left out.
 - C. Replace reports with a dashboard immediately.
 - D. Ask what decisions members need to make and redesign the report around them.
 
@@ -466,7 +466,7 @@ Choose one answer unless the question says otherwise.
 - A. The colour scheme
 - B. The length of the meeting and how many people attended it
 - C. Whether people feel able to report problems, and the objective criteria for status
-- D. The milestone's name
+- D. The milestone's name and how it was numbered in the plan
 
 **Question 6 (graphic-based).**
 
@@ -524,12 +524,12 @@ What is the best change?
 - A. A burnup chart showing completed work and total scope
 - B. A network diagram
 - C. An organization chart with names
-- D. A fishbone diagram
+- D. A fishbone diagram of causes
 
 **Question 12.** A cumulative flow diagram shows the "in testing" band widening steadily. What does it suggest?
 
 - A. Testing is ahead of demand.
-- B. Scope has been removed.
+- B. Scope has been removed from the plan.
 - C. Work is accumulating in testing, a likely bottleneck.
 - D. The team has finished.
 

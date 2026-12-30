@@ -92,7 +92,7 @@
 
 **Question 72.** An early release is used by very few of the intended users. What should happen before building the next increment?
 
-- A. Build the next increment as planned
+- A. Build the next increment as planned so that the plan is kept
 - B. Add more features to attract users
 - C. Find out why and reorder the backlog on what is learned
 - D. Declare success because it was released
@@ -212,7 +212,7 @@
 **Question 88.** A city buys vehicles from one supplier and charging equipment from another. Neither contract mentions compatibility, and they do not work together. What should the project manager do first?
 
 - A. Ask users to manage without charging
-- B. Terminate both contracts
+- B. Terminate both contracts and start the procurement process again from the beginning
 - C. Bring both suppliers together with the technical facts to find the cause
 - D. Withhold all payments
 
@@ -260,7 +260,7 @@
 
 **Question 95.** A works council must be consulted before a system that records staff activity is introduced. What should the project manager do?
 
-- A. Describe the system as something else
+- A. Describe the system as something else so that consultation is not triggered
 - B. Inform it after go-live
 - C. Involve it early and plan the consultation time into the schedule
 - D. Leave it to the developers to mention
@@ -290,7 +290,7 @@
 
 - A. Build the reports secretly before the demonstration
 - B. Review the agreed scope with the client and understand the need behind the expectation
-- C. Tell the client they cannot read
+- C. Tell the client they cannot read that the signed requirements settle the matter
 - D. Cancel the demonstration
 
 ### Case set (questions 100 to 103)
@@ -315,7 +315,7 @@
 
 - A. Involve staff in trials, explain what changes for them and provide support at go-live
 - B. Email a technical manual
-- C. Promise that nothing will change
+- C. Promise that nothing will change for the branches, whatever the new system does
 - D. Delay all communication until the system is ready
 
 **Question 103.** The first stage of hardware arrives with a fault that could also affect later stages. What should the project manager do?
@@ -364,14 +364,14 @@
 
 - A. Over cost and behind schedule
 - B. Under cost and ahead of schedule
-- C. Over cost and ahead of schedule
+- C. Over cost and ahead of schedule on the work planned
 - D. Under cost for the work done and behind schedule
 
 **Question 110.** A sponsor asks the project manager to start operating before a required permit is issued. What is the best response?
 
 - A. Start quietly
 - B. Explain the obligation and consequences, offer lawful options and escalate if pressed
-- C. Backdate the permit request
+- C. Backdate the permit request so that the start appears to have been authorized
 - D. Refuse and stop all communication
 
 **Question 111.** An information board has not been updated for two weeks and stakeholders now ask developers for status. What should the team do?
@@ -404,7 +404,7 @@
 
 **Question 115.** A key tester is shared between the project and daily operations, and project testing keeps slipping. What is the best action?
 
-- A. Tell the tester to choose
+- A. Tell the tester to choose which of the two has the stronger claim
 - B. Agree a visible allocation and priority with the operations manager
 - C. Skip testing
 - D. Escalate the tester's performance to the line manager
@@ -413,7 +413,7 @@
 
 - A. Delete them
 - B. Keep them for the next project personally
-- C. Archive the notes unread
+- C. Archive the notes unread with the project files so that they stay available
 - D. Gather them, turn the useful ones into updates of shared assets and name owners
 
 **Question 117.** A team's velocity counts stories that are coded but not tested. Releases keep slipping. What should change?
@@ -433,7 +433,7 @@
 **Question 119.** Team members avoid disagreement and accept the first idea offered, then criticize it later in private. What should the Scrum Master do?
 
 - A. Build safety and use methods that invite differing views before deciding
-- B. Forbid private conversations
+- B. Forbid private conversations and require concerns to go through the Scrum Master
 - C. Make all decisions personally to keep planning short
 - D. Praise the harmony
 

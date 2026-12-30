@@ -422,7 +422,7 @@ Choose one answer unless the question says otherwise.
 **Question 4.** In an agile team, two members disagree openly about a technical design during a stand-up. The tone is respectful. What should the leader do?
 
 - A. Make the technical decision to keep the meeting short.
-- B. Stop the discussion and forbid design debates.
+- B. Stop the discussion and forbid design debates for now.
 - C. Report the disagreement to the product owner.
 - D. Suggest they continue after the stand-up and let them work it through.
 
@@ -484,7 +484,7 @@ What should happen in week 5?
 **Question 11.** Two leads have agreed to "split the difference" on testing time, but both remain unhappy and the dispute returns. What should the project manager do?
 
 - A. Explore what each lead is trying to protect and look for options that serve both.
-- B. Insist the compromise stands.
+- B. Insist the compromise stands whatever the objections.
 - C. Average the dates again.
 - D. Remove one lead from the decision.
 

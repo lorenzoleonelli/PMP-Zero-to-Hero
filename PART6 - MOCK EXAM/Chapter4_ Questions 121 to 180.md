@@ -75,13 +75,13 @@
 **Question 130.** The users of a product are busy clinicians who cannot attend two-hour reviews. What should the project manager do?
 
 - A. Proceed without their feedback
-- B. Use the developers as substitute users
+- B. Use the developers as substitute users for the rest of the project
 - C. Require attendance through their director
 - D. Arrange short sessions and observation that fit their work
 
 **Question 131.** Status colours are chosen by each lead's opinion, and reports are green until late failures. What should the project manager do?
 
-- A. Report only once a quarter
+- A. Report only once a quarter so that leads have time to fix problems
 - B. Let the sponsor choose the colours
 - C. Define colour rules based on forecasts and evidence
 - D. Ban red status
@@ -90,7 +90,7 @@
 
 - A. Assess the impact and plan replacement through the backlog or change control as appropriate
 - B. Wait until support ends
-- C. Remove all security testing
+- C. Remove all security testing so that the dependency on support no longer matters
 - D. Tell users it is no longer a concern
 
 **Question 133.** A cumulative flow diagram gives the figures below. Where is the constraint?
@@ -123,14 +123,14 @@
 
 - A. Requirements traceability matrix
 - B. Network diagram
-- C. Resource calendar
+- C. Resource calendar list
 - D. Stakeholder register
 
 **Question 137.** Two organizations run a joint project, each with its own approval rules. What should be established first?
 
 - A. Separate plans with no shared authority
 - B. A single team chat
-- C. The colour of reports
+- C. The colour of reports and layout of the monthly status reports for both
 - D. An agreed governance arrangement stating who decides what and which rules apply
 
 **Question 138.** Scope is uncertain and the buyer wants to limit exposure while working in increments. Which arrangement fits best?
@@ -201,11 +201,11 @@
 - A. Walk away
 - B. Carry out closure: record the state of work, settle contracts, capture lessons and release people
 - C. Destroy the records and release the team immediately to other work
-- D. Continue quietly
+- D. Continue quietly and release the budget when someone finally asks for it
 
 **Question 147.** A product owner and developers argue repeatedly over whether work is finished. What would best prevent this?
 
-- A. Longer sprints
+- A. Longer sprints for the team
 - B. A second product owner
 - C. An agreed definition of done and acceptance criteria
 - D. Fewer reviews
@@ -236,7 +236,7 @@
 - A. Put it in the closure checklist so that it is not forgotten at the end
 - B. Add it with an owner, estimate and dependencies, using change control if baselines are affected
 - C. Leave it until go-live
-- D. Assume operations will do it
+- D. Assume operations will do it as part of running the new system after go-live
 
 **Question 152.** Users find the same kind of error in several increments. What should the team do?
 
@@ -285,7 +285,7 @@
 
 **Question 158.** Two parts of a hybrid project report progress in different ways, and the sponsor cannot tell whether the whole is on track. What should the project manager do?
 
-- A. Report only the part that is on track
+- A. Report only the part that is on track and describe the other part once it has recovered
 - B. Create one view built on shared milestones and outcomes, fed by each team's own measures
 - C. Send the sponsor both sets of raw data
 - D. Force both teams to use story points
@@ -319,7 +319,7 @@
 **Question 162.** The grant ends in two months and the platform will continue. What should be settled now?
 
 - A. Nothing until the grant has ended
-- B. Whether to delete the documentation
+- B. Whether to delete the documentation to save on storage
 - C. Who operates and pays for it, with handover of knowledge and access
 - D. Which developer keeps the passwords personally
 
@@ -334,7 +334,7 @@
 
 - A. With the sponsor, state the facts promptly through trusted channels and invite questions
 - B. Confirm it to appear open
-- C. Forbid discussion
+- C. Forbid discussion until the decision about the offices is formally made
 - D. Ignore it
 
 **Question 165.** A business case assumed benefits that new data show will be much smaller. Half the budget is spent. What should guide the decision?
@@ -391,7 +391,7 @@
 
 - A. A second issue log
 - B. A higher number in the register
-- C. A longer description
+- C. A longer description of the issue
 - D. A named owner with an action and a date
 
 **Question 173.** During a release planning session, the team cannot agree what the release is for. What should happen first?

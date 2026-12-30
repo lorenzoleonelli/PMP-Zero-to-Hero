@@ -406,7 +406,7 @@ Choose one answer unless the question says otherwise.
 **Question 2.** A project is cancelled halfway. What should the project manager do?
 
 - A. Stop everything and say nothing.
-- B. Continue in secret.
+- B. Continue in secret until a sponsor objects.
 - C. Carry out closure, including documentation, settlement and lessons.
 - D. Destroy records.
 
@@ -429,7 +429,7 @@ Choose one answer unless the question says otherwise.
 - A. Refuse all acceptance until every item is perfect.
 - B. Accept with the item recorded, owned and dated, if the criteria permit.
 - C. Hide the defect.
-- D. Cancel the contract.
+- D. Cancel the contract and start the procurement again.
 
 **Question 6 (graphic-based).**
 
@@ -506,7 +506,7 @@ Can the project be fully closed?
 - A. Decide whether to continue, change or stop, on the evidence
 - B. Celebrate only
 - C. Remove all documentation
-- D. Replace the sponsor
+- D. Replace the sponsor with another one
 
 **Question 15 (matching).**
 

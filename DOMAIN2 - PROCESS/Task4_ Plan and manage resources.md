@@ -474,7 +474,7 @@ Activities in week 2 have 6 days of float. What is the **best** first action?
 - A. The second team is twice as productive.
 - B. Nothing reliable, because point scales are specific to each team.
 - C. The first team needs discipline.
-- D. Work should move to the second team.
+- D. Work should move to the second team so that it can continue.
 
 ### Case set (questions 9–11)
 
@@ -518,7 +518,7 @@ Activities in week 2 have 6 days of float. What is the **best** first action?
 
 **Question 14.** Resource levelling on a fully loaded specialist is **most** likely to:
 
-- A. Shorten the project
+- A. Shorten the project however possible
 - B. Remove all risk
 - C. Change the critical path or extend the finish date
 - D. Reduce scope automatically

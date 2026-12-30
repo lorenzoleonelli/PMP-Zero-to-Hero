@@ -491,7 +491,7 @@ Which gap should worry the project manager **most**, given that the sponsor must
 
 **Question 8.** What should the project manager do next?
 
-- A. Publish the benefits of cycling to counter the news item.
+- A. Publish the benefits of cycling to counter the news item so that residents hear the other side.
 - B. Wait for the councillor to make a formal request.
 - C. Invite the shop owners to discuss delivery needs and explore design and timing options.
 - D. Ask cycling groups to campaign against the owners' concerns.
@@ -531,7 +531,7 @@ Which gap should worry the project manager **most**, given that the sponsor must
 
 - A. Give developers and users more direct contact, such as joint reviews, with the product owner involved.
 - B. Add a fourth role to check the messages every morning and forward what matters.
-- C. Ask users to write longer requirements.
+- C. Ask users to write longer requirements and more detailed descriptions of each need.
 - D. Stop collecting user feedback.
 
 **Question 14.** Stakeholders have stopped answering the project's frequent surveys. What is the **best** response?

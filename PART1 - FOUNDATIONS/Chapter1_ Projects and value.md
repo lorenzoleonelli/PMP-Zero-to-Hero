@@ -197,7 +197,7 @@ A library wants fewer people queuing. The **project** installs self-service retu
 - A. Deliver one product
 - B. Run daily operations only activity
 - C. Get the best mix of investments for strategy
-- D. Replace project managers
+- D. Replace project managers on the project
 
 **Question 7.** Which question does the business case answer?
 
@@ -210,7 +210,7 @@ A library wants fewer people queuing. The **project** installs self-service retu
 
 - A. A full success to close
 - B. A portfolio
-- C. An operation
+- C. An operation of the business
 - D. Delivered but not yet creating value
 
 ---

@@ -134,7 +134,7 @@ Two lighting systems: one costs 20,000 and 4,000 a year to run; the other 28,000
 **Question 2.** A team member wants to paste client contracts into a public AI service. What applies?
 
 - A. It saves time, so proceed.
-- B. Only the file name matters.
+- B. Only the file name matters and not its contents.
 - C. Check policy and confidentiality; do not use an unapproved tool for that data.
 - D. Ask the tool whether it is allowed and follow what it says.
 
@@ -142,7 +142,7 @@ Two lighting systems: one costs 20,000 and 4,000 a year to run; the other 28,000
 
 - A. Currency rate movements
 - B. Story points
-- C. Critical path
+- C. Critical path method
 - D. Safety of workers in the supply chain
 
 **Question 4.** Which claim is best supported?
@@ -150,7 +150,7 @@ Two lighting systems: one costs 20,000 and 4,000 a year to run; the other 28,000
 - A. "Greener than ever"
 - B. "Water use fell 18% against last year's metered baseline"
 - C. "Nature friendly"
-- D. "Planet approved"
+- D. "Planet approved" with no measure
 
 **Question 5.** Who is accountable for a decision informed by AI?
 

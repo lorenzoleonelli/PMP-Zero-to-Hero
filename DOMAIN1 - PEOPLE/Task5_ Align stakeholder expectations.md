@@ -425,7 +425,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 3.** Stakeholders in a workshop keep agreeing with whatever the most senior person says first. Which technique would help?
 
-- A. Ask the senior person to speak louder.
+- A. Ask the senior person to speak louder so that they can be heard.
 - B. Skip discussion and vote by show of hands.
 - C. Invite only the senior person.
 - D. Have everyone write ideas silently before sharing them in turn.
@@ -480,7 +480,7 @@ What should the facilitator do?
 - A. Take over requirements gathering.
 - B. Agree a learning goal, coach the analyst and pair them on early sessions.
 - C. Report the analyst's difficulty to the sponsor.
-- D. Send a requirements textbook and wait.
+- D. Send a requirements textbook and wait for their questions.
 
 **Question 10 (matching).** Match each GROW step to a question.
 
@@ -524,7 +524,7 @@ What should the facilitator do?
 - A. The person asks the mentor to decide more often.
 - B. Meetings become longer.
 - C. The person handles similar situations with growing independence.
-- D. The mentor writes the person's plans.
+- D. The mentor writes the person's plans for the next year.
 
 ---
 

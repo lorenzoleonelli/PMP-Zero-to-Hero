@@ -406,7 +406,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 2.** A change has been approved. What comes next?
 
-- A. Nothing; approval completes it.
+- A. Nothing; approval completes it so no other action is needed.
 - B. Ask the requester to do it alone and report back.
 - C. Delete the change log entry.
 - D. Update the affected plans and documents and carry out the work.
@@ -458,7 +458,7 @@ The project manager may approve changes up to 5,000 with no delay to milestones;
 
 - A. Stakeholders are happy
 - B. The right versions of items are identified and controlled
-- C. Costs are reimbursed
+- C. Costs are reimbursed as incurred
 - D. The team is staffed
 
 ### Case set (questions 9–11)
@@ -468,7 +468,7 @@ The project manager may approve changes up to 5,000 with no delay to milestones;
 **Question 9.** What went wrong?
 
 - A. The bracket was too strong for the load.
-- B. The supplier was consulted.
+- B. The supplier was consulted too late.
 - C. A change bypassed authorization and written variation.
 - D. The drawings existed.
 
@@ -505,7 +505,7 @@ The project manager may approve changes up to 5,000 with no delay to milestones;
 
 - A. Approve them one by one.
 - B. Approve the first and hide the rest.
-- C. Stop logging small items.
+- C. Stop logging small items to save time.
 - D. Treat their combined effect and escalate accordingly.
 
 **Question 15 (matching).**

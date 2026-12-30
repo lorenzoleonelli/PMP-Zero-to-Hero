@@ -411,7 +411,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 2.** Senior managers keep asking developers for small extra features directly, and the Sprint Goal is at risk. What should the project leader do?
 
-- A. Tell the developers to refuse all requests.
+- A. Tell the developers to refuse all requests until the retrospective has taken place.
 - B. Ask the developers to work overtime to fit them in.
 - C. Cancel the Sprint and replan.
 - D. Route requests to the product owner and explain to the managers how work is prioritized.
@@ -491,7 +491,7 @@ Which risk should be addressed first?
 
 - A. A stricter deadline
 - B. A clear outcome and the limits of the engineer's authority
-- C. More status meetings
+- C. More status meetings to review it again
 - D. A different engineer
 
 **Question 12.** Only one team member can perform a critical deployment. What is the **best** action?

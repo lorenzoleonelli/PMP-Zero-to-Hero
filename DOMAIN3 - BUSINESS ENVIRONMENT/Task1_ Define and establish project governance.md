@@ -439,7 +439,7 @@ Choose one answer unless the question says otherwise.
 **Question 2.** Which is an organizational process asset?
 
 - A. Market interest rates
-- B. National safety law
+- B. National safety law on workplaces
 - C. A change request template used by the organization
 - D. The local weather
 
@@ -507,7 +507,7 @@ A forecast overrun of 65,000 appears. Who decides?
 **Question 10.** How should story approval change?
 
 - A. Add a second committee.
-- B. Release without any controls.
+- B. Release without any controls and fix the findings later.
 - C. Delegate backlog decisions to a product owner within agreed guardrails.
 - D. Ask the committee to meet daily.
 

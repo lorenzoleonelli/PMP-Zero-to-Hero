@@ -357,7 +357,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 1.** A team hears an unconfirmed report of a new regulation. What should the project manager do **first**?
 
-- A. Stop the project.
+- A. Stop the project at once.
 - B. Verify the source, status and likely applicability.
 - C. Redesign the product to avoid the issue.
 - D. Ignore it.
@@ -371,7 +371,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 3.** A mandatory rule takes effect before the next release of an agile product. What happens?
 
-- A. The team ignores it until after release.
+- A. The team ignores it until after release and tests are done.
 - B. The developers decide alone.
 - C. The product owner reprioritizes the backlog to meet it, escalating effects on objectives.
 - D. The rule is added to the end of the backlog for later.
@@ -381,7 +381,7 @@ Choose one answer unless the question says otherwise.
 - A. Review the business case with the sponsor and governance, including stopping.
 - B. Continue because work has started.
 - C. Hide the change.
-- D. Add features at random.
+- D. Add features at random to restore interest.
 
 **Question 5.** A draft law may or may not pass next year. It should be:
 
@@ -415,7 +415,7 @@ Which needs action first?
 
 **Question 8.** How often should the external environment be reviewed?
 
-- A. Only at initiation
+- A. Only at initiation of the project
 - B. Continually, with defined watchers and review points
 - C. Only at closure
 - D. Never after baselining for any reason
@@ -427,20 +427,20 @@ Which needs action first?
 **Question 9.** What should happen **first**?
 
 - A. Assess the effect on cost, value and the business case.
-- B. Switch provider today.
+- B. Switch provider today before checking.
 - C. Remove the feature without analysis now.
 - D. Wait for the invoice.
 
 **Question 10.** Which is a sound set of options to present?
 
-- A. None, since price is outside control
+- A. None, since price is outside control of the team
 - B. Only paying whatever is asked
 - C. Ending the project without discussion with the client
 - D. Negotiate, switch, redesign to use less, or accept with revised figures
 
 **Question 11.** Who should decide if the change exceeds project tolerance?
 
-- A. A developer
+- A. A developer on the team
 - B. The provider
 - C. The sponsor or governance body
 - D. Nobody

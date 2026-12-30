@@ -21,7 +21,7 @@ The hardware supplier's delivery dates and the sprint plan were prepared separat
 Staff anxiety is rising as go-live approaches. Which action is most effective?
 + Involve staff in trials, explain what changes for them and provide support at go-live
 - Email a technical manual
-- Promise that nothing will change
+- Promise that nothing will change for the branches, whatever the new system does
 - Delay all communication until the system is ready
 = Involvement, honesty and support build the ability and willingness to adopt.
 
@@ -72,13 +72,13 @@ A client expects an acceptance demonstration to include reports that the signed 
 + Review the agreed scope with the client and understand the need behind the expectation
 - Build the reports secretly before the demonstration
 - Cancel the demonstration
-- Tell the client they cannot read
+- Tell the client they cannot read that the signed requirements settle the matter
 = Return to the agreement while listening. A real need can become a change request.
 
 @@ 2.4 H
 A key tester is shared between the project and daily operations, and project testing keeps slipping. What is the best action?
 + Agree a visible allocation and priority with the operations manager
-- Tell the tester to choose
+- Tell the tester to choose which of the two has the stronger claim
 - Skip testing
 - Escalate the tester's performance to the line manager
 = Shared resources need agreement between those who direct them.
@@ -119,7 +119,7 @@ A change request has been approved by the change board. What should the project 
 A city buys vehicles from one supplier and charging equipment from another. Neither contract mentions compatibility, and they do not work together. What should the project manager do first?
 + Bring both suppliers together with the technical facts to find the cause
 - Withhold all payments
-- Terminate both contracts
+- Terminate both contracts and start the procurement process again from the beginning
 - Ask users to manage without charging
 = Facts come before blame. Later contracts should define the interface and its owner.
 
@@ -195,7 +195,7 @@ A new project manager finds component plans that assume different dates for the 
 Team members avoid disagreement and accept the first idea offered, then criticize it later in private. What should the Scrum Master do?
 + Build safety and use methods that invite differing views before deciding
 - Praise the harmony
-- Forbid private conversations
+- Forbid private conversations and require concerns to go through the Scrum Master
 - Make all decisions personally to keep planning short
 = Healthy conflict improves decisions. Hidden disagreement undermines commitment.
 
@@ -250,7 +250,7 @@ A sponsor asks the project manager to start operating before a required permit i
 + Explain the obligation and consequences, offer lawful options and escalate if pressed
 - Start quietly
 - Refuse and stop all communication
-- Backdate the permit request
+- Backdate the permit request so that the start appears to have been authorized
 = Legal duties are not traded for dates. The project manager is honest and helps find another way.
 
 @@ 2.10 P
@@ -328,7 +328,7 @@ An information board has not been updated for two weeks and stakeholders now ask
 @@ 2.9 P
 A project has CPI 1.10 and SPI 0.85. What describes its position?
 + Under cost for the work done and behind schedule
-- Over cost and ahead of schedule
+- Over cost and ahead of schedule on the work planned
 - Over cost and behind schedule
 - Under cost and ahead of schedule
 = CPI above 1 is favourable on cost. SPI below 1 is behind.
@@ -368,7 +368,7 @@ An agile programme has no agreed measure of success beyond delivering features. 
 @@ 1.7 P
 A project is closing and lessons are spread across personal notes. What should the project manager do?
 + Gather them, turn the useful ones into updates of shared assets and name owners
-- Archive the notes unread
+- Archive the notes unread with the project files so that they stay available
 - Delete them
 - Keep them for the next project personally
 = Knowledge must reach a place where others will use it.
@@ -408,7 +408,7 @@ A high-performing team is stable and trusted. A new manager wants to approve eac
 @@ 2.3 A
 An early release is used by very few of the intended users. What should happen before building the next increment?
 + Find out why and reorder the backlog on what is learned
-- Build the next increment as planned
+- Build the next increment as planned so that the plan is kept
 - Declare success because it was released
 - Add more features to attract users
 = Feedback is the reason for releasing early.
@@ -457,7 +457,7 @@ Engineers describe success as technical performance, while the business describe
 A works council must be consulted before a system that records staff activity is introduced. What should the project manager do?
 + Involve it early and plan the consultation time into the schedule
 - Inform it after go-live
-- Describe the system as something else
+- Describe the system as something else so that consultation is not triggered
 - Leave it to the developers to mention
 = Early engagement respects the obligation and protects the schedule.
 

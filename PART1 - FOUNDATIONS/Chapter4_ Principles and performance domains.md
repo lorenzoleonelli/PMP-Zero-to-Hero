@@ -154,7 +154,7 @@ A principle is most useful when two of them seem to pull apart. A sponsor wants 
 **Question 5.** Focus areas differ from phases in that:
 
 - A. They occur once, in order
-- B. They apply only to agile
+- B. They apply only to agile and not others
 - C. All of them can occur within a single phase or iteration
 - D. They replace governance
 
@@ -162,7 +162,7 @@ A principle is most useful when two of them seem to pull apart. A sponsor wants 
 
 - A. Scope
 - B. Schedule domain
-- C. Finance
+- C. Finance of work
 - D. Be an accountable leader
 
 **Question 7.** Which document defines what the PMP exam measures?

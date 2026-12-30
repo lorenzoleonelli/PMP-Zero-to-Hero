@@ -533,7 +533,7 @@ The goal was to increase orders. What does the data suggest?
 
 - A. Lines of code written
 - B. Number of meetings held about the feature
-- C. Pages of documentation
+- C. Pages of documentation produced for it
 - D. Time to complete an application, against the baseline
 
 **Question 11.** A director insists a cosmetic feature be first. What is the **best** response?

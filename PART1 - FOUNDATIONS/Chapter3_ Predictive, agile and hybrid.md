@@ -196,7 +196,7 @@ With several teams, the problem moves from the work inside a team to the work be
 
 - A. Ordering the backlog items
 - B. Writing all the code
-- C. Approving the budget
+- C. Approving the budget for it
 - D. The team's effectiveness and removal of impediments
 
 **Question 3.** What is the commitment of the Increment?

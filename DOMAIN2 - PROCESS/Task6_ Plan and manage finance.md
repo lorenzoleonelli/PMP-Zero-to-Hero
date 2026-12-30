@@ -472,7 +472,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 1.** The project budget consists of:
 
-- A. The cost baseline only
+- A. The cost baseline only and nothing more
 - B. Contingency only
 - C. The cost baseline plus management reserve
 - D. Actual cost plus forecast
@@ -546,7 +546,7 @@ In which month does the cumulative position first become negative?
 
 **Question 10.** What should the project manager do about it?
 
-- A. Record the work as done before it is.
+- A. Record the work as done before it is so that the report shows progress.
 - B. Work early with finance and the sponsor on timing and allocation options.
 - C. Wait until year end.
 - D. Pay the supplier from personal funds.

@@ -379,7 +379,7 @@ Choose one answer unless the question says otherwise.
 
 - A. Recalculate the probability of failure.
 - B. Record it as an issue and carry out the planned response.
-- C. Delete it from all records.
+- C. Delete it from all records once it has closed.
 - D. Wait until the next phase.
 
 **Question 2.** A problem that was never identified occurs. What is the immediate response called?
@@ -453,7 +453,7 @@ Which should be addressed first?
 
 **Question 10.** Which solution is most likely to serve both interests?
 
-- A. Sharing an administrator password
+- A. Sharing an administrator password across the team
 - B. An agreed, secured extract with masked or limited data and security approval
 - C. Ignoring security
 - D. Typing the data by hand without checks to save time

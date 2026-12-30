@@ -405,7 +405,7 @@ Choose one answer unless the question says otherwise.
 - A. Stop sharing any dates.
 - B. Convert every forecast into a fixed commitment.
 - C. Clearly distinguish commitments from forecasts and update forecasts regularly.
-- D. Give only optimistic dates.
+- D. Give only optimistic dates so that nobody is later disappointed.
 
 **Question 6 (graphic-based).**
 
@@ -437,7 +437,7 @@ Choose one answer unless the question says otherwise.
 
 - A. Remove the identity check.
 - B. Launch and handle complaints as they come so that the date is kept and real issues show.
-- C. Delay indefinitely without explanation.
+- C. Delay indefinitely without explanation so that the team is not blamed for any problems that appear.
 - D. Present facts and options to the sponsor and marketing, improve the flow where allowed and correct the claim before launch.
 
 **Question 9. (Choose two.)** What should be done about branch staff?
@@ -462,7 +462,7 @@ Choose one answer unless the question says otherwise.
 - A. A final survey
 - B. A baseline measurement taken before the change
 - C. A bigger sample after launch taken
-- D. A new contract
+- D. A new contract with the same terms
 
 **Question 12.** A client is angry about a feature they believed was included. It is not in the written requirements. What should the project manager do **first**?
 
@@ -474,7 +474,7 @@ Choose one answer unless the question says otherwise.
 **Question 13.** A customer asks for a low-priority item to be promised for the next release. Which response is **most** appropriate?
 
 - A. Show where it sits in the backlog and explain that the product owner orders work by value.
-- B. Promise it to keep goodwill.
+- B. Promise it to keep goodwill now and work out how to deliver it at a later date.
 - C. Remove it from the backlog.
 - D. Ask a developer to do it privately.
 

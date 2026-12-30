@@ -534,7 +534,7 @@ Which supplier scores higher?
 **Question 8.** One bid is far below the independent estimate and the others. What should be done **first**?
 
 - A. Award it immediately.
-- B. Reject it without contact.
+- B. Reject it without contact as not credible.
 - C. Confirm that the bidder has understood the scope and can perform.
 - D. Ask all others to match it.
 
@@ -561,7 +561,7 @@ Which supplier scores higher?
 - A. Fewer acceptance tests because increments are tested
 - B. A clear interface specification, integration testing and responsibility for faults
 - C. Verbal agreements
-- D. No delivery dates
+- D. No delivery dates written into the agreement, so both stay flexible
 
 **Question 12. (Choose two.)** Which are needed before closing a procurement?
 
@@ -582,7 +582,7 @@ Which supplier scores higher?
 
 - A. Terminate for convenience now and argue the price afterwards.
 - B. Stop paying all invoices.
-- C. Post complaints publicly.
+- C. Post complaints publicly about the supplier until performance improves.
 - D. Review performance against the contract with the supplier and agree corrective action.
 
 **Question 15 (matching).**

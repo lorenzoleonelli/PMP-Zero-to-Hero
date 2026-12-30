@@ -430,7 +430,7 @@ Choose one answer unless the question says otherwise.
 - A. Stop or contain the hazard and protect people.
 - B. Update the schedule.
 - C. Schedule a lessons learned session.
-- D. Add it to next month's report.
+- D. Add it to next month's report and wait for the review.
 
 **Question 4.** Who can grant a waiver from a regulatory requirement?
 
@@ -486,7 +486,7 @@ How many of the five are fully evidenced?
 - A. Privacy obligations are identified with the appropriate specialist.
 - B. The logo is approved.
 - C. Data is collected and reviewed later.
-- D. Marketing alone decides.
+- D. Marketing alone decides for both products.
 
 **Question 10.** Which design choice follows privacy by design?
 
@@ -515,7 +515,7 @@ How many of the five are fully evidenced?
 - A. Searching for legitimate evidence to support it
 - B. Repeating the tests
 - C. Creating records that pretend checks occurred on earlier dates
-- D. Improving the record process
+- D. Improving the record process to read well
 
 **Question 14.** Why engage a regulator early?
 

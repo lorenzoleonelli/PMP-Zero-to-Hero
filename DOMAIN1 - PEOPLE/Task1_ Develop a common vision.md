@@ -439,7 +439,7 @@ Choose one answer unless the question says otherwise. Allow about 80 seconds per
 **Question 3.** Halfway through a hybrid project, a new law makes one of the main intended benefits impossible to achieve. What should the project manager do?
 
 - A. Continue delivery, because the baselines are already approved and remain binding.
-- B. Rewrite the vision and tell the team at the next stand-up.
+- B. Rewrite the vision and tell the team at the next stand-up and record it in the log.
 - C. Close the project and release the team.
 - D. Assess the impact on the vision and benefits, and review options with the sponsor and key stakeholders.
 
@@ -483,7 +483,7 @@ What does the table indicate, and what should the project manager do?
 - A. The building and system teams use different delivery approaches.
 - B. The stated purpose is too vague to guide trade-offs and was not shaped with everyone affected.
 - C. The product owner has too much authority.
-- D. The new sponsor has not yet signed the charter.
+- D. The new sponsor has not yet signed the charter of the replacement project.
 
 **Question 8.** What should the project manager do about the community group?
 
@@ -527,7 +527,7 @@ What does the table indicate, and what should the project manager do?
 - A. Keep both, since the approaches differ.
 - B. Bring the teams and key stakeholders together to agree one overarching vision with stream-specific goals.
 - C. Adopt the vision of the larger team.
-- D. Remove both and rely on the schedule.
+- D. Remove both and rely on the schedule until the two people agree to work together again.
 
 **Question 14.** A budget cut means one intended group of users can no longer be served in the first release. What should the project manager do **first**?
 

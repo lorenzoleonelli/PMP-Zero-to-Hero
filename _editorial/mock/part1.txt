@@ -82,7 +82,7 @@ A project has BAC 400,000, EV 150,000, AC 200,000 and PV 180,000. If current cos
 A residents' group, not identified at the start, objects to construction traffic two weeks before work begins. What should the project manager do first?
 + Meet them to understand their concerns and add them to the stakeholder analysis
 - Proceed, since planning is complete
-- Ask the legal team to warn them off
+- Ask the legal team to warn them off about disrupting work that has already been approved
 - Move the whole project to another site
 = A newly found stakeholder is analyzed and engaged. Ignoring or confronting them raises the risk, and relocating is out of proportion.
 
@@ -122,7 +122,7 @@ Two critical activities need the same specialist in the same week, and neither h
 The team reports that a test environment has been unavailable for four days. The item depending on it is part of the sprint goal. What should the Scrum Master do?
 + Act now to get it restored or arrange an alternative, involving whoever owns it
 - Add it to the retrospective agenda
-- Tell the developers to stop reporting it
+- Tell the developers to stop reporting it again until the environment has been restored
 - Remove the item from the board without telling anyone
 = A blocker on the sprint goal cannot wait for the retrospective. The cause can be studied later.
 
@@ -171,7 +171,7 @@ A distributed team in three time zones often misses decisions made in calls. Wha
 + Agree how decisions are recorded and shared where everyone can see them
 - Require everyone to attend every call at any hour
 - Stop making decisions
-- Send decisions only to the team lead
+- Send decisions only to the team lead and ask them to pass on whatever they judge relevant
 = A shared written record with working agreements serves all locations. Forcing attendance harms sustainability.
 
 @@ 3.7 H
@@ -210,7 +210,7 @@ A new regulation affecting the product takes effect before the next planned rele
 All deliverables are accepted, but a supplier disputes the final invoice. What should the project manager do?
 + Resolve the dispute or formally transfer it to an authorized owner before closing the procurement
 - Close the project and ignore the invoice
-- Pay whatever is asked to finish quickly
+- Pay whatever is asked to finish quickly so that the procurement can be closed without further delay
 - Delete the procurement records
 = Open obligations must be settled or clearly owned. Paying without verification is not settlement.
 
@@ -275,7 +275,7 @@ Two department heads disagree about which requirement comes first, and the team 
 + Take the options and their consequences to the sponsor for a decision
 - Choose the requirement of the louder head
 - Build half of each
-- Stop the project until they agree
+- Stop the project until they agree until the two of them reach an agreement
 = The project manager facilitates first and escalates to the owner of the decision with facts.
 
 @@ 3.1 P
@@ -330,7 +330,7 @@ A regulator's representative wants more detailed evidence than the agile team's 
 A manager proposes moving one developer between three teams to keep everyone busy. What is the main concern?
 + Switching costs and lost team stability will slow delivery
 - The developer may learn too much
-- Velocity of all teams will triple
+- Velocity of all teams will triple once work is spread out
 - The product backlog will no longer be needed
 = Utilization is not the same as flow. Stable teams deliver more predictably.
 
@@ -370,7 +370,7 @@ A supplier asks for payment for extra work requested verbally by a team member. 
 A sponsor says status reports are too long to read and then complains of surprises. What should the project manager do?
 + Ask what decisions the sponsor needs to make and tailor the report to them
 - Send the same report twice
-- Stop reporting until asked
+- Stop reporting until asked until the sponsor asks for a particular piece of information
 - Add more charts and appendices
 = Communication is designed for its reader. More of the same does not help.
 
@@ -409,7 +409,7 @@ The organization restructures and the project's sponsor changes. What should the
 @@ 2.1 A
 A team must produce a roadmap for a product whose needs will evolve. What is the best way to plan?
 + Plan in layers, detailing the near term and keeping the later horizon broad
-- Fix every task for two years now
+- Fix every task for two years now now so that nothing has to be decided later on
 - Do no planning beyond today
 - Copy the plan of an unrelated project
 = Rolling wave planning matches detail to knowledge.
@@ -451,7 +451,7 @@ A project is within its total budget but a large supplier payment falls before t
 + Cash flow, to be resolved with finance through timing or funding arrangements
 - Cost overrun requiring a new baseline
 - Scope creep
-- No concern, since the total balances
+- No concern, since the total balances, since the total still balances over the year
 = Budget and cash timing are different. The bill must be payable when due.
 
 @@ 3.8 P

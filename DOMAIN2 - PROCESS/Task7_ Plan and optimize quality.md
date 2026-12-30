@@ -541,7 +541,7 @@ What should be addressed first?
 - A. Packaging colour
 - B. A legal requirement may be breached
 - C. The line is too consistent
-- D. The team lacks a logo
+- D. The team lacks a logo and a chosen name
 
 **Question 10.** What should the project manager do?
 

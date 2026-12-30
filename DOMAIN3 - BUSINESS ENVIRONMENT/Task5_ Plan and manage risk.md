@@ -501,7 +501,7 @@ Which has the higher expected net value?
 
 - A. Which uncertainties have the greatest effect on the result
 - B. The sequence of activities
-- C. The organization chart
+- C. The organization chart of the team
 - D. Team velocity
 
 ### Case set (questions 9–11)
@@ -548,7 +548,7 @@ Which has the higher expected net value?
 
 - A. To punish risk owners
 - B. To estimate costs of tasks
-- C. To replace the register
+- C. To replace the register with a simpler one
 - D. To evaluate how effective risk management and responses are
 
 **Question 15 (matching).**

@@ -563,7 +563,7 @@ Which should be crashed first?
 
 **Question 10.** What should the project manager do **first**?
 
-- A. Cancel the trade show.
+- A. Cancel the trade show and accept the loss.
 - B. Add developers.
 - C. Confirm the facts and analyze options with the supplier and team.
 - D. Report that everything is on track.
@@ -572,7 +572,7 @@ Which should be crashed first?
 
 - A. Paying the supplier for a night shift to hurry
 - B. Removing a feature
-- C. Moving the trade show
+- C. Moving the trade show to a date that suits the team
 - D. Starting packaging assembly while final artwork checks continue
 
 **Question 12. (Choose two.)** Which statements about the critical path are true?

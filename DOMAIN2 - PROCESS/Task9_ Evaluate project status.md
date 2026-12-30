@@ -523,7 +523,7 @@ What best explains the slipping finish?
 
 - A. Objective rules for earning progress, such as defined milestones
 - B. Asking more often whether it is on track or not
-- C. Removing the task from reports
+- C. Removing the task from reports until they are finished
 - D. Reporting 100%
 
 **Question 8.** Which log records a problem currently affecting the project?
@@ -539,7 +539,7 @@ What best explains the slipping finish?
 
 **Question 9.** What should the project manager do **first**?
 
-- A. Report the highest completion figure.
+- A. Report the highest completion figure, since it reflects the most recent view.
 - B. Cancel the meeting without explanation and send the slides.
 - C. Average the three.
 - D. Reconcile the sources and definitions, and state clearly what is not yet confirmed.
@@ -549,7 +549,7 @@ What best explains the slipping finish?
 - A. A possible overrun, since spend is well ahead of completed work
 - B. Certain success
 - C. That finance data is irrelevant
-- D. That the project is finished
+- D. That the project is finished and can close
 
 **Question 11.** What longer-term change is **best**?
 

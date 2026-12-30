@@ -151,14 +151,14 @@ Note how many answers are asked for. Treat each option as true or false for the 
 **Question 2.** A question asks what should have prevented a problem. Where should you look?
 
 - A. Earlier, often at planning or agreement
-- B. Only at closure
+- B. Only at closure of the whole project
 - C. At punishment
 - D. At the next project
 
 **Question 3.** A live system is exposing private data. What comes first?
 
 - A. Schedule a workshop.
-- B. Update the lessons log.
+- B. Update the lessons log with the date.
 - C. Ask for a status report from each team.
 - D. Contain the exposure and alert the responsible people.
 
@@ -171,7 +171,7 @@ Note how many answers are asked for. Treat each option as true or false for the 
 
 **Question 5.** What should you identify first about delivery?
 
-- A. The font of the report
+- A. The font of the report used in the report
 - B. The sponsor's age
 - C. Whether the scenario is predictive, agile or hybrid
 - D. The team's location only and time zones
@@ -185,7 +185,7 @@ Note how many answers are asked for. Treat each option as true or false for the 
 
 **Question 7.** You have no idea of the answer. What should you do?
 
-- A. Leave it blank.
+- A. Leave it blank and move on.
 - B. Spend ten minutes.
 - C. End the exam.
 - D. Eliminate what you can, choose, flag and move on.

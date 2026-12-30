@@ -412,7 +412,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 5.** Which is tacit knowledge?
 
-- A. A written procedure
+- A. A written procedure on the wiki
 - B. A contract clause
 - C. A spreadsheet of costs
 - D. An experienced engineer's sense that a sound is wrong
@@ -466,7 +466,7 @@ A new test practice began at iteration 3. What is the reasonable reading?
 
 - A. List them again next time with higher priority.
 - B. Delete them.
-- C. Blame the newest member.
+- C. Blame the newest member for raising it again.
 - D. Choose one, analyze its cause, assign an owner and check the effect.
 
 **Question 12. (Choose two.)** Which update organizational process assets?
@@ -488,7 +488,7 @@ A new test practice began at iteration 3. What is the reasonable reading?
 
 - A. Doing the same fix twice time
 - B. Running two teams
-- C. Recording two lessons
+- C. Recording two lessons in the register
 - D. Questioning the underlying rules and assumptions, not only the error
 
 **Question 15 (matching).**

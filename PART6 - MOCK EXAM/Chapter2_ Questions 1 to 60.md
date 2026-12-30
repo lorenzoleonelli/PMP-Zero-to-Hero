@@ -65,7 +65,7 @@
 **Question 9.** Two department heads disagree about which requirement comes first, and the team is stalled. Authority over priorities rests with the sponsor. What should the project manager do after failing to reach agreement with both?
 
 - A. Build half of each
-- B. Stop the project until they agree
+- B. Stop the project until they agree until the two of them reach an agreement
 - C. Take the options and their consequences to the sponsor for a decision
 - D. Choose the requirement of the louder head
 
@@ -141,7 +141,7 @@
 
 **Question 20.** A distributed team in three time zones often misses decisions made in calls. What should the project manager help the team do?
 
-- A. Send decisions only to the team lead
+- A. Send decisions only to the team lead and ask them to pass on whatever they judge relevant
 - B. Stop making decisions
 - C. Agree how decisions are recorded and shared where everyone can see them
 - D. Require everyone to attend every call at any hour
@@ -151,7 +151,7 @@
 - A. Proceed, since planning is complete
 - B. Meet them to understand their concerns and add them to the stakeholder analysis
 - C. Move the whole project to another site
-- D. Ask the legal team to warn them off
+- D. Ask the legal team to warn them off about disrupting work that has already been approved
 
 **Question 22.** During a weekly review, a team member reports that a supplier's only factory lies in an area now under flood warning. Delivery is due in six weeks. What should the project manager do first?
 
@@ -162,7 +162,7 @@
 
 **Question 23.** A project is within its total budget but a large supplier payment falls before the funding that covers it arrives. What is the concern?
 
-- A. No concern, since the total balances
+- A. No concern, since the total balances, since the total still balances over the year
 - B. Scope creep
 - C. Cost overrun requiring a new baseline
 - D. Cash flow, to be resolved with finance through timing or funding arrangements
@@ -293,7 +293,7 @@
 - A. Do no planning beyond today
 - B. Plan in layers, detailing the near term and keeping the later horizon broad
 - C. Copy the plan of an unrelated project
-- D. Fix every task for two years now
+- D. Fix every task for two years now now so that nothing has to be decided later on
 
 **Question 42.** A new team has started its second iteration. Developers describe the product in very different ways and keep building features that pull in different directions. What should the project manager do first?
 
@@ -306,7 +306,7 @@
 
 - A. Remove the item from the board without telling anyone
 - B. Act now to get it restored or arrange an alternative, involving whoever owns it
-- C. Tell the developers to stop reporting it
+- C. Tell the developers to stop reporting it again until the environment has been restored
 - D. Add it to the retrospective agenda
 
 **Question 44.** A team rarely discusses risk, and problems repeatedly surprise it. What is the best improvement?
@@ -335,7 +335,7 @@
 - A. Ask what decisions the sponsor needs to make and tailor the report to them
 - B. Add more charts and appendices
 - C. Send the same report twice
-- D. Stop reporting until asked
+- D. Stop reporting until asked until the sponsor asks for a particular piece of information
 
 **Question 48.** The organization restructures and the project's sponsor changes. What should the project manager do first?
 
@@ -354,7 +354,7 @@
 **Question 50.** All deliverables are accepted, but a supplier disputes the final invoice. What should the project manager do?
 
 - A. Resolve the dispute or formally transfer it to an authorized owner before closing the procurement
-- B. Pay whatever is asked to finish quickly
+- B. Pay whatever is asked to finish quickly so that the procurement can be closed without further delay
 - C. Delete the procurement records
 - D. Close the project and ignore the invoice
 
@@ -398,7 +398,7 @@
 - A. The developer may learn too much
 - B. Switching costs and lost team stability will slow delivery
 - C. The product backlog will no longer be needed
-- D. Velocity of all teams will triple
+- D. Velocity of all teams will triple once work is spread out
 
 **Question 57.** A news report suggests that import duties on a key material may rise next year. What should the project manager do first?
 

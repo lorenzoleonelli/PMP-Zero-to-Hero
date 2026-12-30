@@ -421,7 +421,7 @@ Choose one answer unless the question says otherwise.
 **Question 4.** A senior specialist avoids sharing knowledge, apparently fearing redundancy. What is the **best** response?
 
 - A. Threaten a poor appraisal.
-- B. Remove the specialist immediately.
+- B. Remove the specialist immediately from the work and reassign it.
 - C. Discuss the concern honestly and recognize and value the specialist's role as a teacher.
 - D. Take notes secretly while they work.
 
@@ -429,7 +429,7 @@ Choose one answer unless the question says otherwise.
 
 - A. A longer manual
 - B. Practice by operations staff, verified before handover
-- C. A second signature
+- C. A second signature at approval
 - D. A new risk register with a longer history
 
 **Question 6 (graphic-based).**
@@ -495,14 +495,14 @@ Which should be addressed first?
 - A. Wait for problems and then ask.
 - B. Ask the team to work it out alone.
 - C. Arrange a peer assist with people who have done similar migrations and review their lessons.
-- D. Copy an unrelated project plan.
+- D. Copy an unrelated project plan and change the dates to match.
 
 **Question 13.** A supplier's contract ends in two weeks and the support team has attended only a slide presentation. What is the **greatest** concern?
 
 - A. There is no evidence that the team can operate and support the system.
 - B. The slides may be too long.
 - C. The supplier will send a final invoice next month.
-- D. The team attended in person.
+- D. The team attended in person rather than joining the call.
 
 **Question 14.** Which measure **best** shows that dependence on one person has reduced?
 
@@ -515,7 +515,7 @@ Which should be addressed first?
 
 - A. Tell them to ask less.
 - B. Treat it as useful feedback and assign an owner to correct the material.
-- C. Wait for a second complaint.
+- C. Wait for a second complaint about the same matter.
 - D. Remove the onboarding material to shorten the course.
 
 ---
