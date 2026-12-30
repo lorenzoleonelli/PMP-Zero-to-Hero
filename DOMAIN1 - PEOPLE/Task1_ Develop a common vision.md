@@ -1,588 +1,559 @@
-## Develop a Common Vision ##
-
-Every project begins with excitement, ideas, and expectations—but that energy unfortunately quickly fades if people aren’t aligned on what the project is actually trying to achieve. 
-A clear, shared vision is what keeps everyone moving with purpose. 
-And as project managers, we’re often the ones who have to protect that vision, repeat it again and again if (or most probably "when") it gets unclear, and rebuild it when it starts drifting off track.
-
-In practice, this is harder than it sounds. 
-Stakeholders change their minds, priorities shift, teams grow, and misunderstandings creep in quietly. 
-Before you know it, two people using the same words might mean completely different things. 
-That’s when problems start growing: missed expectations, rework, frustration, and that uncomfortable feeling that the project is “very busy” but not progressing toward its deliverables.
-
-Imagine a project manager who just started leading a complex project to develop a new sustainable energy grid for a local municipality. He spent weeks drafting the project management plan, but during his first team sync, he realized his lead engineer was focused on pure scientific research, while the city's financial stakeholders were strictly interested in immediate cost-savings. The PM was checking off boxes in his plan, but his team was "pulling in different directions" because they lacked a unified sense of **Why** they were doing the work.
-The tension was palpable; the team felt like "cogs in a wheel" rather than a cohesive unit. The PM realized that without a shared vision, he wasn’t leading an empowered team; he was just managing a collection of individuals with competing priorities. He had to stop focusing on the "mechanics" of the schedule and start the hard work of facilitating a conversation to align everyone’s expectations toward a desired future state.
-
-
-That’s why this part of the PMP work is so important. In this task, we’re going to look at four key responsibilities that help you keep the vision alive and understood:
-
-• **Help ensure a shared vision with key stakeholders (Task 1.1)** – making sure everyone sees the same destination, not their own personal version of it. You don't just "hand down" a vision; you work collaboratively with key stakeholders to ensure they have bought into it. A good vision should answer: *What is the project purpose?* *What defines success?* *How will the future be better?*
-
-• **Promote the shared vision (Task 1.2)** – because saying it once doesn’t make it stick; people need to hear it consistently and in different ways. As a project manager, you must demonstrate accountable leadership by constantly guiding your team and stakeholders back to that vision
-
-• **Keep the vision current (Task 1.3)** – adjusting it when external conditions or organizational priorities change, so your team doesn’t chase an outdated target. The world is dynamic, and so should your project's focus be if necessary. You must proactively maintain the vision and adapt it as you learn more about the project.
-
-• **Break down situations to find the root cause of misunderstandings (Task 1.4)** – because misalignment rarely fixes itself; it usually grows unless you tackle it early. When things go off track, you must break down the situation to identify the root cause of a misunderstanding of the vision. You should be looking for "leading indicators," like stakeholders who are not available or engaged, as early warning signs of a vision problem.
-
-```mermaid
-%%{init: {
-  "theme": "neutral",
-  "themeVariables": {
-    "primaryColor": "#e0e0e0",
-    "primaryTextColor": "#000000",
-    "primaryBorderColor": "#444444",
-    "secondaryColor": "#f2f2f2",
-    "secondaryTextColor": "#111111",
-    "secondaryBorderColor": "#666666",
-    "tertiaryColor": "#ffffff",
-    "tertiaryTextColor": "#333333",
-    "tertiaryBorderColor": "#999999"
-  }
-}}%%
-
-mindmap
-  root((Maintaining a Shared Project Vision ))
-    Alignment - Task 1.1
-      "Ensure key stakeholders share the same vision"
-      "Clarify expectations and desired outcomes"
-    Promotion - Task 1.2
-      "Communicate the vision consistently"
-      "Reinforce it through meetings, updates, and decisions"
-    Updating - Task 1.3
-      "Keep the vision current as priorities shift"
-      "Adapt it to new risks, changes, and constraints"
-    Root Cause Analysis - Task 1.4
-      "Investigate misunderstandings early"
-      "Identify where misalignment comes from and correct it"
-
-```
-
-If you can get these four things right, your project will always have a steady compass—even when the path gets messy.
-
-### 1.1 Help ensure a shared vision with key stakeholders. ###
-
-Ensuring a shared vision isn’t about presenting the vision beautifully. It’s about uncovering assumptions, respecting different perspectives, and building real ownership. 
-
-When done right, stakeholders shift from “*Is this really the right direction?*” to “*How do we make this work together?*”
-
-To ensure a vision is truly "shared," you need to focus on these core areas:
-
-1. Collaborative Creation: A vision is useless if people don't "buy into it". You must engage stakeholders, end users, and influencers in a continuous dialogue to capture their feedback and ensure mutual alignment from the very start.
-
-3. Strategic Alignment: The vision must act as a direct link between the project and the organization’s strategic goals. Every decision made within the Governance performance domain should be aimed at optimizing the project’s value delivery based on this vision.
-
-4. Outcome Over Output: You aren't just delivering a "thing" (an output); you are driving organizational change to move the company from its current state to a better future state.
-
-5. SMART Objectives: Effective visions are supported by goals that are Specific, Measurable, Achievable, Realistic, and Time-bound.
-
-#### Edgar Schein's Organizational Culture Model #### 
-
-This model breaks down a company's culture into three distinct levels, moving from what you can easily see to what truly drives the organization's behavior:
-
-What Schein says is that to understand an organization, you can't just look at the Artifacts or read the Espoused Values. You have to dig deep to uncover the Basic Underlying Assumptions (the unwritten, invisible rules) that actually govern decisions and actions.
-
-The three levels of the culture model are:
-
-1. **Artifacts**
-
-These are the most visible and tangible aspects of a culture that are easy to observe but difficult to interpret.
-
-Examples: Dress code, office layout, logos, technology, and observable behaviors. 
-
-2. **Espoused Values**
-
-These are the stated goals, strategies, and philosophies that an organization promotes.
-
-They represent what members claim to believe and are often found in mission statements, codes of conduct, and other formal documents.
-
-Examples: A company's stated values of innovation or customer service, public statements about its ethics, and formal rules. 
-
-3. **Basic Underlying Assumptions**
-   
-These are the unconscious, taken-for-granted beliefs that are the deepest and most fundamental level of culture.
-
-They are often invisible to members and are rarely questioned, but they shape both the artifacts and the espoused values.
-
-Examples: Beliefs about human nature, truth, time, social power, and how the organization should relate to its environment.
-
-Here is how the model works:
-
-- The three levels are hierarchical, with assumptions forming the foundation for values, which in turn influence the observable artifacts and behaviors.
-- Analyzing the consistency between the visible artifacts and the deeper assumptions is crucial to understanding the organization's true culture.
-- A significant disconnect between espoused values and underlying assumptions indicates a potential area for cultural change, as the assumptions are the most powerful drivers of behavior.
-
-```mermaid
-
-flowchart LR
-    A[**Schein's Organizational Culture Model**]:::title --> B[Artifacts]:::art
-    A --> C[Espoused Values]:::values
-    A --> D[Basic Underlying Assumptions]:::assumptions
-
-    B --> B1[Visible elements: dress code, office layout, logos, behaviors]:::text
-    C --> C1[Stated goals, strategies, philosophies: mission statements, ethics, rules]:::text
-    D --> D1[Unconscious beliefs: views on people, truth, power, time]:::text
-
-    D --> C
-    C --> B
-
-classDef title fill:#f2f2f2,stroke:#999,color:#000,font-weight:bold;
-classDef art fill:#e6e6e6,stroke:#666,color:#000;
-classDef values fill:#d9d9d9,stroke:#666,color:#000;
-classDef assumptions fill:#cccccc,stroke:#666,color:#000;
-classDef text fill:#f9f9f9,stroke:#bbb,color:#111;
-
-```
-
-#### The Ladder of Inference (Chris Argyris) model #### 
-
-This model shows how people jump from facts to assumptions to beliefs → to actions.
-Misalignment often happens because stakeholders climb different “ladders” from the same initial information.
-
-Think of this mental model as a ladder that explains how we move from simply noticing facts to actually making decisions and taking action. It shows that we don’t just absorb raw data passively — our brains pick and choose what to focus on, attach meaning, and fill in gaps with assumptions. The tricky part? Sometimes those assumptions lead us to jump to conclusions that aren’t quite accurate, shaped by our own biases and beliefs. By understanding this process, we can slow down, step back, and really question each step we take up the ladder—helping us think more clearly and make smarter choices.
-
-```mermaid
-graph LR
-    A[Observable Data & Facts]
-    B[Select Data]
-    C[Add Meaning]
-    D[Make Assumptions]
-    E[Draw Conclusions]
-    F[Adopt Beliefs]
-    G[Taken Actions]
-
-    A --> B
-    B --> C
-    C --> D
-    D --> E
-    E --> F
-    F --> G
-
-    style A fill:#dcdcdc, stroke:#666666, stroke-width:2px, color:#222222
-    style B fill:#c0c0c0, stroke:#666666, stroke-width:2px, color:#222222
-    style C fill:#a8a8a8, stroke:#666666, stroke-width:2px, color:#222222
-    style D fill:#909090, stroke:#666666, stroke-width:2px, color:#222222
-    style E fill:#787878, stroke:#666666, stroke-width:2px, color:#222222
-    style F fill:#606060, stroke:#666666, stroke-width:2px, color:#ffffff
-    style G fill:#484848, stroke:#666666, stroke-width:2px, color:#ffffff
-
-    %% Add descriptions as notes
-    classDef note fill:#f9f9f9,color:#333,stroke:none,font-style:italic,font-size:12px;
-
-    click A callback "Observe raw facts and data without judgment"
-    click B callback "Our brain selects specific data to focus on"
-    click C callback "We interpret the selected data based on context"
-    click D callback "Assumptions fill in the gaps to make sense"
-    click E callback "We draw conclusions from our assumptions"
-    click F callback "Conclusions shape our beliefs and worldview"
-    click G callback "Beliefs drive the actions we take"
-```
-
-A practical example of the ladder of inference model in action ? Here it is:
-
-- You say: “We need consistent reporting across regions.”
-
-- One stakeholder hears: “We’re shutting down local autonomy.”
-
-- Another hears: “Corporate doesn’t trust us.”
-
-- A third hears: “Finally, data I can use.”
-
-Walking people down the ladder—asking “What makes you interpret it that way?”—helps rebuild shared understanding.
-
-Now that we have seen 2 important theories behind Developing a Common Vision in let's give a look at some practical techniques to Ensure that the vision is truly shared:
-
-**1. Co-create the vision, don’t just announce it**
-
-People support what they help shape. Even small contributions—wording, priorities, success measures—create ownership.
-
-People are way more likely to get behind something when they’ve had a hand in creating it. Even the tiniest input—like tweaking a phrase, setting a priority, or defining what success looks like—makes a big difference. It turns a plan or idea from “someone else’s thing” into something they truly own. And when people feel that ownership, they naturally become more invested and motivated to make it work.
-
-For example before finalizing the project charter, you could run a short workshop where each stakeholder defines what “*success*” looks like. You synthesize their ideas into the final vision.
-Now they don’t just accept it—they endorse it.
-
-**2. Use multiple formats, not just documents**
-
-Stakeholders absorb information differently. Everyone takes in information in their own way, so mixing things up helps a lot. Try using quick verbal summaries alongside visuals like maps or diagrams. Throw in real-life examples and stories from customers or the team to make it relatable. You could combine:
-
-- Short verbal summaries
-
-- Visuals (maps, diagrams)
-
-- Real examples
-
-- Stories from customers or team members
-
-The more angles you use, the easier alignment becomes.
-
-**3. Validate understanding early**
-
-It’s key to check in early and make sure everyone really gets what’s being shared. Don’t wait until the end to find out someone’s lost or confused. A quick validation early on saves time and keeps the team moving forward together.
-
-Don’t ask, “Does everyone agree?” That question guarantees fake alignment. Ask instead things like:
-
-- “How would you explain this vision to your team?”
-
-- “What concerns do you see?”
-
-- “What part of this vision supports your goals?”
-
-Their answers tell you instantly whether the vision is aligned—or just vaguely tolerated.
-
-**4. Map stakeholder intentions**
-
-A simple but powerful tool: Write each stakeholder’s objectives vs. how the project vision supports or threatens them. This reveals conflicts early.
-
-For example:
-
-- Marketing wants speed.
-
-- Security wants compliance.
-- Finance wants cost control.
-- The shared vision must reflect the balance, not the loudest voice.
-
-**5. Use early wins to reinforce alignment**
-
-People trust what they can see. Delivering a small, visible win early strengthens the belief that the vision is achievable—and worth supporting.
-People tend to trust what they can actually see and experience. Showing a small, tangible win early on helps build confidence that the bigger vision isn’t just talk—it’s doable. That early success makes it easier for everyone to believe in the goal and want to support it.
-
-```mermaid
-
-%%{init: {
-  "theme": "neutral",
-  "themeVariables": {
-    "primaryColor": "#e0e0e0",
-    "primaryTextColor": "#000000",
-    "primaryBorderColor": "#444444",
-    "secondaryColor": "#f2f2f2",
-    "secondaryTextColor": "#111111",
-    "secondaryBorderColor": "#666666",
-    "tertiaryColor": "#ffffff",
-    "tertiaryTextColor": "#333333",
-    "tertiaryBorderColor": "#999999"
-  }
-}}%%
-
-mindmap
-  root((Developing a Common Vision: Practical Techniques))
-    CoCreate[1. Co-create the Vision]
-      SmallContrib[Small contributions build ownership]
-      Workshop[Workshop: Define -Success- together]
-      Endorsement[From acceptance to endorsement]
-    MultiFormat[2. Use Multiple Formats]
-      Verbal[Mix verbal summaries]
-      Visuals[Add visuals: maps, diagrams]
-      Stories[Share real examples & stories]
-      Angles[Multiple angles = easier alignment]
-    Validate[3. Validate Understanding Early]
-      CheckEarly[Check comprehension early]
-      BetterQ[Avoid “Agree?” Ask better questions]
-      Uncover[Uncover true alignment or concerns]
-    MapIntentions[4. Map Stakeholder Intentions]
-      Objectives[Write objectives vs. vision impact]
-      Conflicts[Identify conflicts early]
-      Balance[Balance all voices, not just loudest]
-    EarlyWins[5. Use Early Wins]
-      Trust[People trust what they see]
-      VisibleWin[Deliver small visible wins early]
-      Confidence[Build confidence and motivation]
-
-```
-
-### 1.2 Promote the Shared Vision. ###
-
-The "Develop a Common Vision" task within the PMP framework is foundational to initiating a project and ensuring stakeholder alignment. The subtask, *Promote the Shared Vision,* is the execution phase of that development.
-
-Promoting the Shared Vision is the sustained, iterative process of inculcating and reinforcing the project's desired future state, values, and strategic goals across all project stakeholders.
-
-From a technical perspective, a shared vision is a high-leverage organizational asset that acts as a control mechanism and a motivational force. It converts abstract strategy into concrete, resonant imagery.
-
-**Control Mechanism:** It acts as a primary filter for decentralized decision-making. When facing uncertainty or conflict, the shared vision provides the single objective function that all team members use to prioritize tasks, resolve trade-offs, and ensure their actions contribute toward the desired final outcome (e.g., if the vision is 'to deliver the fastest checkout experience,' every design and engineering decision defaults to speed).
-
-**Motivational Force:** It is the emotional and intellectual bridge connecting individual effort to collective impact. It reduces cognitive load by eliminating the need for constant direction-setting, thereby maximizing team autonomy and velocity. The shared vision is the input to the Value Proposition (VP) and the resulting Acceptance Criteria (AC) for the project's final deliverable.
-
-
-#### Transformational Leadership Theory (Bass & Avolio) ####
-
-This theory depicts how leaders inspire followers to transcend self-interest for the good of the organization or project.
-
-| Component               | Description                                                                 | Relevance to Vision Promotion                                                                                                                                             |
-|-------------------------|-----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Idealized Influence** | The leader serves as a role model, embodying the vision and values.        | The Project Manager must live the vision. Their actions, trade-offs, and communication patterns demonstrate the vision's importance and feasibility, building trust and credibility. |
-| **Inspirational Motivation** | The leader articulates a clear, compelling, and challenging vision of the future. | This is the direct act of promoting. The vision must be communicated with passion, clearly linking the project's activities to a greater purpose (the “why”).             |
-| **Intellectual Stimulation** | The leader challenges followers to be innovative and creative, questioning established norms. | The shared vision provides the boundary conditions for innovation. Promoting it encourages the team to find new ways to achieve the goal, not just follow prescribed methods. |
-
-#### Organizational Culture and Competing Values Framework (Quinn & Rohrbaugh) ####
-
-This theory states that the vision must align with, or strategically seek to shift, the existing organizational culture.
-
-| Cultural Value | Focus of the Vision                                                         | Implications for Promotion                                                                                                                         |
-|----------------|-------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Hierarchy (Control)** | Vision emphasizes stability, process, and measurable efficiency.          | Promotion should be formal, using official documents (Project Charter, governance structure) and highlight risk reduction and compliance.            |
-| **Adhocracy (Create)**  | Vision emphasizes innovation, rapid change, and pioneering solutions.       | Promotion should be informal and dynamic, focusing on autonomy and experimentation (e.g., prototypes, rapid iteration cycles).                      |
-| **Market (Compete)**    | Vision emphasizes results, goal achievement, and competitive advantage.    | Promotion should emphasize metrics (KPIs), winning in the market, and the connection between team performance and project success.                   |
-
-An effective shared vision must be translated into the language of the prevailing organizational culture. Promoting a "we must move fast and break things" vision in a "risk-averse hierarchy" will fail unless the promotion addresses and mitigates cultural conflict.
-
-#### Sensemaking Theory (Karl Weick) ####
-
-Depicts how individuals and groups mentally construct and understand their reality, especially in ambiguous or uncertain situations (common in projects).
-
-| Concept                  | Description                                                                                     | Relevance to Vision Promotion                                                                                                                                                         |
-|--------------------------|-------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **Enactment**            | People act, and then they interpret their actions to create meaning.                            | The PM doesn’t just tell the vision; they structure the project work (artifacts) so that the team’s actions enact the vision. Stand-ups and sprint reviews should link work to the vision. |
-| **Plausibility over Accuracy** | People seek an explanation that is believable and makes sense—not necessarily fully accurate or optimized. | The vision must be simple, emotionally appealing, and relatable. Promotion relies on narrative storytelling; overly technical visions rarely spread.                                   |
-| **Retrospection**        | Meaning is often assigned after an event has occurred.                                           | The PM uses retrospectives and milestones to reinforce the vision by asking, “How did the work we just completed move us closer to our shared vision?”                                  |
-
-Promotion must be an ongoing process of Sensemaking, where the PM continuously frames project events and outputs within the context of the larger vision.
-
-Promoting the shared vision requires sustained, creative application of communication and governance techniques. Here how a strategic PM can approach:
-
-**1. Vision Slogan and Artifact Visuals**
-
-Technique: Distill the complex vision into a memorable, actionable 3-7 word slogan. This slogan becomes the project's internal mantra.
-
-Example: Vision: "Deliver a secure, highly-available e-commerce platform that delights customers." Mantra: "Secure. Fast. Simple."
-
-Implementation: Incorporate this slogan and corresponding visuals (infographics, logos) into every key project artifact:
-
-Project Charter: Feature the vision statement prominently.
-
-Kanban/Scrum Boards (Digital/Physical): The vision statement/slogan is the primary heading above the columns.
-
-Project Status Reports: Start with a one-sentence "Vision Status" to reinforce the purpose before diving into metrics.
-
-**2. Vision Alignment Check (VAC) in Meetings** 
-
-Technique: Dedicate 2-5 minutes at the beginning of crucial decision-making meetings to the vision.
-
-Implementation: Start the meeting by asking: "For those who are new, can someone briefly restate our project's shared vision?" (Encourages retention).
-
-At the end of a decision (e.g., trade-off analysis, feature selection), ask: "How does this decision align with our shared vision of [Mantra]?"
-
-Effect: This embeds the vision as a non-negotiable decision criterion, shifting the team from tactical thinking (How to do it?) to strategic thinking (Does this get us closer to our goal?).
-
-**3. Purpose-Driven Feedback Loops**
-
-Technique: Structure all project feedback—from performance reviews to defect reviews—around the vision.
-
-Implementation: When giving positive recognition, frame it against the vision: "Thank you for staying late to fix that security bug; that commitment directly supports our vision of delivering a secure platform."
-
-When reviewing defects or negative outcomes, link them back to vision failure: "This defect in the checkout flow is a serious threat to our vision of delivering a simple customer experience. We need to focus on this area."
-
-Effect: The shared vision becomes the standard against which all performance is measured, naturally reinforcing its importance and meaning.
+# Domain I, Task 1: Develop a Common Vision
+
+**Domain:** People (33% of the exam)  
+**Reading time:** about 30 minutes, plus 20 minutes of practice
+
+How this chapter works:
+
+| Section | What it is | Do you need it for the exam? |
+|---|---|---|
+| 📖 Story: the situation | Fiction | It makes the lesson stick |
+| 📘 Lesson | Theory | **Yes** |
+| 📖 Story: what happened next | Fiction | It shows the lesson in action |
+| 📝 Practice and answers | Exam-style questions | **Yes** |
+| 🧾 Recap | One-page summary | **Yes** |
+
+---
+
+## 📖 Story: the situation
+
+> *The Crossing, episode 1: Three words*
+>
+> Nadia Ferrante had been project manager of Tidewater for nine days when she heard the phrase "modern ferries" for the forty-first time. She knew the number because she had started counting on day four.
+>
+> The brief looked simple. Selby Harbour Authority would retire three diesel ferries that had been crossing the estuary since before she was born, replace them with battery-electric vessels, build two charging berths and give passengers a decent app. Thirty-eight million euros. Thirty months. Everyone she met was in favour.
+>
+> That was what worried her.
+>
+> Ruth Halloran, the chief executive and project sponsor, said "modern ferries" while looking out of her window, and seemed to see a photograph in a national newspaper.
+>
+> Tom Okafor, the operations director, had spent nineteen years as a ferry master. When he said it, he meant a boat that would leave at 07:10 in February fog, and he said it with his arms folded.
+>
+> Marek Wiśniewski, the lead marine engineer, meant a carbon-fibre hull and the lowest energy use per passenger-kilometre on the coast. He had already drawn it.
+>
+> Dele Adeyemi in finance meant "whatever lets us keep the nine-million grant".
+>
+> And Sam Reyes, who represented the deck crews, asked a question before using the phrase at all: "When you say modern, how many of us are on board?"
+>
+> On Friday, Nadia showed Ruth the draft project management plan. It ran to sixty-two pages. Ruth turned to page one, then to the last page, and closed it.
+>
+> "Very thorough," she said. "What are we doing?"
+>
+> "Replacing the fleet."
+>
+> "Yes. What *for*?"
+>
+> Nadia opened her mouth and found that she had five answers, each belonging to somebody else.
+
+**Before you read on:** what would you do on Monday? Write one sentence. You will check it at the end.
+
+---
+
+## 📘 Lesson
+
+### What the exam tests
+
+The outline lists four examples of work (called *enablers*) under this task:
+
+| # | Enabler | The question behind it |
+|---|---|---|
+| 1.1 | Help ensure a shared vision with key stakeholders | Do we see the same destination? |
+| 1.2 | Promote the shared vision | Does everyone still remember it? |
+| 1.3 | Keep the vision current | Is it still the right destination? |
+| 1.4 | Break down situations to identify the root cause of a misunderstanding of the vision | When people diverge, why? |
+
+Think of them as a loop, not four steps done once.
 
 ```mermaid
 flowchart LR
-    style Vision fill:#eee,stroke:#555,stroke-width:1px,color:#000
-    style Slogan fill:#f5f5f5,stroke:#555,color:#000
-    style VAC fill:#f5f5f5,stroke:#555,color:#000
-    style Feedback fill:#f5f5f5,stroke:#555,color:#000
-
-    subgraph Vision["Promoting the Shared Vision"]
-        direction LR
-
-        Slogan["1. Vision Slogan & Artifact Visuals
-        - Create 3–7 word mantra
-        - Embed in Charter, Boards, Reports"]
-
-        VAC["2. Vision Alignment Check (VAC)
-        - 2–5 min in meetings
-        - Ask: 'How does this decision align?'"]
-
-        Feedback["3. Purpose-Driven Feedback Loops
-        - Praise & reviews tied to vision
-        - Vision becomes performance standard"]
-    end
-
-    Slogan --> VAC --> Feedback
+    A["1.1 Create it together"] --> B["1.2 Promote it"]
+    B --> C["1.3 Keep it current"]
+    C --> D{"Are people<br/>interpreting it<br/>the same way?"}
+    D -- Yes --> B
+    D -- No --> E["1.4 Find the root cause"]
+    E --> A
 ```
 
-### 1.3 Keep the vision current. ###
+### What a vision is, and what it is not
 
-In PMP terms, keeping the vision current means ensuring that the project vision remains relevant, realistic, and aligned with business needs throughout the project lifecycle.
+A **project vision** is a short, clear description of the better future that the project's outcomes will create. It answers four questions:
 
-The vision is not a one‑time statement written during initiation and then forgotten. Projects operate in dynamic environments: markets change, regulations evolve, technologies mature, and stakeholder expectations shift. A strong project manager continuously checks whether the original vision still makes sense — and adjusts it without losing strategic intent.
+1. **Why** does this project exist?
+2. **For whom** does it create value?
+3. **What will be different** when it succeeds?
+4. **How will we notice** that we are drifting away from it?
 
-#### The EAT Model (Environment – Assumptions – Trends) ####
+The fourth is the one people forget. A vision that cannot tell you when you are off course is a slogan.
 
-A simple but powerful lens to test whether the vision is still valid.
+Exam questions often blur the vision with its neighbours. Keep them apart:
 
-| Element | What to Ask | Typical Signals |
-| :--- | :--- | :--- |
-| **Environment** | Has the context changed? | New regulations, new competitors, budget cuts, mergers |
-| **Assumptions** | Are our original assumptions still true? | Wrong timelines, optimistic capacity, outdated constraints |
-| **Trends** | Are there emerging shifts we ignored? | AI adoption, cloud migration, customer behavior changes |
+| Item | What it says | Typical example | How often it changes |
+|---|---|---|---|
+| Organizational mission | Why the organization exists | "Connect our communities safely" | Rarely |
+| Organizational strategy | How it will pursue the mission over some years | "Cut transport emissions by half" | Every planning cycle |
+| Business case | Why this investment is worth it | Costs, benefits, options, risks | At phase gates or when conditions change |
+| **Project or product vision** | The future the project creates | "Parents can rely on the bus to get children to school" | Seldom, but deliberately |
+| Objectives | Measurable targets | "95% of departures within 3 minutes of timetable by June" | When replanned |
+| Scope | The work and deliverables | "12 buses, 1 depot, 1 app" | Through change control or backlog refinement |
+| Project charter | Formal authorization of the project and the project manager | Purpose, high-level scope, budget, sponsor, success criteria | Rarely |
 
-If any of these change significantly, the vision must be reviewed.
+Two points are worth memorizing:
 
-#### Strategy–Vision–Execution Alignment Model ####
+- **The vision is about outcomes; scope is about outputs.** Buses are an output. Children arriving at school on time is an outcome. A project can deliver every output and still fail the vision.
+- **Objectives should be SMART** (specific, measurable, achievable, relevant, time-bound). The vision does not have to be. It gives direction; objectives measure progress.
 
-This model checks vertical alignment.
+> **Exam trap:** The charter authorizes. The vision inspires and guides. If a question asks what gives the project manager the authority to use organizational resources, the answer is the charter, never the vision statement.
 
-- Strategy → Why the organization is doing this
+---
 
-- Vision → What success looks like for this initiative
+### 1.1 Help ensure a shared vision with key stakeholders
 
-- Execution → How teams are delivering today
+#### Shared does not mean announced
 
-If execution drifts or strategy evolves, the vision can become:
+A vision written by one person and emailed to fifty is *published*, not *shared*. It is shared when people can explain it in their own words, use it to make decisions, and recognize their own concerns in it.
 
-- Too ambitious
+The idea that a shared vision is a discipline of its own was popularized by Peter Senge in *The Fifth Discipline*: people commit to a picture of the future that connects with what they personally care about. Compliance with someone else's picture is a much weaker thing.
 
-- Too narrow
+#### Who takes part
 
-- No longer valuable
+Include the people who can fund it, build it, run it, use it, block it or be harmed by it. That usually means the sponsor, customers or end users, the product owner, the project team, operations, and groups affected by the change.
 
-The PM’s role is to realign the vision so execution still serves strategy.
+The last two are the ones most often left out. Operations inherits the result. Affected groups can stop it.
 
-#### Stakeholder Reality Check Model ####
+#### A five-move vision workshop
 
-Vision lives in people’s minds, not documents.
+**Move 1: Collect private answers.** Before any discussion, ask each person to write what success looks like and what failure looks like. Doing this silently stops the most senior voice from setting everyone's answer.
 
-Ask regularly:
+**Move 2: Compare the answers openly.** Put them side by side. The differences are not a problem to hide; they are the reason for the meeting.
 
-- Do stakeholders still agree on what “success” means?
+**Move 3: Map what each person gains and fears.** For each stakeholder, note how the vision supports or threatens their objectives:
 
-- Are teams making decisions consistent with the stated vision?
+| Stakeholder | Wants | The vision supports this when... | The vision threatens this when... |
+|---|---|---|---|
+| Marketing | Speed to market | Releases are frequent | Approval takes months |
+| Security | Compliance | Controls are built in | "Fast" means "skip review" |
+| Finance | Cost control | Value is staged and measured | Success has no price limit |
 
-- Are priorities being justified using the vision — or ignored?
+A shared vision reflects a balance among these, not the loudest voice.
 
-Misalignment here is an early warning that the vision is outdated or unclear.
+**Move 4: Draft together.** Use a structure so the group argues about substance, not style. Three well-known ones:
 
+| Technique | How it works | Best when |
+|---|---|---|
+| **Elevator statement** (popularized by Geoffrey Moore) | *For* [target user] *who* [need], *the* [product] *is a* [category] *that* [benefit]. *Unlike* [alternative], *ours* [difference]. | A product competes with alternatives |
+| **Vision box** (associated with Jim Highsmith) | The group designs the retail box for the product: name, picture, three main benefits | The group is new or thinks visually |
+| **Press release from the future** | Write the announcement you hope to publish on launch day, including a quote from a delighted user | Outcomes are fuzzy and need to become concrete |
 
+**Move 5: Test for real understanding.** Never ask "Does everyone agree?" It invites a polite yes. Ask:
 
-Keeping the vision current is less about formal documentation and more about continuous sense‑making. A good project manager regularly checks whether the vision still reflects reality, business priorities, and stakeholder expectations, and then acts deliberately.
+- "How would you explain this to your team?"
+- "What would this vision make us say no to?"
+- "Which part helps you, and which part worries you?"
+- "If we saw this failing a year from now, what would we notice first?"
 
-- The first step is to revalidate the vision at meaningful moments, not constantly and not only at the start. Phase transitions, major change requests, budget revisions, or external shocks (regulatory, market, or technological) are natural checkpoints. At these moments, the PM should pause and ask whether the vision still describes the right outcome — and if not, adjust it consciously rather than letting delivery drift.
+#### Where the vision lives
 
-- A current vision should also function as a decision filter. Teams should be able to use it to decide what to approve, what to defer, and what to stop. When the vision no longer helps answer everyday questions, it has become outdated, even if it still sounds inspiring.
+- **Predictive projects:** purpose and high-level success criteria are recorded in the charter, and detailed objectives in the project management plan.
+- **Agile projects:** the product vision is owned by the product owner, shaped with stakeholders, and made visible next to the product roadmap. In Scrum, the **Product Goal** describes a future state of the product and sits in the Product Backlog; each **Sprint Goal** is a step toward it.
+- **Hybrid projects:** one vision covers the whole. Different delivery approaches must not produce different destinations.
 
-- Finally, when the vision is updated, communication is critical. Stakeholders and teams need to understand why the vision changed, what remains stable, and how this will affect priorities and decisions. Clear communication preserves trust and prevents confusion or resistance.
+> **Exam trap:** In Scrum, the product owner is accountable for developing and communicating the Product Goal. The Scrum Master does not write it, and the developers do not receive it as a fixed order. Look for the answer where the product owner collaborates.
 
-The table below summarizes how to keep the vision current in practice:
+#### The team charter
 
-| Focus Area | What the PM Actively Does | Outcome |
-| :--- | :--- | :--- |
-| **Revalidation** | Reviews the vision at key project moments | Vision stays relevant and intentional |
-| **Decision-Making** | Uses the vision to guide trade-offs | Consistent and aligned decisions |
-| **Communication** | Explains changes clearly and early | Stakeholder trust and clarity |
+The vision says where. The **team charter** (also called a social contract or working agreement) says how the team will travel: values, decision rules, communication norms, conflict handling and definitions of "ready" and "done". The team writes it. A charter written *for* a team by its manager misses the point, and on the exam it is usually a wrong answer.
 
+#### Culture: why the same words land differently
+
+Edgar Schein described culture in three layers:
 
 ```mermaid
-flowchart LR
-    A[Keep the Vision Current - Continuous Sense-Making]:::core
-
-    A --> B[Revalidate at Key Moments]:::step
-    B --> B1[Phase transitions]
-    B --> B2[Major change requests]
-    B --> B3[Budget or scope shifts]
-    B --> B4[External shocks - market, regulatory, tech]
-
-    B --> C[Decision Filter]:::step
-    C --> C1[Approve what fits the vision]
-    C --> C2[Defer what adds no value]
-    C --> C3[Stop what no longer aligns]
-
-    C --> D[Communicate Clearly]:::step
-    D --> D1[Why the vision changed]
-    D --> D2[What remains stable]
-    D --> D3[How priorities & decisions change]
-
-    D --> E[Outcomes]:::outcome
-    E --> E1[Relevant & intentional vision]
-    E --> E2[Aligned decisions]
-    E --> E3[Stakeholder trust & clarity]
-
-    classDef core fill:#f5f5f5,stroke:#333,stroke-width:2px
-    classDef step fill:#e0e0e0,stroke:#555
-    classDef outcome fill:#ffffff,stroke:#777,stroke-dasharray: 5 5
+flowchart TB
+    A["<b>Artifacts</b><br/>what you can see: dress, layout, rituals, tools"]
+    B["<b>Espoused values</b><br/>what people say matters"]
+    C["<b>Basic underlying assumptions</b><br/>what people take for granted"]
+    A --- B --- C
 ```
 
-### 1.4 Break down situations to identify the root cause of a misunderstanding of the vision. ###
+The deepest layer drives behaviour. An organization may display posters about innovation (artifact), say it welcomes experiments (espoused value) and still assume that anyone who fails once will not be promoted (assumption). A vision that depends on experimentation will quietly die there. When words and behaviour disagree, look one layer down.
 
-In PMP terms, misunderstanding the vision rarely happens because people are careless or resistant. Much more often, it happens because the vision was interpreted differently by different stakeholders.
+---
 
-Subtask 1.4 is about slowing down when confusion appears and breaking the situation into parts so you can understand why people are no longer aligned. A good project manager does not immediately correct people or restate the vision louder. Instead, they investigate the root cause of the misunderstanding and address it at the right level.
+### 1.2 Promote the shared vision
 
-You usually notice a misunderstanding of the vision when:
+Saying it once does not make it stick. New people join, urgent work crowds out important work, and memory edits things.
 
-- Teams make decisions that technically follow the plan but feel “off”
+#### Make it short enough to repeat
 
-- Stakeholders approve changes that dilute business value
+Turn the full statement into a phrase people can say without looking: three to seven words is a useful guide. A statement such as "Deliver a secure, always-available shop that customers enjoy using" might become "Safe, open, easy."
 
-- Different groups describe project success in different ways
+The test of a phrase is not whether it sounds good. It is whether someone can use it to settle an argument.
 
-- Priorities shift without anyone clearly challenging them
+#### Put it where decisions happen
 
-But these are symptoms, not root causes.
+| Place | How the vision appears |
+|---|---|
+| Kickoff | The sponsor explains why; the team asks questions |
+| Task board or information radiator | Printed above the work |
+| Sprint planning and review | The Sprint Goal is linked to the Product Goal |
+| Change requests | A required line: "How does this serve the vision?" |
+| Status reports | One sentence on outcomes before any metrics |
+| Onboarding | Explained by a person, not attached to an email |
+| Recognition | "This fix matters because customers must be able to trust us" |
 
-#### The 5 Whys (Root Cause Analysis) ####
+#### Lead by example
 
-A simple but powerful technique used to dig beneath surface explanations. Instead of stopping at the first answer, the PM keeps asking “Why?” until the real cause is visible. For example:
+People believe what you trade away for the vision more than what you say about it. If the vision is reliability and you ship with known failures to hit a date, the team now knows the real vision is the date.
 
-- The team built the wrong feature.
+This is **accountable leadership**, one of the principles in the *PMBOK® Guide*, Eighth Edition. It connects to **transformational leadership**, which Bernard Bass and Bruce Avolio described with four behaviours:
 
-1. Why? Because requirements emphasized speed over quality.
+| Behaviour | Applied to the vision |
+|---|---|
+| Idealized influence | Act in line with it, especially when it costs something |
+| Inspirational motivation | Describe the future vividly and link daily work to it |
+| Intellectual stimulation | Invite the team to find better ways to reach it |
+| Individualized consideration | Show each person where they fit |
 
-2. Why? Because stakeholders believed early delivery mattered more than reliability.
+#### Early wins
 
-3. Why? Because the vision never clearly defined what “success” meant.
+A small, visible result that serves the vision turns belief into evidence. John Kotter's eight-step change model includes both communicating the vision and generating short-term wins for this reason. In adaptive delivery, each increment is a chance to show the future arriving.
 
-**Root cause:** an unclear or incomplete vision, not a delivery failure.
+A good early win is **real** (users or operators notice), **connected** (it clearly serves the vision) and **honest** (it does not borrow quality from later work).
 
-This model is excellent for PMP questions because it shows structured thinking instead of blame.
+#### Make sense of events
 
-#### Shannon–Weaver Communication Model (Simplified) ####
+Karl Weick's work on **sensemaking** explains that people build meaning after things happen, and prefer a plausible story to a perfect one. If you do not explain what a setback or a change means for the vision, the corridor will explain it for you.
 
-This classic model explains how messages degrade between sender and receiver.
+---
 
-Vision misunderstandings often occur because of:
+### 1.3 Keep the vision current
 
-- Noise (organizational stress, politics, time pressure)
+A current vision is stable enough to guide and honest enough to change.
 
-- Different frames of reference (business vs technical vs operational)
+#### When to revalidate
 
-- Assumptions filling in missing information
+Not every week, and not only once. Revalidate at moments that can change the answer:
 
-**The vision may have been sent, but not received as intended.** Misunderstandings are usually communication failures, not competence issues.
+- A phase gate or the start of a new release
+- A major change request
+- A significant budget or funding change
+- New regulation, competitors, technology or political priorities
+- A change of sponsor or key stakeholders
+- Feedback showing users need something different
 
+#### The EAT check
 
-When you suspect a vision misunderstanding, break the situation into three layers:
+A quick lens with three questions:
 
-| Layer | What to Examine | Typical Root Cause |
-| :--- | :--- | :--- |
-| **Message** | How the vision was expressed | Too abstract, too vague, too technical |
-| **Interpretation** | How different groups understood it | Conflicting mental models, assumptions |
-| **Application** | How people used it in decisions | Local optimization over shared value |
+| Letter | Ask | Signals |
+|---|---|---|
+| **E**nvironment | Has the context changed? | Regulation, mergers, budget cuts, new competitors |
+| **A**ssumptions | Are our starting beliefs still true? | Demand, capacity, supplier or technology assumptions failing |
+| **T**rends | What is emerging that we ignored? | Shifts in customer behaviour or technology |
 
-This breakdown helps the PM decide where to intervene.
-
-Practical Ways to Identify the Root Cause on the Job:
+#### The vertical check
 
 ```mermaid
-%% Flowchart in Mermaid syntax
-graph LR
-    %% Set graph direction (Top Down)
-
-    subgraph Diagnosing Vision Problems
-        direction LR
-
-        A[1. Listen Before You Correct] --> B("Ask stakeholders/team to explain vision in own words. Differences in language reveal diverging understanding.")
-
-        B --> C[2. Trace Decisions Backward]
-        C --> D("Pick a decision. Ask: What was optimized? Which part of the vision justified it? Struggle indicates non-actionable vision.")
-
-        D --> E[3. Look for Hidden Assumptions]
-        E --> F("Misunderstandings stem from unstated beliefs like: 'Speed > Quality,' 'Cost > UX,' or 'Compliance > Value.'")
-
-        F --> G[4. Separate Strategy from Execution]
-        G --> H("If vision is clear but delivery fails, the root cause is delivery constraints overriding intent, not the vision itself.")
-    end
-
-    %% Add the iterative process loop
-    subgraph Iterative Process
-        direction LR
-        I[Review/Refine]
-        H -- Feedback loop --> I
-        I -- Refined Vision --> A
-    end
+flowchart TB
+    S["<b>Strategy</b><br/>why the organization invests"] --> V["<b>Vision</b><br/>what success looks like here"]
+    V --> E["<b>Execution</b><br/>what teams deliver this month"]
+    E -. "evidence and feedback" .-> V
+    V -. "is the project still justified?" .-> S
 ```
+
+If strategy moves, the vision may be aiming at something nobody wants any more. If execution drifts, the vision is fine but the work is not serving it. These need different responses, so find out which one you have.
+
+#### How to change it properly
+
+1. **Gather evidence** of what changed.
+2. **Assess the impact** on benefits, scope, schedule, cost and people.
+3. **Take it to those with authority**: the sponsor, the governance body or, for a product vision, the product owner with stakeholders.
+4. **Follow change control** if baselines or the charter are affected.
+5. **Communicate** what changed, why, what stays the same and what happens to priorities.
+
+If the evidence shows that the project can no longer deliver worthwhile value, the right conversation may be about stopping it. That decision belongs to governance, and raising it is part of your job.
+
+> **Exam trap:** The project manager rarely rewrites the vision alone, and never ignores a strategic change to "protect the plan". Prefer *assess, then discuss with the right people*.
+
+---
+
+### 1.4 Find the root cause of a misunderstanding
+
+Misunderstanding is usually not laziness or resistance. More often, people received the same words and built different pictures.
+
+#### Leading indicators
+
+Notice these before the damage shows:
+
+- Different groups describe success differently
+- Decisions follow the plan but feel wrong
+- Key stakeholders stop attending or stop responding
+- Changes are approved that dilute the intended value
+- "That's not what I meant" appears in reviews
+- The team cannot say why a high-priority item is high priority
+
+#### The ladder of inference
+
+Chris Argyris described how people climb from facts to action, usually in seconds and without noticing:
+
+```mermaid
+flowchart BT
+    A["1. Observable data"] --> B["2. Data I select"]
+    B --> C["3. Meaning I add"]
+    C --> D["4. Assumptions I make"]
+    D --> E["5. Conclusions I draw"]
+    E --> F["6. Beliefs I adopt"]
+    F --> G["7. Actions I take"]
+    F -. "beliefs steer what I notice next" .-> B
+```
+
+One sentence, "We need consistent reporting across regions", can produce three ladders:
+
+- "Head office is ending our independence."
+- "They do not trust our numbers."
+- "Finally, data I can compare."
+
+To help someone down the ladder, ask what they actually saw or heard, then what it meant to them. Do not start by telling them they are wrong.
+
+#### Where did the message break?
+
+The classic Shannon–Weaver communication model reminds us that a message passes from sender to receiver through a channel affected by **noise**. For a vision, check three layers:
+
+| Layer | Examine | Typical root cause | Fix |
+|---|---|---|---|
+| **Message** | How the vision was expressed | Vague, abstract or full of jargon | Rewrite it with the group |
+| **Interpretation** | What each group understood | Different mental models or hidden assumptions | Facilitate a comparison |
+| **Application** | How it is used in decisions | Local targets or incentives override it | Change the decision rules or incentives |
+
+The third layer is easy to miss. People may understand the vision perfectly and still act against it because their bonus, contract or manager rewards something else.
+
+#### Tools for digging
+
+**Five Whys** (associated with Sakichi Toyoda and the Toyota Production System):
+
+> The team built the wrong feature.
+> 1. Why? They optimized for speed of entry.
+> 2. Why? They understood staff efficiency to be the priority.
+> 3. Why? The first workshop was attended by staff managers only.
+> 4. Why? Customers were not identified as vision stakeholders.
+>
+> **Root cause:** a gap in who shaped the vision, not a coding error.
+
+Stop when you reach a cause you can act on. Five is a habit, not a law.
+
+A **cause-and-effect (Ishikawa or fishbone) diagram** is better when there are several causes at once: group them under headings such as people, process, communication, incentives and environment.
+
+**Tracing a decision backward** is often the quickest test. Choose a recent decision and ask: what did we optimize, and which part of the vision justified it? If nobody can answer, the vision is not usable yet.
+
+---
+
+### Predictive, agile and hybrid at a glance
+
+| | Predictive | Agile | Hybrid |
+|---|---|---|---|
+| Vision form | Purpose and success criteria in the charter | Product vision and Product Goal | One overarching vision with approach-specific goals |
+| Main shaper | Sponsor and project manager with stakeholders | Product owner with stakeholders and team | Sponsor, project manager and product owner together |
+| Reinforced through | Kickoff, phase reviews, reports | Planning, reviews, information radiators | Joint reviews that connect both streams |
+| Revisited | At phase gates and major changes | Continually, as feedback arrives | Both, on a shared calendar |
+
+### Exam traps and reliable instincts
+
+These are study heuristics, not official scoring rules. Read the scenario first.
+
+| When the scenario shows... | Lean toward... | Be suspicious of... |
+|---|---|---|
+| Stakeholders describe different outcomes | Bringing them together to build shared understanding | Sending the charter again |
+| A new team member seems lost | A conversation that explains purpose and their part | "Read the plan" |
+| The team delivers features nobody values | Checking the vision and priorities with the product owner | Working faster |
+| A strategic shift occurs | Assessing impact and engaging the sponsor | Carrying on unchanged, or cancelling on your own |
+| One stakeholder rejects the direction | Finding out why, privately if needed | Escalating immediately |
+| Misalignment keeps returning | Root cause analysis | Repeating the same presentation |
+
+---
+
+## 📖 Story: what happened next
+
+> *The Crossing, episode 1: The thing we would say no to*
+>
+> On Monday Nadia did not rewrite the plan. She booked the old ticket hall, which smelled of diesel and wet rope, and invited eleven people, including Sam Reyes and Colin Pryce, the mayor of Northbank, whom nobody had thought to ask.
+>
+> Her mentor, a retired project manager named Yusuf Demir, gave one piece of advice on the phone. "Don't let them talk first. Let them write."
+>
+> She gave everyone a card. *It is three years from now and Tidewater has failed. What happened?*
+>
+> Tom wrote: *Boats too clever to run in fog.* Sam wrote: *Fewer crew, then an accident.* Pryce wrote: *Northbank got the old timetable with new paint.* Dele wrote: *Grant repaid.* Ruth looked at her card for a long time and wrote: *We opened it, and nobody noticed any difference.*
+>
+> Marek wrote: *We built an ordinary boat.*
+>
+> When the cards were on the wall, the room went quiet. Then Tom read Pryce's card aloud and said, "If the 07:10 doesn't go, his people lose a day's pay. That's the thing, isn't it? Whether it goes."
+>
+> It took two hours and one raised voice to reach four words: **Every crossing, dependable.**
+>
+> Marek objected. "That says nothing about emissions."
+>
+> "The boats are electric," said Nadia. "That part is decided. What happens when your hull design saves six percent of energy and takes longer to repair?"
+>
+> Marek was quiet. "Then I suppose it loses," he said, not happily.
+>
+> That was how she knew the words worked. They could make someone lose.
+>
+> Sam stayed behind. "Dependable for who?" they asked. "Passengers. Fine. And the people who make it dependable?"
+>
+> Nadia did not have an answer, and said so. She wrote the question on a fresh card and pinned it beside the other four words.
+>
+> She had a vision. She also had an engineer nursing a grievance and a crew waiting to see what the question card turned into. Both would be back.
+
+**Check your Monday sentence.** Did it involve other people before it involved a document?
+
+---
+
+## 📝 Practice
+
+Choose one answer unless the question says otherwise. Allow about 80 seconds per question.
+
+**Question 1.** A project manager joins a predictive project after the charter has been signed. Interviews show that three department heads each believe the project's main goal is something different. What should the project manager do **first**?
+
+- A. Send the signed charter to the department heads and ask them to reread it.
+- B. Bring the department heads together to compare their expectations against the project's purpose.
+- C. Escalate to the sponsor and ask them to decide which department is right.
+- D. Add all three goals to the scope so that no department is disappointed.
+
+**Question 2.** During a sprint review, a developer says, "I have finished every item I was given, but I have no idea what this product is supposed to achieve." Who is **accountable** for communicating the Product Goal?
+
+- A. The product owner
+- B. The project sponsor
+- C. The Scrum Master
+- D. The developers as a group
+
+**Question 3.** Halfway through a hybrid project, a new law makes one of the main intended benefits impossible to achieve. What should the project manager do?
+
+- A. Continue delivery, because the baselines are already approved.
+- B. Rewrite the vision and tell the team at the next stand-up.
+- C. Close the project and release the team.
+- D. Assess the impact on the vision and benefits, and review options with the sponsor and key stakeholders.
+
+**Question 4. (Choose two.)** A project manager wants to check whether stakeholders truly share the vision. Which two actions give the most reliable evidence?
+
+- A. Ask each stakeholder to explain the vision in their own words.
+- B. Ask at the end of the kickoff whether anyone disagrees.
+- C. Ask stakeholders what the vision would lead them to reject.
+- D. Confirm that everyone opened the email containing the vision statement.
+- E. Collect signatures on the meeting attendance sheet.
+
+**Question 5.** A team repeatedly builds features that are technically correct but do not help customers. The vision statement was agreed six months ago and is displayed on the wall. What is the **best** next step?
+
+- A. Trace several recent priority decisions back to the vision to find where the link breaks.
+- B. Replace the two developers who build most of the features.
+- C. Print a larger copy of the vision and repeat it at every meeting.
+- D. Add a second approval step before any feature is started.
+
+**Question 6 (graphic-based).** A project manager asks four groups to rank what matters most about a new patient booking system (1 = most important).
+
+| Outcome | Patients | Doctors | Finance | IT |
+|---|---|---|---|---|
+| Shorter waiting time | 1 | 2 | 4 | 4 |
+| Fewer missed appointments | 3 | 1 | 1 | 3 |
+| Lower operating cost | 4 | 4 | 2 | 2 |
+| Stable, secure system | 2 | 3 | 3 | 1 |
+
+What does the table indicate, and what should the project manager do?
+
+- A. Patients are the end users, so adopt their ranking as the vision.
+- B. Average the rankings and publish the result as the vision.
+- C. Fewer missed appointments has two first places, so it is now approved.
+- D. No outcome is ranked first by everyone; facilitate a discussion about the trade-offs and agree a shared priority.
+
+### Case set (questions 7–9)
+
+*A city library service is replacing its lending system and redesigning two branches. The system is delivered iteratively; the building work is predictive. The charter states the purpose as "a modern library". Eight months in, the architect is designing quiet study space, the product owner is prioritizing remote borrowing, and a community group, never consulted, has started a petition to keep the children's area. The sponsor has just been replaced.*
+
+**Question 7.** What is the most likely root cause of the divergence?
+
+- A. The building and system teams use different delivery approaches.
+- B. The stated purpose is too vague to guide trade-offs and was not shaped with everyone affected.
+- C. The product owner has too much authority.
+- D. The new sponsor has not yet signed the charter.
+
+**Question 8.** What should the project manager do about the community group?
+
+- A. Treat the petition as a communication issue and publish a press release.
+- B. Refer the group to the architect, since the concern is about the building.
+- C. Wait until the petition is formally submitted.
+- D. Engage the group to understand its needs and include it in revisiting the vision.
+
+**Question 9.** With a new sponsor in place, which action best keeps the vision current?
+
+- A. Let the sponsor write a new vision alone, as the role's authority allows.
+- B. Ask the sponsor to endorse the existing statement to avoid reopening decisions.
+- C. Present the vision, its assumptions and the open disagreements to the sponsor, and revalidate them together with key stakeholders.
+- D. Freeze the building work and the backlog until the sponsor's first quarterly review.
+
+**Question 10 (matching).** Match each situation to the best tool.
+
+| Situation | Tool |
+|---|---|
+| 1. A new group needs to picture a product together | P. Ladder of inference |
+| 2. One defect seems to come from a chain of causes | Q. Vision box |
+| 3. Two people read opposite intentions into the same announcement | R. Team charter |
+| 4. The team needs agreed rules for how to work and decide | S. Five Whys |
+
+---
+
+## ✅ Answers
+
+**1: B.** The divergence is about purpose, so build understanding among the people who disagree. A repeats a message that already failed to create alignment. C escalates before you have tried to resolve it. D turns a vision problem into a scope problem.
+
+**2: A.** The product owner is accountable for developing and explicitly communicating the Product Goal. The Scrum Master helps the team and organization apply Scrum, the sponsor funds and supports, and the developers contribute but do not hold this accountability.
+
+**3: D.** A changed environment calls for impact assessment and a decision by the right people. A ignores value. B changes direction without authority or collaboration. C may turn out to be right, but not without assessment and governance.
+
+**4: A and C.** Both require people to *use* the vision. B invites silence. D and E measure exposure and attendance, not understanding.
+
+**5: A.** The statement exists and is visible, so the question is why it does not affect decisions. Tracing decisions shows whether the problem is the message, the interpretation or the incentives. C adds volume, B blames people without evidence, and D adds process without finding a cause.
+
+**6: D.** The groups disagree, which is useful information. A ignores the others, C treats a count as a decision, and B produces a compromise nobody has discussed or committed to.
+
+**7: B.** "A modern library" lets every party build its own picture, and an affected group was left out. Different approaches can share one vision (A). Nothing shows excess authority (C) or an unsigned charter being the cause (D).
+
+**8: D.** The group is a stakeholder with a real interest. A treats a design and value problem as public relations, B hands off your responsibility and C lets opposition harden.
+
+**9: C.** A sponsor change is a natural moment to revalidate, openly and collaboratively. B protects the statement rather than testing it, A drops the other stakeholders and D stops value delivery without reason.
+
+**10: 1-Q, 2-S, 3-P, 4-R.**
+
+**Score yourself:** 9–10 correct, move on. 7–8, reread the sections you missed. Below 7, read the lesson again tomorrow and retake the questions from memory of the principles, not of the letters.
+
+---
+
+## 🧾 Recap
+
+**In one line:** build the vision with people, use it in decisions, check that it is still true, and when people diverge, find out why.
+
+| Enabler | Remember |
+|---|---|
+| 1.1 Ensure | Co-create; private answers first; test by asking what it would reject |
+| 1.2 Promote | Short phrase; put it where decisions happen; act on it; show early wins |
+| 1.3 Keep current | Revalidate at meaningful moments; EAT; sponsor and governance; explain changes |
+| 1.4 Root cause | Listen first; message, interpretation, application; ladder of inference; Five Whys |
+
+**Flashcards**
+
+| Front | Back |
+|---|---|
+| What does the charter do that a vision does not? | Formally authorizes the project and the project manager |
+| Output or outcome: "a new app"? | Output |
+| Who is accountable for the Product Goal in Scrum? | The product owner |
+| Who writes the team charter? | The team |
+| Schein's three layers? | Artifacts, espoused values, basic underlying assumptions |
+| First move when stakeholders see different goals? | Bring them together and surface the differences |
+| Three places a vision can break? | Message, interpretation, application |
+
+### Go further (free)
+
+- The Scrum Guide: <https://scrumguides.org>
+- Manifesto for Agile Software Development and its principles: <https://agilemanifesto.org>
+- PMP Examination Content Outline, July 2026: available from PMI at <https://www.pmi.org>
+
+---
+
+*PMP and PMBOK are registered marks of the Project Management Institute, Inc. This book is independent and is not endorsed by PMI. The story, its characters and all practice questions are fictional and original.*
