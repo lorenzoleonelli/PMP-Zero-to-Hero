@@ -39,7 +39,7 @@ The part budgets add up to 185,000 words at most; trim toward 170,000 as chapter
 4. Plan and manage resources
 5. Plan and manage procurement
 6. Plan and manage finance
-7. Plan and optimize quality of products and deliverables
+7. Plan and optimize quality of products and deliverables of products and deliverables
 8. Plan and manage schedule
 9. Evaluate project status
 10. Manage project closure

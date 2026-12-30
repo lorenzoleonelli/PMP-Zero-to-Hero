@@ -10,7 +10,7 @@ from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "PART6 - MOCK EXAM"
+OUT = ROOT / "7 - MOCK EXAM"
 LETTERS = "ABCDE"
 MATCH = "PQRS"
 DOMAIN = {"1": "People", "2": "Process", "3": "Business Environment"}
@@ -133,10 +133,10 @@ def main():
         span = f"{first} to {number}"
         ranges.append(span)
         assert span == ["1 to 60", "61 to 120", "121 to 180"][section - 1], (section, span)
-        (OUT / f"Chapter{section + 1}_ Questions {span}.md").write_text(
+        (OUT / f"{section + 1:02d} - Questions {span}.md").write_text(
             page(f"Questions {span}", f"**Mock exam, section {section}** | Time allowed: 80 minutes. "
                  "Choose one answer unless the question says otherwise.", "\n\n".join(questions)), encoding="utf-8")
-        (OUT / f"Chapter{section + 4}_ Answers {span}.md").write_text(
+        (OUT / f"{section + 4:02d} - Answers {span}.md").write_text(
             page(f"Answers {span}", f"**Mock exam, section {section}** | Open only after finishing the section.",
                  "\n\n".join(answers)), encoding="utf-8")
 
@@ -164,7 +164,7 @@ A multiple-response or matching question counts only if every part is right.
 ## Reading your result
 
 This score does not predict your exam result: PMI does not publish a pass percentage, and these questions have not been statistically calibrated. Use it to find weak areas. Each answer names its domain and task, so go back to those chapters. As a study rule of thumb, aim for about three quarters or better in **every** domain on your first sitting, and check that your flagged guesses are not carrying the score."""
-    (OUT / "Chapter1_ Instructions and score sheet.md").write_text(
+    (OUT / "01 - Instructions and score sheet.md").write_text(
         page("Instructions and Score Sheet", "**Mock exam** | 180 questions, 240 minutes", body), encoding="utf-8")
 
     print("questions", number, dict(domains), dict(approaches), "tasks", len(tasks), "letters", letters_used)

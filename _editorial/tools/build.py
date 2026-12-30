@@ -13,7 +13,7 @@ ASSETS = ROOT / "assets"
 TEAL, INK, DARK, MID, LIGHT, PALE = "#009688", "#212121", "#616161", "#BDBDBD", "#EEEEEE", "#FAFAFA"
 FONT = "Segoe UI, Helvetica Neue, Arial, sans-serif"
 
-FOLDERS = {"T": "PART5 - TOOLKIT", "M": "PART6 - MOCK EXAM", "S": "PART0 - START HERE", "F": "PART1 - FOUNDATIONS", 1: "DOMAIN1 - PEOPLE", 2: "DOMAIN2 - PROCESS", 3: "DOMAIN3 - BUSINESS ENVIRONMENT"}
+FOLDERS = {"T": "6 - TOOLKIT", "M": "7 - MOCK EXAM", "S": "1 - START HERE", "F": "2 - FOUNDATIONS", 1: "3 - DOMAIN 1 - PEOPLE", 2: "4 - DOMAIN 2 - PROCESS", 3: "5 - DOMAIN 3 - BUSINESS ENVIRONMENT"}
 # Parts before the domains use "Chapter" numbering and have no exam weight.
 PARTS = {"S": "START HERE", "F": "FOUNDATIONS", "T": "TOOLKIT", "M": "MOCK EXAM"}
 
@@ -36,13 +36,13 @@ CHAPTERS = [
     (1, 6, "Manage stakeholder expectations", "Manage stakeholder expectations"),
     (1, 7, "Help ensure knowledge transfer", "Help ensure knowledge transfer"),
     (1, 8, "Plan and manage communication", "Plan and manage communication"),
-    (2, 1, "Develop an integrated plan and plan delivery", "Develop an integrated plan and plan delivery"),
+    (2, 1, "Develop an integrated project management plan and plan delivery", "Develop an integrated project management plan and plan delivery"),
     (2, 2, "Develop and manage project scope", "Develop and manage project scope"),
     (2, 3, "Help ensure value-based delivery", "Help ensure value-based delivery"),
     (2, 4, "Plan and manage resources", "Plan and manage resources"),
     (2, 5, "Plan and manage procurement", "Plan and manage procurement"),
     (2, 6, "Plan and manage finance", "Plan and manage finance"),
-    (2, 7, "Plan and optimize quality", "Plan and optimize quality"),
+    (2, 7, "Plan and optimize quality of products and deliverables", "Plan and optimize quality of products and deliverables"),
     (2, 8, "Plan and manage schedule", "Plan and manage schedule"),
     (2, 9, "Evaluate project status", "Evaluate project status"),
     (2, 10, "Manage project closure", "Manage project closure"),
@@ -53,7 +53,7 @@ CHAPTERS = [
     (3, 5, "Plan and manage risk", "Plan and manage risk"),
     (3, 6, "Continuous improvement", "Continuous improvement"),
     (3, 7, "Support organizational change", "Support organizational change"),
-    (3, 8, "Evaluate external environment changes", "Evaluate external environment changes"),
+    (3, 8, "Evaluate external business environment changes", "Evaluate external business environment changes"),
     ("T", 1, "Formulas", "Formulas"),
     ("T", 2, "Artifacts and documents", "Artifacts and documents"),
     ("T", 3, "Agile and contracts", "Agile and contracts"),
@@ -119,7 +119,7 @@ def unit(domain):
 
 
 def filename(domain, task, name):
-    return f"{unit(domain)}{task}_ {name}.md"
+    return f"{task:02d} - {name}.md"
 
 
 def build_assets():
