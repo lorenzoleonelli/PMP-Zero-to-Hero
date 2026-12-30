@@ -84,3 +84,5 @@ The part budgets add up to 185,000 words at most; trim toward 170,000 as chapter
 
 Mock exam: edit `_editorial/mock/part*.txt`, then run `tools/mock.py` and `tools/build.py`.
 Keep wrong options as long as right ones: the longest option must not point to the answer.
+
+Recheck before each release: question count and breaks (outline PDF says 185 questions and two 5-minute breaks; prep sites say 180 and two 10-minute breaks), training eligibility rules, fees.

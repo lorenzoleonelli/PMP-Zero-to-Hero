@@ -49,7 +49,7 @@ You need project leadership experience and project management training. Experien
 | Bachelor's degree or higher, or equivalent | At least 36 months |
 | Degree from a programme accredited by PMI's Global Accreditation Center | At least 24 months |
 
-**Training:** at least 35 hours aligned to the outline, completed before certification is granted. Courses from authorized training partners, universities, employers, training companies and self-paced courses with a final assessment can qualify. **Books and practice exams alone do not.** Holders of an active CAPM certification need only 12 further hours.
+**Training:** at least 35 hours aligned to the outline, completed before certification is granted. Since 1 December 2026, a **live** course (in a classroom or online with an instructor) counts only if a PMI Authorized Training Partner, a China Registered Education Provider or an eligible accredited academic programme delivers it. **Self-paced** courses must include an end-of-course assessment and meet PMI's other conditions. Live training completed before that date remains eligible under the earlier rules. Check the provider in PMI's directory before you pay. **Books and practice exams alone do not.** Holders of an active CAPM certification need only 12 further hours.
 
 ## Writing the application
 

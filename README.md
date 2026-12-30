@@ -4,7 +4,7 @@
 
 A study book for the PMP certification exam, built on the Examination Content Outline that applies from July 2026. Each chapter has a lesson, original exam-style questions with explanations and a one-page recap, framed by a running story that is kept separate from the theory.
 
-**Status: work in progress.** All parts are written. The book has not yet had an independent technical review.
+**Status: work in progress.** All parts are written. Answer keys were re-checked and key facts verified on 30 December 2026. The book has not yet had a review by an independent certified practitioner.
 
 ## Contents
 
