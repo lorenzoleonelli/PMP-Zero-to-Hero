@@ -93,3 +93,7 @@ A study book for the PMP certification exam, built on the Examination Content Ou
 | 7 | [Answers 121 to 180](7%20-%20MOCK%20EXAM/07%20-%20Answers%20121%20to%20180.md) |
 
 *PMP and PMBOK are registered marks of the Project Management Institute, Inc. This book is independent and is not endorsed by PMI. The story, its characters and all practice questions are fictional and original.*
+
+## Licence
+
+Copyright © 2026 Lorenzo Leonelli. Licensed under [CC BY-NC-ND 4.0](LICENSE.md): share it with credit, not for commercial use and without changes.
