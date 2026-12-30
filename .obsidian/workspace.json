@@ -11,14 +11,12 @@
             "id": "160a7d6420932d5f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false
+                "file": "assets/d1t05.svg"
               },
-              "icon": "lucide-file",
-              "title": "README"
+              "icon": "lucide-image",
+              "title": "d1t05"
             }
           }
         ]
@@ -41,10 +39,12 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
-              "title": "Esplora risorse"
+              "title": "Esplora file"
             }
           },
           {
@@ -172,10 +172,10 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "switcher:Apri selezione rapida": false,
+      "switcher:Apri selettore rapido": false,
+      "daily-notes:Apri nota giornaliera": false,
       "graph:Apri vista grafo": false,
       "canvas:Crea nuova lavagna": false,
-      "daily-notes:Apri nota del giorno": false,
       "templates:Inserisci modello": false,
       "command-palette:Apri riquadro comandi": false,
       "bases:Crea nuova Base": false,
@@ -184,9 +184,51 @@
   },
   "active": "1fb89be0d111002e",
   "lastOpenFiles": [
-    "README.md",
-    "Senza nome.md",
-    "DOMAIN1 - PEOPLE/Task1_ Develop a common vision.md",
-    "DOMAIN1 - PEOPLE/Task2_ Manage conflicts.md"
+    "_editorial/tools/check.py",
+    "7 - MOCK EXAM/07 - Answers 121 to 180.md",
+    "7 - MOCK EXAM/06 - Answers 61 to 120.md",
+    "7 - MOCK EXAM/05 - Answers 1 to 60.md",
+    "7 - MOCK EXAM/04 - Questions 121 to 180.md",
+    "7 - MOCK EXAM/03 - Questions 61 to 120.md",
+    "7 - MOCK EXAM/02 - Questions 1 to 60.md",
+    "7 - MOCK EXAM/01 - Instructions and score sheet.md",
+    "7 - MOCK EXAM",
+    "6 - TOOLKIT/05 - Exam day.md",
+    "6 - TOOLKIT/04 - Glossary.md",
+    "6 - TOOLKIT/03 - Agile and contracts.md",
+    "6 - TOOLKIT/02 - Artifacts and documents.md",
+    "6 - TOOLKIT/01 - Formulas.md",
+    "6 - TOOLKIT",
+    "5 - DOMAIN 3 - BUSINESS ENVIRONMENT/08 - Evaluate external business environment changes.md",
+    "5 - DOMAIN 3 - BUSINESS ENVIRONMENT/07 - Support organizational change.md",
+    "5 - DOMAIN 3 - BUSINESS ENVIRONMENT/06 - Continuous improvement.md",
+    "5 - DOMAIN 3 - BUSINESS ENVIRONMENT/05 - Plan and manage risk.md",
+    "5 - DOMAIN 3 - BUSINESS ENVIRONMENT/04 - Remove impediments and manage issues.md",
+    "5 - DOMAIN 3 - BUSINESS ENVIRONMENT/03 - Manage and control changes.md",
+    "5 - DOMAIN 3 - BUSINESS ENVIRONMENT/02 - Plan and manage project compliance.md",
+    "5 - DOMAIN 3 - BUSINESS ENVIRONMENT/01 - Define and establish project governance.md",
+    "5 - DOMAIN 3 - BUSINESS ENVIRONMENT",
+    "4 - DOMAIN 2 - PROCESS/09 - Evaluate project status.md",
+    "4 - DOMAIN 2 - PROCESS/08 - Plan and manage schedule.md",
+    "4 - DOMAIN 2 - PROCESS/07 - Plan and optimize quality of products and deliverables.md",
+    "4 - DOMAIN 2 - PROCESS/06 - Plan and manage finance.md",
+    "4 - DOMAIN 2 - PROCESS/05 - Plan and manage procurement.md",
+    "4 - DOMAIN 2 - PROCESS",
+    "3 - DOMAIN 1 - PEOPLE",
+    "2 - FOUNDATIONS",
+    "1 - START HERE",
+    "assets/d1t03.svg",
+    "assets/d1t01.svg",
+    "assets/cover.svg",
+    "assets/answers.svg",
+    "_editorial/tools/mock.py",
+    "_editorial/tools/mock.py.tmp.18312.70431f8fc7b3",
+    "_editorial/mock/part3.txt",
+    "assets/pm07.svg",
+    "assets/pm06.svg",
+    "assets/pm05.svg",
+    "assets/pm04.svg",
+    "assets/pm03.svg",
+    "assets/pm02.svg"
   ]
 }
