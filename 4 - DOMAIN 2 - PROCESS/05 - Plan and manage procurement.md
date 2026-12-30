@@ -491,7 +491,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 3.** Target cost 200,000, target fee 20,000, share 70/30 (buyer/seller), actual cost 180,000. What is the seller's fee?
 
-- A. 14,000 in total
+- A. 14,000
 - B. 26,000
 - C. 34,000
 - D. 20,000

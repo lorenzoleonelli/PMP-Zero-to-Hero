@@ -458,7 +458,7 @@ Choose one answer unless the question says otherwise.
 **Question 3.** A risk has probability 0.3 and impact 50,000. What is the EMV?
 
 - A. 15,000
-- B. 50,000 in total
+- B. 50,000
 - C. 35,000
 - D. 1,500
 
@@ -471,7 +471,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 5.** To make certain an opportunity occurs, which strategy is used?
 
-- A. Enhance it
+- A. Enhance
 - B. Share
 - C. Accept
 - D. Exploit
@@ -541,7 +541,7 @@ Which has the higher expected net value?
 
 - A. Ignore it.
 - B. Escalate it to the appropriate owner.
-- C. Mitigate it by the team alone alone.
+- C. Mitigate it within the team alone.
 - D. Close it as impossible.
 
 **Question 14.** What is the main purpose of a risk audit?

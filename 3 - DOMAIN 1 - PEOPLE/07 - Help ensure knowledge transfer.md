@@ -409,7 +409,7 @@ Choose one answer unless the question says otherwise.
 - A. Externalization
 - B. Socialization
 - C. Combination
-- D. Internalization of knowledge
+- D. Internalization
 
 **Question 3.** When should lessons learned be captured?
 

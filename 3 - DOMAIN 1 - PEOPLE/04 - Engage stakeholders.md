@@ -446,7 +446,7 @@ Choose one answer unless the question says otherwise.
 - A. The work breakdown structure
 - B. The risk breakdown structure
 - C. The stakeholder engagement assessment matrix
-- D. The procurement statement of work document
+- D. The procurement statement of work
 
 **Question 4.** A project manager needs two days a week from an engineer whose manager is reluctant. The project manager has no authority over either. What is the **best** approach?
 
@@ -486,7 +486,7 @@ Which gap should worry the project manager **most**, given that the sponsor must
 
 - A. They have no attributes and can be ignored until they ask for involvement.
 - B. They have legitimacy and urgency, and are gaining power through an ally.
-- C. They have power only.
+- C. They have power but no other attribute.
 - D. They are a team member stakeholder.
 
 **Question 8.** What should the project manager do next?

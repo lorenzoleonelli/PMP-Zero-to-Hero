@@ -161,15 +161,15 @@ A principle is most useful when two of them seem to pull apart. A sponsor wants 
 **Question 6.** You discover that your own error caused a delay. Which principle applies most directly?
 
 - A. Scope
-- B. Schedule domain
-- C. Finance of work
+- B. Schedule
+- C. Finance
 - D. Be an accountable leader
 
 **Question 7.** Which document defines what the PMP exam measures?
 
 - A. The Scrum Guide
 - B. The Examination Content Outline
-- C. The Agile Manifesto for Software
+- C. The Manifesto for Agile Software
 - D. A company policy
 
 **Question 8.** Tailoring means:

@@ -381,7 +381,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 2.** From 100 responses, 50 score 9 or 10, 30 score 7 or 8 and 20 score 0 to 6. What is the Net Promoter Score?
 
-- A. 50 channels
+- A. 50
 - B. 80
 - C. 20
 - D. 30
@@ -389,7 +389,7 @@ Choose one answer unless the question says otherwise.
 **Question 3.** A system passes every acceptance test, but the support department says it cannot maintain it. Which statement is most accurate?
 
 - A. Support is not a customer because it does not pay.
-- B. The complaint should be rejected since tests passed immediately.
+- B. The complaint should be rejected because the tests passed.
 - C. An internal customer's expectations were not identified or addressed.
 - D. The product owner should be replaced.
 
@@ -461,7 +461,7 @@ Choose one answer unless the question says otherwise.
 
 - A. A final survey
 - B. A baseline measurement taken before the change
-- C. A bigger sample after launch taken
+- C. A larger sample taken after launch
 - D. A new contract with the same terms
 
 **Question 12.** A client is angry about a feature they believed was included. It is not in the written requirements. What should the project manager do **first**?
@@ -474,7 +474,7 @@ Choose one answer unless the question says otherwise.
 **Question 13.** A customer asks for a low-priority item to be promised for the next release. Which response is **most** appropriate?
 
 - A. Show where it sits in the backlog and explain that the product owner orders work by value.
-- B. Promise it to keep goodwill now and work out how to deliver it at a later date.
+- B. Promise it now to keep goodwill and work out delivery later.
 - C. Remove it from the backlog.
 - D. Ask a developer to do it privately.
 

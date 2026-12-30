@@ -472,7 +472,7 @@ Use for questions 1 to 4: BAC 600, PV 300, EV 240, AC 320.
 
 **Question 1.** What is the CPI?
 
-- A. 1.33 or so
+- A. 1.33
 - B. 0.80
 - C. 0.75
 - D. 1.25
@@ -486,7 +486,7 @@ Use for questions 1 to 4: BAC 600, PV 300, EV 240, AC 320.
 
 **Question 3.** If current cost performance continues, what is the EAC?
 
-- A. 680, in the same currency
+- A. 680
 - B. 600
 - C. 480
 - D. 800
@@ -496,7 +496,7 @@ Use for questions 1 to 4: BAC 600, PV 300, EV 240, AC 320.
 - A. 0.75
 - B. 1.00
 - C. About 1.29
-- D. About 0.78 so far
+- D. About 0.78
 
 **Question 5.** A one-time equipment failure caused an overrun; the remaining work is expected to go to plan. Which formula fits?
 
@@ -522,7 +522,7 @@ What best explains the slipping finish?
 **Question 7.** A task has been reported "90% complete" for four weeks. What would **best** prevent this?
 
 - A. Objective rules for earning progress, such as defined milestones
-- B. Asking more often whether it is on track or not
+- B. Asking more often whether the task is on track
 - C. Removing the task from reports until they are finished
 - D. Reporting 100%
 

@@ -481,7 +481,7 @@ A forecast overrun of 65,000 appears. Who decides?
 
 **Question 7.** Which is the **best** success metric?
 
-- A. "Customers will be happier" than they are with the present service today
+- A. "Customers will be happier than they are today"
 - B. "A great system"
 - C. "We will try to be faster"
 - D. "Average processing time falls from 6 to 3 days by June, measured in the case system"

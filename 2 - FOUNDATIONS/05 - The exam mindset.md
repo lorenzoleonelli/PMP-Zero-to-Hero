@@ -159,29 +159,29 @@ Note how many answers are asked for. Treat each option as true or false for the 
 
 - A. Schedule a workshop.
 - B. Update the lessons log with the date.
-- C. Ask for a status report from each team.
+- C. Ask each team for a status report.
 - D. Contain the exposure and alert the responsible people.
 
 **Question 4.** A matter is within your authority. What is usually weak?
 
-- A. Acting with the people involved who are affected
+- A. Acting with the people affected
 - B. Passing it straight to the sponsor
 - C. Recording the decision
 - D. Gathering facts
 
 **Question 5.** What should you identify first about delivery?
 
-- A. The font of the report used in the report
+- A. The font used in the report
 - B. The sponsor's age
 - C. Whether the scenario is predictive, agile or hybrid
-- D. The team's location only and time zones
+- D. The team's location and time zones
 
 **Question 6.** An option says "always escalate conflicts". How should you treat it?
 
 - A. With caution, because absolute rules rarely fit
 - B. As certainly correct
 - C. As an official rule
-- D. As the only agile answer that there is
+- D. As the only agile answer
 
 **Question 7.** You have no idea of the answer. What should you do?
 

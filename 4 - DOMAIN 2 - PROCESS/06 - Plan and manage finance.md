@@ -472,14 +472,14 @@ Choose one answer unless the question says otherwise.
 
 **Question 1.** The project budget consists of:
 
-- A. The cost baseline only and nothing more
+- A. The cost baseline only
 - B. Contingency only
 - C. The cost baseline plus management reserve
 - D. Actual cost plus forecast
 
 **Question 2.** A risk has a 25% probability and a cost impact of 80,000. What is its EMV?
 
-- A. 80,000 in total
+- A. 80,000
 - B. 20,000
 - C. 60,000
 - D. 25,000

@@ -592,7 +592,7 @@ Which should be crashed first?
 
 **Question 14.** SPI is 0.99 near the end of a project that is clearly two months late. Why?
 
-- A. The project is actually on time.
+- A. The project is in fact on time.
 - B. SPI is always accurate at the end and can be relied on to show the final position.
 - C. Money-based SPI tends toward 1.0 as remaining work is earned, so dates must also be checked.
 - D. The budget changed.

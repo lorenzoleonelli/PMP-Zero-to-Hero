@@ -147,7 +147,7 @@ Whatever the structure, four values from PMI's Code of Ethics and Professional C
 - A. Functional
 - B. Weak matrix
 - C. Project-oriented
-- D. Balanced matrix structure
+- D. Balanced matrix
 
 **Question 2.** Which is an enterprise environmental factor?
 
@@ -194,7 +194,7 @@ Whatever the structure, four values from PMI's Code of Ethics and Professional C
 **Question 8.** Which is a common weakness of a matrix?
 
 - A. Competing priorities from two managers
-- B. No specialists at all in the team
+- B. No specialists at all
 - C. No projects possible
 - D. No need to communicate
 

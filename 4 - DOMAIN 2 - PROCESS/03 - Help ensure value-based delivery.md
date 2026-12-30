@@ -508,7 +508,7 @@ The goal was to increase orders. What does the data suggest?
 
 - A. Before the change is introduced
 - B. A year after closure
-- C. Only if benefits disappoint fall short
+- C. Only if the benefits later disappoint
 - D. It is not needed
 
 **Question 8.** Which slice best represents incremental value?
@@ -553,7 +553,7 @@ The goal was to increase orders. What does the data suggest?
 
 **Question 13.** Invest 50,000 and receive 20,000 a year, undiscounted. What is the payback period?
 
-- A. 2 years years
+- A. 2 years
 - B. 3 years
 - C. 2.5 years
 - D. 4 years

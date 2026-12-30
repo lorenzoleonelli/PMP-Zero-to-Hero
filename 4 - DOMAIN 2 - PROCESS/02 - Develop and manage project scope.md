@@ -506,7 +506,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 4.** Which tool shows that every requirement is linked to a test?
 
-- A. Responsibility matrix for the team
+- A. A responsibility matrix for the team
 - B. Requirements traceability matrix
 - C. Network diagram
 - D. Stakeholder register
@@ -543,7 +543,7 @@ Which item should normally be done first?
 
 **Question 8.** During a sprint, a stakeholder asks a developer to add an urgent item. What should happen?
 
-- A. The developer adds it immediately and updates the board.
+- A. The developer adds it at once and updates the board.
 - B. The Scrum Master rewrites the Sprint Goal to include it.
 - C. The request goes to the product owner to consider against the goal and backlog.
 - D. It is rejected permanently.

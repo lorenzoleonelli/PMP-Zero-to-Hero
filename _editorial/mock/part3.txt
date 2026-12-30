@@ -213,7 +213,7 @@ Which document best shows that every requirement is covered by a test?
 + Requirements traceability matrix
 - Stakeholder register
 - Network diagram
-- Resource calendar list
+- Resource calendar
 = Traceability links each need to its delivery and verification.
 
 @@ 3.2 P

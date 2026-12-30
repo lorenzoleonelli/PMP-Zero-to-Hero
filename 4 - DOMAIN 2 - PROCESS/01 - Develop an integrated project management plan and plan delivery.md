@@ -480,7 +480,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 2.** Optimistic is 4 days, most likely 6, pessimistic 14. What is the beta (PERT) estimate?
 
-- A. 8 people
+- A. 8
 - B. 6
 - C. 9
 - D. 7

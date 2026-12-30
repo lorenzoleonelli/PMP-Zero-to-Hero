@@ -194,9 +194,9 @@ With several teams, the problem moves from the work inside a team to the work be
 
 **Question 2.** Which is the Scrum Master's concern?
 
-- A. Ordering the backlog items
+- A. Ordering the Product Backlog
 - B. Writing all the code
-- C. Approving the budget for it
+- C. Approving the budget
 - D. The team's effectiveness and removal of impediments
 
 **Question 3.** What is the commitment of the Increment?
@@ -204,11 +204,11 @@ With several teams, the problem moves from the work inside a team to the work be
 - A. Definition of Done
 - B. Sprint Goal
 - C. Product Goal
-- D. Project charter document
+- D. Project charter
 
 **Question 4.** A support team receives unpredictable requests daily. What may suit them?
 
-- A. A five-year baseline set at the start
+- A. A five-year baseline
 - B. A large phase gate
 - C. Kanban with limits on work in progress
 - D. One annual release

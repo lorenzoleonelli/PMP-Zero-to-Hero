@@ -391,7 +391,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 2.** Which is the correct order of PDCA?
 
-- A. Do, plan, act, check again
+- A. Do, plan, act, check
 - B. Check, plan, do, act
 - C. Act, check, do, plan
 - D. Plan, do, check, act
@@ -486,7 +486,7 @@ A new test practice began at iteration 3. What is the reasonable reading?
 
 **Question 14.** Double-loop learning means:
 
-- A. Doing the same fix twice time
+- A. Doing the same fix twice
 - B. Running two teams
 - C. Recording two lessons in the register
 - D. Questioning the underlying rules and assumptions, not only the error

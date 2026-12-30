@@ -123,7 +123,7 @@
 
 - A. Requirements traceability matrix
 - B. Network diagram
-- C. Resource calendar list
+- C. Resource calendar
 - D. Stakeholder register
 
 **Question 137.** Two organizations run a joint project, each with its own approval rules. What should be established first?

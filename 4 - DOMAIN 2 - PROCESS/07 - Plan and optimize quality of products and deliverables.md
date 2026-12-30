@@ -490,7 +490,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 4.** A control chart shows seven consecutive points above the mean, all within limits. What should the team do?
 
-- A. Nothing, since all are within limits between the two control limits
+- A. Nothing, since every point is within the control limits
 - B. Widen the limits
 - C. Delete the points
 - D. Investigate a possible non-random cause
@@ -567,7 +567,7 @@ What should be addressed first?
 
 **Question 13.** PDCA's "Check" step means:
 
-- A. Define standards for the first time used
+- A. Define standards for the first time
 - B. Fire those who made errors
 - C. Compare results with what was expected
 - D. Close the project

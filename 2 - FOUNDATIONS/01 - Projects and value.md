@@ -159,7 +159,7 @@ A library wants fewer people queuing. The **project** installs self-service retu
 
 **Question 1.** Which is a project?
 
-- A. Processing monthly payroll each month
+- A. Processing monthly payroll
 - B. Answering customer calls
 - C. Moving the company to new offices
 - D. Daily server backups
@@ -173,7 +173,7 @@ A library wants fewer people queuing. The **project** installs self-service retu
 
 **Question 3.** Related projects managed together for benefits none would achieve alone form a:
 
-- A. Portfolio of work
+- A. Portfolio
 - B. Programme
 - C. Phase
 - D. Operation
@@ -195,9 +195,9 @@ A library wants fewer people queuing. The **project** installs self-service retu
 **Question 6.** A portfolio is managed mainly to:
 
 - A. Deliver one product
-- B. Run daily operations only activity
+- B. Run daily operations only
 - C. Get the best mix of investments for strategy
-- D. Replace project managers on the project
+- D. Replace project managers
 
 **Question 7.** Which question does the business case answer?
 
@@ -208,9 +208,9 @@ A library wants fewer people queuing. The **project** installs self-service retu
 
 **Question 8.** A project finishes on time and budget, but nobody uses the result. It is best described as:
 
-- A. A full success to close
+- A. A complete success
 - B. A portfolio
-- C. An operation of the business
+- C. An ongoing operation
 - D. Delivered but not yet creating value
 
 ---

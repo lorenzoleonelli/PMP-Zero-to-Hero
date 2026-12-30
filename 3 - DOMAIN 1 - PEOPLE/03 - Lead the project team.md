@@ -404,7 +404,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 1.** A highly skilled analyst is asked to lead supplier negotiations for the first time and is nervous about it. Which style fits best for this task?
 
-- A. Delegating, because the analyst is highly skilled completely.
+- A. Delegating, because the analyst is very highly skilled.
 - B. Coaching, with direction and explanation as confidence grows.
 - C. Laissez-faire, so the analyst learns alone.
 - D. Coercive, to make sure targets are met.
@@ -419,7 +419,7 @@ Choose one answer unless the question says otherwise.
 **Question 3.** A team that has performed well for a year gains four new members. Planning meetings become tense and earlier agreements are questioned. What is happening, and what should the leader do?
 
 - A. The team is failing; remove the newest members.
-- B. The team is adjourning; start closing activities and lessons should be collected now.
+- B. The team is adjourning; start closing activities and collect lessons.
 - C. The team has moved back to earlier stages; revisit purpose, roles and working agreements together.
 - D. The team is performing; do not intervene at all.
 
@@ -491,7 +491,7 @@ Which risk should be addressed first?
 
 - A. A stricter deadline
 - B. A clear outcome and the limits of the engineer's authority
-- C. More status meetings to review it again
+- C. More status meetings to review the work
 - D. A different engineer
 
 **Question 12.** Only one team member can perform a critical deployment. What is the **best** action?

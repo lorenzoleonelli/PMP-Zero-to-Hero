@@ -432,19 +432,19 @@ Choose one answer unless the question says otherwise.
 
 - A. Escalate to the sponsor.
 - B. Discuss needs, dates and priorities with the manager to find options.
-- C. Assign an untrained person without telling anyone and help them later if needed.
+- C. Assign an untrained person quietly and help them later if needed.
 - D. Cancel the activity.
 
 **Question 4.** Which tool displays resources grouped by category and type?
 
-- A. Work breakdown structure dictionary
+- A. A WBS dictionary
 - B. Network diagram
 - C. Risk register
 - D. Resource breakdown structure
 
 **Question 5.** A team of six, each with 9 working days in a sprint, spends about one third of its time on support. What is the capacity for sprint work?
 
-- A. 54 days days
+- A. 54 days
 - B. 45 days
 - C. 36 days
 - D. 18 days

@@ -509,7 +509,7 @@ What should the facilitator do?
 
 - A. Asking each group for concrete examples of what they expect
 - B. Holding a shorter meeting
-- C. Increasing the number of signatures needed for each approval
+- C. The same approval repeated by additional signatories
 - D. Removing the statement
 
 **Question 14.** A stakeholder quotes an early rough estimate as a firm delivery date. What should the project manager do?

@@ -269,7 +269,7 @@
 
 - A. Ask the newest team member to decide
 - B. Adopt the engineers' measure because it is easier to test
-- C. Keep separate definitions and report both without discussion separately to the sponsor
+- C. Keep both definitions and report each to the sponsor separately
 - D. Facilitate agreement on shared success measures that connect the two
 
 **Question 97.** A practice that cut defects in one team is copied to another with no benefit. What should the project manager suggest?
@@ -290,7 +290,7 @@
 
 - A. Build the reports secretly before the demonstration
 - B. Review the agreed scope with the client and understand the need behind the expectation
-- C. Tell the client they cannot read that the signed requirements settle the matter
+- C. Tell the client that the signed requirements settle the matter
 - D. Cancel the demonstration
 
 ### Case set (questions 100 to 103)
@@ -306,7 +306,7 @@
 
 **Question 101.** The hardware supplier's delivery dates and the sprint plan were prepared separately. What should the project manager do?
 
-- A. Stop the software team until all hardware arrives is delivered and installed
+- A. Stop the software team until all the hardware has been installed
 - B. Leave integration to the final branch
 - C. Ask the supplier to work in sprints
 - D. Align them through shared integration milestones and a dependency review
