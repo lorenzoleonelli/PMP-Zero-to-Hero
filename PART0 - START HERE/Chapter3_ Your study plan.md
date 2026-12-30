@@ -38,7 +38,7 @@ For those who have recently studied project management.
 | 3 | Domain II, Tasks 1 to 6 |
 | 4 | Domain II, Tasks 7 to 10; Domain III, Tasks 1 to 3 |
 | 5 | Domain III, Tasks 4 to 8 |
-| 6 | Weak areas, timed sets, rest |
+| 6 | Mock exam, weak areas, rest |
 
 ### Ten weeks, about 10 hours a week
 
@@ -55,7 +55,7 @@ The plan that suits most working people.
 | 7 | Domain II, Tasks 8 to 10 | 45 mixed questions |
 | 8 | Domain III, Tasks 1 to 4 | |
 | 9 | Domain III, Tasks 5 to 8 | 60 mixed questions |
-| 10 | Full rehearsal, review, weak areas | Rest the day before |
+| 10 | Mock exam, review, weak areas | Rest the day before |
 
 ### Fourteen weeks, about 6 hours a week
 
@@ -65,7 +65,7 @@ The plan that suits most working people.
 | 3 to 5 | Domain I, about three chapters a week |
 | 6 to 9 | Domain II, two or three a week |
 | 10 to 12 | Domain III, about three a week |
-| 13 | Rehearsal and error log |
+| 13 | Mock exam and error log |
 | 14 | Weak areas and rest |
 
 ## A week that works

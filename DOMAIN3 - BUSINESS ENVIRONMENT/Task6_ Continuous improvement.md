@@ -386,12 +386,12 @@ Choose one answer unless the question says otherwise.
 
 - A. Wait until closure.
 - B. Review relevant lessons and speak with those who did the work.
-- C. Ignore them, as every project is unique.
+- C. Ignore them, as every project is unique and start from a blank register.
 - D. Write new ones first.
 
 **Question 2.** Which is the correct order of PDCA?
 
-- A. Do, plan, act, check
+- A. Do, plan, act, check again
 - B. Check, plan, do, act
 - C. Act, check, do, plan
 - D. Plan, do, check, act
@@ -399,13 +399,13 @@ Choose one answer unless the question says otherwise.
 **Question 3.** What should a retrospective produce?
 
 - A. A few actionable improvements with owners
-- B. A performance rating for each person
+- B. A performance rating for each person at the end
 - C. A new charter
 - D. A list of guilty people
 
 **Question 4.** The same defect recurs despite being in the lessons log. What is **most** needed?
 
-- A. Another log entry
+- A. Another log entry with more detail than before
 - B. Removing the log
 - C. Embedding the fix in the process with an owner and a check
 - D. A longer meeting
@@ -458,13 +458,13 @@ A new test practice began at iteration 3. What is the reasonable reading?
 **Question 10.** What should the facilitator do?
 
 - A. Discuss with the manager how their presence affects candour and agree a different arrangement.
-- B. Require everyone to speak or be rated.
+- B. Require everyone to speak or be rated on each topic before anyone may move to the next.
 - C. Cancel retrospectives permanently.
 - D. Publish individual comments.
 
 **Question 11.** How should the two repeated problems be handled?
 
-- A. List them again next time.
+- A. List them again next time with higher priority.
 - B. Delete them.
 - C. Blame the newest member.
 - D. Choose one, analyze its cause, assign an owner and check the effect.
@@ -486,7 +486,7 @@ A new test practice began at iteration 3. What is the reasonable reading?
 
 **Question 14.** Double-loop learning means:
 
-- A. Doing the same fix twice
+- A. Doing the same fix twice time
 - B. Running two teams
 - C. Recording two lessons
 - D. Questioning the underlying rules and assumptions, not only the error

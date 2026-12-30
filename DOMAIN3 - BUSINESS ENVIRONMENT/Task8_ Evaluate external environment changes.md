@@ -359,7 +359,7 @@ Choose one answer unless the question says otherwise.
 
 - A. Stop the project.
 - B. Verify the source, status and likely applicability.
-- C. Redesign the product.
+- C. Redesign the product to avoid the issue.
 - D. Ignore it.
 
 **Question 2.** In PESTLE, a change in exchange rates falls under:
@@ -374,7 +374,7 @@ Choose one answer unless the question says otherwise.
 - A. The team ignores it until after release.
 - B. The developers decide alone.
 - C. The product owner reprioritizes the backlog to meet it, escalating effects on objectives.
-- D. The rule is added to the end of the backlog.
+- D. The rule is added to the end of the backlog for later.
 
 **Question 4.** An external change means the project's benefits will no longer materialize. What is **most** appropriate?
 
@@ -386,7 +386,7 @@ Choose one answer unless the question says otherwise.
 **Question 5.** A draft law may or may not pass next year. It should be:
 
 - A. Treated as an issue
-- B. Implemented immediately in full
+- B. Implemented immediately in full by developers
 - C. Deleted from consideration
 - D. Recorded as a risk with a watcher and a trigger
 
@@ -418,7 +418,7 @@ Which needs action first?
 - A. Only at initiation
 - B. Continually, with defined watchers and review points
 - C. Only at closure
-- D. Never after baselining
+- D. Never after baselining for any reason
 
 ### Case set (questions 9–11)
 
@@ -428,14 +428,14 @@ Which needs action first?
 
 - A. Assess the effect on cost, value and the business case.
 - B. Switch provider today.
-- C. Remove the feature without analysis.
+- C. Remove the feature without analysis now.
 - D. Wait for the invoice.
 
 **Question 10.** Which is a sound set of options to present?
 
 - A. None, since price is outside control
 - B. Only paying whatever is asked
-- C. Ending the project without discussion
+- C. Ending the project without discussion with the client
 - D. Negotiate, switch, redesign to use less, or accept with revised figures
 
 **Question 11.** Who should decide if the change exceeds project tolerance?
@@ -457,12 +457,12 @@ Which needs action first?
 
 - A. Ignore competitors.
 - B. Reassess value and priorities with the product owner and stakeholders.
-- C. Copy it exactly without thought.
+- C. Copy it exactly without thought so that nothing is missed.
 - D. Cancel all reviews.
 
 **Question 14.** A consultation on a new rule opens. What is **appropriate**?
 
-- A. Submit a personal response in the organization's name.
+- A. Submit a personal response in the organization's name without telling anyone.
 - B. Wait until the rule is enforced.
 - C. Treat the draft as law.
 - D. Alert those who represent the organization and contribute relevant evidence.
@@ -541,5 +541,5 @@ Which needs action first?
 **You have finished all three domains.** The last vessel is in service. The crossing is still there, and so is the work of keeping it dependable.
 
 <!-- nav -->
-Previous: [Task 7: Support organizational change](Task7_%20Support%20organizational%20change.md) | [Contents](../README.md)
+Previous: [Task 7: Support organizational change](Task7_%20Support%20organizational%20change.md) | [Contents](../README.md) | Next: [Chapter 1: Formulas](../PART5%20-%20TOOLKIT/Chapter1_%20Formulas.md)
 <!-- /nav -->

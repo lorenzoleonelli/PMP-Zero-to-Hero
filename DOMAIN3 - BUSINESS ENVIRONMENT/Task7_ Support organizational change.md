@@ -369,7 +369,7 @@ Choose one answer unless the question says otherwise.
 **Question 1.** According to Schein, what is the deepest level of culture?
 
 - A. Office layout
-- B. Published values
+- B. Published values and posters
 - C. Dress code
 - D. Basic underlying assumptions
 
@@ -396,7 +396,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 5.** Which is the best response to resistance?
 
-- A. Threaten consequences.
+- A. Threaten consequences for anyone who resists.
 - B. Ignore it.
 - C. Remove the resisters.
 - D. Find out what concern lies behind it and address it.
@@ -424,7 +424,7 @@ What should be done for Sales?
 
 **Question 8.** Which shows an organization's real culture **best**?
 
-- A. A poster of values
+- A. A poster of values in each team room
 - B. What happens to people who report bad news
 - C. The website
 - D. The annual slogan
@@ -436,13 +436,13 @@ What should be done for Sales?
 **Question 9.** What is the **greatest** risk?
 
 - A. The font on the memo
-- B. Too much consultation
+- B. Too much consultation before decisions
 - C. Low adoption leading to unsafe parallel records
 - D. An early finish
 
 **Question 10.** What should the project manager recommend?
 
-- A. Proceed and discipline objectors.
+- A. Proceed and discipline objectors through line managers until the matter is closed and settled.
 - B. Involve nurses and doctors, secure visible clinical sponsorship and assess readiness before confirming go-live.
 - C. Cancel permanently.
 - D. Send a longer memo.
@@ -465,7 +465,7 @@ What should be done for Sales?
 **Question 13.** Several programmes hit the same staff at once. What should be raised?
 
 - A. Nothing
-- B. A request for more memos
+- B. A request for more memos explaining the reasons
 - C. A larger logo
 - D. The risk of change saturation, with options to sequence work
 
@@ -474,7 +474,7 @@ What should be done for Sales?
 - A. Promise there will be none.
 - B. Say nothing until it is over.
 - C. With the sponsor and HR, state what is known, what is not and when more will follow.
-- D. Confirm the rumour to sound open.
+- D. Confirm the rumour to sound open and then manage the questions that follow.
 
 **Question 15 (matching).**
 

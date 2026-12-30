@@ -144,7 +144,7 @@ Note how many answers are asked for. Treat each option as true or false for the 
 **Question 1.** Two team members argue about a design. What is usually the best **first** step?
 
 - A. Choose the design yourself.
-- B. Report both to their managers.
+- B. Report both to their managers so they can settle it.
 - C. Understand each view and interest with them.
 - D. Remove one from the team.
 
@@ -159,12 +159,12 @@ Note how many answers are asked for. Treat each option as true or false for the 
 
 - A. Schedule a workshop.
 - B. Update the lessons log.
-- C. Ask for a status report.
+- C. Ask for a status report from each team.
 - D. Contain the exposure and alert the responsible people.
 
 **Question 4.** A matter is within your authority. What is usually weak?
 
-- A. Acting with the people involved
+- A. Acting with the people involved who are affected
 - B. Passing it straight to the sponsor
 - C. Recording the decision
 - D. Gathering facts
@@ -174,14 +174,14 @@ Note how many answers are asked for. Treat each option as true or false for the 
 - A. The font of the report
 - B. The sponsor's age
 - C. Whether the scenario is predictive, agile or hybrid
-- D. The team's location only
+- D. The team's location only and time zones
 
 **Question 6.** An option says "always escalate conflicts". How should you treat it?
 
 - A. With caution, because absolute rules rarely fit
 - B. As certainly correct
 - C. As an official rule
-- D. As the only agile answer
+- D. As the only agile answer that there is
 
 **Question 7.** You have no idea of the answer. What should you do?
 
@@ -194,7 +194,7 @@ Note how many answers are asked for. Treat each option as true or false for the 
 
 - A. Delay the report.
 - B. Report it early with causes and options.
-- C. Change the figures.
+- C. Change the figures in the report.
 - D. Tell only the team.
 
 ---

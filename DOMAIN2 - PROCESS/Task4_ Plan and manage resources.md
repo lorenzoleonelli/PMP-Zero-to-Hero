@@ -432,19 +432,19 @@ Choose one answer unless the question says otherwise.
 
 - A. Escalate to the sponsor.
 - B. Discuss needs, dates and priorities with the manager to find options.
-- C. Assign an untrained person without telling anyone.
+- C. Assign an untrained person without telling anyone and help them later if needed.
 - D. Cancel the activity.
 
 **Question 4.** Which tool displays resources grouped by category and type?
 
-- A. Work breakdown structure
+- A. Work breakdown structure dictionary
 - B. Network diagram
 - C. Risk register
 - D. Resource breakdown structure
 
 **Question 5.** A team of six, each with 9 working days in a sprint, spends about one third of its time on support. What is the capacity for sprint work?
 
-- A. 54 days
+- A. 54 days days
 - B. 45 days
 - C. 36 days
 - D. 18 days
@@ -467,7 +467,7 @@ Activities in week 2 have 6 days of float. What is the **best** first action?
 - A. New people need time and support, which may slow progress at first.
 - B. Velocity doubles instantly.
 - C. The WBS becomes invalid.
-- D. Stakeholders will disengage.
+- D. Stakeholders will disengage and stop attending the reviews.
 
 **Question 8.** Two team velocities are 30 and 60 points. What can be concluded?
 
@@ -485,18 +485,18 @@ Activities in week 2 have 6 days of float. What is the **best** first action?
 - A. As certain availability
 - B. As the fitter's personal problem
 - C. As a risk, with a planned response such as agreed cover or a contractor
-- D. As irrelevant until an emergency happens
+- D. As irrelevant until an emergency happens requiring any action
 
 **Question 10.** When should the cabinets be ordered?
 
 - A. In time to allow the lead time and a buffer before installation
 - B. When installation starts
-- C. After the gas work finishes, whatever the lead time
+- C. After the gas work finishes, whatever the lead time, so that only one crew is on site
 - D. At project closure
 
 **Question 11.** An emergency takes the fitter for a week. What should the project manager do?
 
-- A. Ask an unqualified person to do the gas work.
+- A. Ask an unqualified person to do the gas work so that the date is protected and have it checked later.
 - B. Say nothing and hope to catch up.
 - C. Terminate the project.
 - D. Assess the impact, apply the planned response and update the schedule and stakeholders.
@@ -513,7 +513,7 @@ Activities in week 2 have 6 days of float. What is the **best** first action?
 
 - A. Only on the last day
 - B. From the start, and updated as the project proceeds
-- C. After people have left
+- C. After people have left and report on what happened
 - D. Never for contractors
 
 **Question 14.** Resource levelling on a fully loaded specialist is **most** likely to:

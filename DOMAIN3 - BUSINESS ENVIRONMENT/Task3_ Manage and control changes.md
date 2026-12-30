@@ -407,7 +407,7 @@ Choose one answer unless the question says otherwise.
 **Question 2.** A change has been approved. What comes next?
 
 - A. Nothing; approval completes it.
-- B. Ask the requester to do it alone.
+- B. Ask the requester to do it alone and report back.
 - C. Delete the change log entry.
 - D. Update the affected plans and documents and carry out the work.
 
@@ -422,14 +422,14 @@ Choose one answer unless the question says otherwise.
 
 - A. The developers stop everything.
 - B. It goes to the product backlog for the product owner to order.
-- C. The Scrum Master adds it to the sprint.
+- C. The Scrum Master adds it to the sprint straight away.
 - D. A change board must meet first.
 
 **Question 5.** A burst pipe threatens equipment and the emergency route exists. What is correct?
 
 - A. Wait for the monthly board.
 - B. Act and never record it.
-- C. Raise a normal request and wait.
+- C. Raise a normal request and wait in the normal queue.
 - D. Act under the emergency procedure, then record and review.
 
 **Question 6 (graphic-based).**
@@ -450,7 +450,7 @@ The project manager may approve changes up to 5,000 with no delay to milestones;
 **Question 7.** A team member has already made an unapproved change that works well. What should the project manager do?
 
 - A. Praise it and say nothing.
-- B. Reverse it at once without analysis.
+- B. Reverse it at once without analysis and restore the earlier version.
 - C. Assess its impact, put it through the process and address why it was bypassed.
 - D. Hide it from the board.
 
@@ -467,14 +467,14 @@ The project manager may approve changes up to 5,000 with no delay to milestones;
 
 **Question 9.** What went wrong?
 
-- A. The bracket was too strong.
+- A. The bracket was too strong for the load.
 - B. The supplier was consulted.
 - C. A change bypassed authorization and written variation.
 - D. The drawings existed.
 
 **Question 10.** What should the project manager do **first**?
 
-- A. Refuse to pay and end the contract.
+- A. Refuse to pay and end the contract early.
 - B. Pay without review.
 - C. Blame the engineer publicly.
 - D. Establish the facts and assess the change's effect.
@@ -482,7 +482,7 @@ The project manager may approve changes up to 5,000 with no delay to milestones;
 **Question 11.** What should follow if the change is kept?
 
 - A. Approve it through the right authority, vary the contract and update drawings and tests.
-- B. Leave the drawings as they are.
+- B. Leave the drawings as they are and record the difference in the final report.
 - C. Tell nobody.
 - D. Order every part twice.
 
@@ -499,7 +499,7 @@ The project manager may approve changes up to 5,000 with no delay to milestones;
 - A. Rejecting all requests
 - B. A visible log with a decision date and communication of status
 - C. Approving everything
-- D. Removing the requester from the register
+- D. Removing the requester from the register so that the log stays manageable
 
 **Question 14.** Five minor additions, each within the project manager's limit, together double it. What is appropriate?
 

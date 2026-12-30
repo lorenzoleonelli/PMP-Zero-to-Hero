@@ -495,13 +495,13 @@ Use this network for questions 1 to 3: A (4) precedes B (6) and C (3). B precede
 **Question 2.** What is the total float of activity B?
 
 - A. 3
-- B. 0
+- B. 0 days
 - C. 2
 - D. 6
 
 **Question 3.** To shorten the project by one day, which should be considered?
 
-- A. B or D
+- A. B or D alone
 - B. Only B
 - C. Only D
 - D. A, C, E or F
@@ -517,7 +517,7 @@ Use this network for questions 1 to 3: A (4) precedes B (6) and C (3). B precede
 
 - A. 6 weeks
 - B. About 12 weeks, stated with a range
-- C. Exactly 12 weeks, guaranteed
+- C. Exactly 12 weeks, guaranteed from today
 - D. 24 weeks
 
 **Question 6 (graphic-based).**
@@ -558,7 +558,7 @@ Which should be crashed first?
 
 - A. None
 - B. The launch is threatened by about one week
-- C. The launch moves two weeks earlier
+- C. The launch moves two weeks earlier than planned
 - D. Development stops
 
 **Question 10.** What should the project manager do **first**?
@@ -570,7 +570,7 @@ Which should be crashed first?
 
 **Question 11.** Which option is fast tracking?
 
-- A. Paying the supplier for a night shift
+- A. Paying the supplier for a night shift to hurry
 - B. Removing a feature
 - C. Moving the trade show
 - D. Starting packaging assembly while final artwork checks continue
@@ -587,13 +587,13 @@ Which should be crashed first?
 
 - A. To reduce anchoring on the first voice
 - B. To finish without discussion
-- C. To compare individuals' productivity
+- C. To compare individuals' productivity and set targets
 - D. To calculate cost
 
 **Question 14.** SPI is 0.99 near the end of a project that is clearly two months late. Why?
 
 - A. The project is actually on time.
-- B. SPI is always accurate at the end.
+- B. SPI is always accurate at the end and can be relied on to show the final position.
 - C. Money-based SPI tends toward 1.0 as remaining work is earned, so dates must also be checked.
 - D. The budget changed.
 

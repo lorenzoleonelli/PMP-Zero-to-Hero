@@ -424,7 +424,7 @@ Choose one answer unless the question says otherwise. Allow about 80 seconds per
 
 **Question 1.** A project manager joins a predictive project after the charter has been signed. Interviews show that three department heads each believe the project's main goal is something different. What should the project manager do **first**?
 
-- A. Send the signed charter to the department heads and ask them to reread it.
+- A. Send the signed charter to the department heads and ask them to reread it carefully once more.
 - B. Bring the department heads together to compare their expectations against the project's purpose.
 - C. Escalate to the sponsor and ask them to decide which department is right.
 - D. Add all three goals to the scope so that no department is disappointed.
@@ -438,7 +438,7 @@ Choose one answer unless the question says otherwise. Allow about 80 seconds per
 
 **Question 3.** Halfway through a hybrid project, a new law makes one of the main intended benefits impossible to achieve. What should the project manager do?
 
-- A. Continue delivery, because the baselines are already approved.
+- A. Continue delivery, because the baselines are already approved and remain binding.
 - B. Rewrite the vision and tell the team at the next stand-up.
 - C. Close the project and release the team.
 - D. Assess the impact on the vision and benefits, and review options with the sponsor and key stakeholders.
@@ -455,7 +455,7 @@ Choose one answer unless the question says otherwise. Allow about 80 seconds per
 
 - A. Trace several recent priority decisions back to the vision to find where the link breaks.
 - B. Replace the two developers who build most of the features.
-- C. Print a larger copy of the vision and repeat it at every meeting.
+- C. Print a larger copy of the vision and repeat it at every meeting team meeting.
 - D. Add a second approval step before any feature is started.
 
 **Question 6 (graphic-based).** A project manager asks four groups to rank what matters most about a new patient booking system (1 = most important).
@@ -488,7 +488,7 @@ What does the table indicate, and what should the project manager do?
 **Question 8.** What should the project manager do about the community group?
 
 - A. Treat the petition as a communication issue and publish a press release.
-- B. Refer the group to the architect, since the concern is about the building.
+- B. Refer the group to the architect, since the concern is about the building alone.
 - C. Wait until the petition is formally submitted.
 - D. Engage the group to understand its needs and include it in revisiting the vision.
 
@@ -497,7 +497,7 @@ What does the table indicate, and what should the project manager do?
 - A. Let the sponsor write a new vision alone, as the role's authority allows.
 - B. Ask the sponsor to endorse the existing statement to avoid reopening decisions.
 - C. Present the vision, its assumptions and the open disagreements to the sponsor, and revalidate them together with key stakeholders.
-- D. Freeze the building work and the backlog until the sponsor's first quarterly review.
+- D. Freeze the building work and the backlog until the sponsor's first quarterly review so that nothing can diverge before the sponsor has seen it.
 
 **Question 10 (matching).** Match each situation to the best tool.
 
@@ -513,12 +513,12 @@ What does the table indicate, and what should the project manager do?
 - A. It describes outputs and says nothing about the better future they create.
 - B. It contains a date.
 - C. It is too short.
-- D. It was written before the plan.
+- D. It was written before the plan and was therefore never tested against it.
 
 **Question 12.** A team is asked to choose between two features and cannot tell which the vision favours. What does this indicate?
 
 - A. The team needs more members.
-- B. The sponsor should choose every feature.
+- B. The sponsor should choose every feature so that there is one clear voice on what gets built.
 - C. The charter should be cancelled.
 - D. The vision is not yet specific enough to guide trade-offs and should be revisited with stakeholders.
 
@@ -532,14 +532,14 @@ What does the table indicate, and what should the project manager do?
 **Question 14.** A budget cut means one intended group of users can no longer be served in the first release. What should the project manager do **first**?
 
 - A. Remove the group from all documents.
-- B. Keep the plan unchanged and hope for more funding.
+- B. Keep the plan unchanged and hope for more funding appears before the money actually runs out.
 - C. Assess the effect on the vision and benefits and take options to the sponsor and product owner.
 - D. Ask the team to work unpaid hours.
 
 **Question 15.** Which early win **best** supports a vision of "parents can rely on the school bus"?
 
 - A. A new logo on the buses
-- B. A completed requirements document
+- B. A completed requirements document signed by every user before any work
 - C. A kickoff celebration
 - D. One route running with live arrival times that parents confirm are accurate
 

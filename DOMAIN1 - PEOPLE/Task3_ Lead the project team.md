@@ -404,7 +404,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 1.** A highly skilled analyst is asked to lead supplier negotiations for the first time and is nervous about it. Which style fits best for this task?
 
-- A. Delegating, because the analyst is highly skilled.
+- A. Delegating, because the analyst is highly skilled completely.
 - B. Coaching, with direction and explanation as confidence grows.
 - C. Laissez-faire, so the analyst learns alone.
 - D. Coercive, to make sure targets are met.
@@ -419,7 +419,7 @@ Choose one answer unless the question says otherwise.
 **Question 3.** A team that has performed well for a year gains four new members. Planning meetings become tense and earlier agreements are questioned. What is happening, and what should the leader do?
 
 - A. The team is failing; remove the newest members.
-- B. The team is adjourning; start closing activities.
+- B. The team is adjourning; start closing activities and lessons should be collected now.
 - C. The team has moved back to earlier stages; revisit purpose, roles and working agreements together.
 - D. The team is performing; do not intervene at all.
 
@@ -428,13 +428,13 @@ Choose one answer unless the question says otherwise.
 - A. Agree a single accountable person and adjust the other role.
 - B. Leave it, since shared accountability adds safety.
 - C. Remove both and mark them Informed.
-- D. Make the project manager accountable for every activity.
+- D. Make the project manager accountable for every activity listed.
 
 **Question 5.** A sponsor asks for delivery one month earlier. The team's estimates show this is not possible with the current scope. What should the project manager do?
 
 - A. Agree, and ask the team to find a way.
 - B. Refuse without further discussion.
-- C. Reduce testing quietly to meet the date.
+- C. Reduce testing quietly to meet the date and catch up on it after release.
 - D. Present the team's evidence and options for scope, resources or phased delivery.
 
 **Question 6 (graphic-based).** A skills matrix shows the following (0 none, 3 expert).
@@ -466,7 +466,7 @@ Which risk should be addressed first?
 **Question 8.** How can the quiet engineers' knowledge best be brought in?
 
 - A. Offer written input before calls, rotate meeting times and invite views directly and respectfully.
-- B. Require everyone to speak for two minutes each.
+- B. Require everyone to speak for two minutes each in turn on every item under discussion.
 - C. Assume that silence means agreement.
 - D. Replace them with more talkative engineers.
 
@@ -497,7 +497,7 @@ Which risk should be addressed first?
 **Question 12.** Only one team member can perform a critical deployment. What is the **best** action?
 
 - A. Ask that person not to take leave.
-- B. Write the risk down and take no further action.
+- B. Write the risk down and take no further action until the problem actually appears.
 - C. Plan pairing so that others can perform it, and allow capacity for this.
 - D. Hire a replacement immediately.
 
@@ -506,11 +506,11 @@ Which risk should be addressed first?
 - A. Change the format so everyone participates on equal terms, and invite remote views.
 - B. Require remote members to travel weekly.
 - C. Stop inviting remote members.
-- D. Ask remote members to send complaints privately.
+- D. Ask remote members to send complaints privately after each call ends.
 
 **Question 14.** A team keeps reopening decisions taken by majority vote. What should the leader do?
 
-- A. Make all future decisions alone.
+- A. Make all future decisions alone so that nobody can dispute them again.
 - B. Forbid further discussion.
 - C. Vote again each time.
 - D. Agree with the team how decisions will be made and what support means afterwards.

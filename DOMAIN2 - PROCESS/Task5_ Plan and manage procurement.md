@@ -491,21 +491,21 @@ Choose one answer unless the question says otherwise.
 
 **Question 3.** Target cost 200,000, target fee 20,000, share 70/30 (buyer/seller), actual cost 180,000. What is the seller's fee?
 
-- A. 14,000
+- A. 14,000 in total
 - B. 26,000
 - C. 34,000
 - D. 20,000
 
 **Question 4.** Leasing costs 500 a week. Buying costs 8,000 plus 100 a week. After how many weeks do costs break even?
 
-- A. 16
+- A. 16 days
 - B. 13
 - C. 25
 - D. 20
 
 **Question 5.** A supplier says a team member asked for extra work and now wants payment. What should have happened?
 
-- A. The team should have accepted all requests informally.
+- A. The team should have accepted all requests informally and settled the price afterwards.
 - B. Changes should have gone in writing through the contract's change process by someone authorized.
 - C. The supplier should never talk to the team.
 - D. Payment should be refused without review.
@@ -528,7 +528,7 @@ Which supplier scores higher?
 
 - A. Purchase order
 - B. Request for information
-- C. Invitation for bid
+- C. Invitation for bid document
 - D. Contract amendment
 
 **Question 8.** One bid is far below the independent estimate and the others. What should be done **first**?
@@ -554,11 +554,11 @@ Which supplier scores higher?
 - A. Gather technical facts with both suppliers to find the cause.
 - B. Withhold all payments to both.
 - C. Terminate both contracts.
-- D. Ask drivers to find a workaround.
+- D. Ask drivers to find a workaround until the next release.
 
 **Question 11.** What should later orders include?
 
-- A. Fewer acceptance tests
+- A. Fewer acceptance tests because increments are tested
 - B. A clear interface specification, integration testing and responsibility for faults
 - C. Verbal agreements
 - D. No delivery dates
@@ -573,14 +573,14 @@ Which supplier scores higher?
 
 **Question 13.** A long contract is exposed to steel price swings. Which option helps manage that?
 
-- A. Purchase order with no terms
+- A. Purchase order with no terms and agree them by email later
 - B. Removing the price
 - C. Fixed price with economic price adjustment tied to an index
 - D. Paying entirely in advance
 
 **Question 14.** A supplier repeatedly misses quality targets. What should the project manager do **first**?
 
-- A. Terminate for convenience.
+- A. Terminate for convenience now and argue the price afterwards.
 - B. Stop paying all invoices.
 - C. Post complaints publicly.
 - D. Review performance against the contract with the supplier and agree corrective action.

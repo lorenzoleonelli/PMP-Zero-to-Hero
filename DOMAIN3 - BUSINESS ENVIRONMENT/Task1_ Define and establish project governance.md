@@ -434,7 +434,7 @@ Choose one answer unless the question says otherwise.
 - A. The daily assignment of tasks
 - B. The framework for direction, decisions and accountability
 - C. The project schedule
-- D. The team's working agreement only
+- D. The team's working agreement only and nothing else
 
 **Question 2.** Which is an organizational process asset?
 
@@ -452,7 +452,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 4.** A variance exceeds the project manager's tolerance. What should happen?
 
-- A. Wait until it corrects itself.
+- A. Wait until it corrects itself before anyone investigates.
 - B. Remove it from the report.
 - C. Change the baseline alone.
 - D. Escalate along the agreed path with impact and options.
@@ -462,7 +462,7 @@ Choose one answer unless the question says otherwise.
 - A. Implement it.
 - B. Capture the request and route it through the agreed process.
 - C. Ignore it.
-- D. Complain to the sponsor about the manager.
+- D. Complain to the sponsor about the manager and ask for a replacement.
 
 **Question 6 (graphic-based).**
 
@@ -481,7 +481,7 @@ A forecast overrun of 65,000 appears. Who decides?
 
 **Question 7.** Which is the **best** success metric?
 
-- A. "Customers will be happier"
+- A. "Customers will be happier" than they are with the present service today
 - B. "A great system"
 - C. "We will try to be faster"
 - D. "Average processing time falls from 6 to 3 days by June, measured in the case system"
@@ -499,7 +499,7 @@ A forecast overrun of 65,000 appears. Who decides?
 
 **Question 9.** What is the **first** priority regarding the funders?
 
-- A. Follow whichever funder pays most.
+- A. Follow whichever funder pays most and ask the other to accept the consequences.
 - B. Agree a single decision structure and escalation path with the sponsor and funders.
 - C. Let developers choose.
 - D. Stop all work permanently.
@@ -514,7 +514,7 @@ A forecast overrun of 65,000 appears. Who decides?
 **Question 11.** Which matter should still go to the committee?
 
 - A. A button label
-- B. The order of two small stories
+- B. The order of two small stories in the list
 - C. A developer's choice of method
 - D. A change that alters the funded objectives
 
@@ -528,7 +528,7 @@ A forecast overrun of 65,000 appears. Who decides?
 
 **Question 13.** The team finds no organizational rule for using an AI tool on client data. What is **most** appropriate?
 
-- A. Use it, since nothing forbids it.
+- A. Use it, since nothing forbids it until someone writes a rule.
 - B. Raise it with the appropriate authorities and agree rules before use.
 - C. Let each person decide.
 - D. Use it and hide the fact.

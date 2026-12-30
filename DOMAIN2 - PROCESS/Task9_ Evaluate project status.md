@@ -472,7 +472,7 @@ Use for questions 1 to 4: BAC 600, PV 300, EV 240, AC 320.
 
 **Question 1.** What is the CPI?
 
-- A. 1.33
+- A. 1.33 or so
 - B. 0.80
 - C. 0.75
 - D. 1.25
@@ -486,7 +486,7 @@ Use for questions 1 to 4: BAC 600, PV 300, EV 240, AC 320.
 
 **Question 3.** If current cost performance continues, what is the EAC?
 
-- A. 680
+- A. 680, in the same currency
 - B. 600
 - C. 480
 - D. 800
@@ -496,7 +496,7 @@ Use for questions 1 to 4: BAC 600, PV 300, EV 240, AC 320.
 - A. 0.75
 - B. 1.00
 - C. About 1.29
-- D. About 0.78
+- D. About 0.78 so far
 
 **Question 5.** A one-time equipment failure caused an overrun; the remaining work is expected to go to plan. Which formula fits?
 
@@ -522,7 +522,7 @@ What best explains the slipping finish?
 **Question 7.** A task has been reported "90% complete" for four weeks. What would **best** prevent this?
 
 - A. Objective rules for earning progress, such as defined milestones
-- B. Asking more often whether it is on track
+- B. Asking more often whether it is on track or not
 - C. Removing the task from reports
 - D. Reporting 100%
 
@@ -540,7 +540,7 @@ What best explains the slipping finish?
 **Question 9.** What should the project manager do **first**?
 
 - A. Report the highest completion figure.
-- B. Cancel the meeting without explanation.
+- B. Cancel the meeting without explanation and send the slides.
 - C. Average the three.
 - D. Reconcile the sources and definitions, and state clearly what is not yet confirmed.
 
@@ -553,7 +553,7 @@ What best explains the slipping finish?
 
 **Question 11.** What longer-term change is **best**?
 
-- A. Three separate reports with no link
+- A. Three separate reports with no link, one from each team
 - B. Common definitions, agreed sources and a regular reconciliation
 - C. Banning the team board
 - D. Reporting only budget used
@@ -569,7 +569,7 @@ What best explains the slipping finish?
 **Question 13.** CPI was 1.02, 0.99, 0.95 and 0.91 over four months. What should be reported?
 
 - A. Nothing, until a threshold is crossed
-- B. Only the latest figure without context
+- B. Only the latest figure without context so the report stays short
 - C. The adverse trend, its likely cause and proposed action
 - D. That performance is stable
 
@@ -577,7 +577,7 @@ What best explains the slipping finish?
 
 - A. Keep it, since obligation matters, and make it efficient to produce and find
 - B. Delete it
-- C. Fill it with placeholder text
+- C. Fill it with placeholder text so that the report goes out complete and on time
 - D. Stop updating it
 
 **Question 15 (matching).**

@@ -479,7 +479,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 2.** A risk has a 25% probability and a cost impact of 80,000. What is its EMV?
 
-- A. 80,000
+- A. 80,000 in total
 - B. 20,000
 - C. 60,000
 - D. 25,000
@@ -503,7 +503,7 @@ Choose one answer unless the question says otherwise.
 - A. Nothing, since the total balances
 - B. Cancel the project
 - C. Reconcile with funding limits by rescheduling or arranging timing
-- D. Delete the March costs from reports
+- D. Delete the March costs from reports until the budget recovers
 
 **Question 6 (graphic-based).**
 
@@ -531,7 +531,7 @@ In which month does the cumulative position first become negative?
 - A. Work is 80% complete.
 - B. Each unit of money spent is earning 0.80 units of budgeted work.
 - C. The project is 20% ahead.
-- D. 80% of the budget remains.
+- D. 80% of the budget remains and is therefore available.
 
 ### Case set (questions 9–11)
 
@@ -541,7 +541,7 @@ In which month does the cumulative position first become negative?
 
 - A. Funds for it may fall in the wrong financial year.
 - B. It is too early.
-- C. It has no technical content.
+- C. It has no technical content that stakeholders care about.
 - D. Contingency is too large.
 
 **Question 10.** What should the project manager do about it?
@@ -553,7 +553,7 @@ In which month does the cumulative position first become negative?
 
 **Question 11.** What should be said about the reserve?
 
-- A. Nothing, since it has not been exceeded.
+- A. Nothing, since it has not been exceeded and the forecast may yet improve before the date.
 - B. Raise it to 340,000 without approval.
 - C. Report that exposure exceeds what remains, with response options.
 - D. Remove risks until the numbers match.
@@ -575,7 +575,7 @@ In which month does the cumulative position first become negative?
 
 **Question 14.** A sponsor wants contingency removed to make the business case look better. What is the **best** response?
 
-- A. Remove it quietly and hide it in estimates.
+- A. Remove it quietly and hide it in estimates so that the baseline stays unchanged.
 - B. Agree without comment.
 - C. Explain the identified risks it covers and the consequences of removing it.
 - D. Refuse to submit the case.

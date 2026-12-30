@@ -17,8 +17,8 @@ This book is for one job: to get you ready for the Project Management Profession
 | Domain I: People | Eight chapters, one per exam task |
 | Domain II: Process | Ten chapters, one per exam task |
 | Domain III: Business Environment | Eight chapters, one per exam task |
-| Toolkit (to be added) | Formulas, artifacts, glossary, exam day |
-| Mock exam (to be added) | A full-length rehearsal with explanations |
+| Toolkit | Formulas, artifacts, glossary, exam day |
+| Mock exam | A full-length rehearsal with explanations |
 
 The three domains follow the **Examination Content Outline** (ECO) that applies from July 2026. The ECO, published by the Project Management Institute (PMI), is the document that says what the exam measures. Each of its 26 tasks has its own chapter here, and each chapter lists the task's **enablers**, the examples of what doing that task involves.
 

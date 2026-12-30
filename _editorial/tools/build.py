@@ -13,9 +13,9 @@ ASSETS = ROOT / "assets"
 TEAL, INK, DARK, MID, LIGHT, PALE = "#009688", "#212121", "#616161", "#BDBDBD", "#EEEEEE", "#FAFAFA"
 FONT = "Segoe UI, Helvetica Neue, Arial, sans-serif"
 
-FOLDERS = {"S": "PART0 - START HERE", "F": "PART1 - FOUNDATIONS", 1: "DOMAIN1 - PEOPLE", 2: "DOMAIN2 - PROCESS", 3: "DOMAIN3 - BUSINESS ENVIRONMENT"}
+FOLDERS = {"T": "PART5 - TOOLKIT", "M": "PART6 - MOCK EXAM", "S": "PART0 - START HERE", "F": "PART1 - FOUNDATIONS", 1: "DOMAIN1 - PEOPLE", 2: "DOMAIN2 - PROCESS", 3: "DOMAIN3 - BUSINESS ENVIRONMENT"}
 # Parts before the domains use "Chapter" numbering and have no exam weight.
-PARTS = {"S": "START HERE", "F": "FOUNDATIONS"}
+PARTS = {"S": "START HERE", "F": "FOUNDATIONS", "T": "TOOLKIT", "M": "MOCK EXAM"}
 
 DOMAINS = {1: ("I", "PEOPLE", "33%"), 2: ("II", "PROCESS", "41%"), 3: ("III", "BUSINESS ENVIRONMENT", "26%")}
 CHAPTERS = [
@@ -54,6 +54,18 @@ CHAPTERS = [
     (3, 6, "Continuous improvement", "Continuous improvement"),
     (3, 7, "Support organizational change", "Support organizational change"),
     (3, 8, "Evaluate external environment changes", "Evaluate external environment changes"),
+    ("T", 1, "Formulas", "Formulas"),
+    ("T", 2, "Artifacts and documents", "Artifacts and documents"),
+    ("T", 3, "Agile and contracts", "Agile and contracts"),
+    ("T", 4, "Glossary", "Glossary"),
+    ("T", 5, "Exam day", "Exam day"),
+    ("M", 1, "Instructions and score sheet", "Instructions and score sheet"),
+    ("M", 2, "Questions 1 to 60", "Questions 1 to 60"),
+    ("M", 3, "Questions 61 to 120", "Questions 61 to 120"),
+    ("M", 4, "Questions 121 to 180", "Questions 121 to 180"),
+    ("M", 5, "Answers 1 to 60", "Answers 1 to 60"),
+    ("M", 6, "Answers 61 to 120", "Answers 61 to 120"),
+    ("M", 7, "Answers 121 to 180", "Answers 121 to 180"),
 ]
 
 SECTIONS = {  # marker: (label, fill, text colour, border)

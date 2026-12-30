@@ -403,7 +403,7 @@ Choose one answer unless the question says otherwise.
 - A. Arrange a team-building event.
 - B. Move one developer to another workstream.
 - C. Clarify who holds the decision right, with both developers involved.
-- D. Ask their functional manager to discipline them.
+- D. Ask their functional manager to discipline them about their attitude and record the warning.
 
 **Question 2.** An operator on a construction site is about to lift a load over people, breaking a safety rule. A colleague disagrees that it is dangerous. Which approach fits?
 
@@ -417,7 +417,7 @@ Choose one answer unless the question says otherwise.
 - A. A communication gap; send a clearer status report.
 - B. Competing objectives; facilitate an explicit trade-off with those who have authority.
 - C. A personality clash; coach both leads.
-- D. A ground rule violation; remind them of the team charter.
+- D. A ground rule violation; remind them of the team charter and apply the consequences.
 
 **Question 4.** In an agile team, two members disagree openly about a technical design during a stand-up. The tone is respectful. What should the leader do?
 
@@ -428,7 +428,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 5.** A supplier disputes whether an item is inside the contracted scope. What should the project manager do **first**?
 
-- A. Start legal proceedings to protect the organization.
+- A. Start legal proceedings to protect the organization straight away.
 - B. Pay for the item to keep the relationship good.
 - C. Review the contract terms and discuss the matter with the supplier.
 - D. Cancel the contract and find a new supplier.
@@ -454,14 +454,14 @@ What should happen in week 5?
 **Question 7.** What is the most pressing underlying problem?
 
 - A. The daily meeting is too short.
-- B. The nurses have too little time on the project.
+- B. The nurses have too little time on the project to do it properly.
 - C. The nurses do not feel safe or heard enough to raise concerns.
 - D. The sponsor's date is unrealistic.
 
 **Question 8.** What should the project manager do about the developer's remark?
 
 - A. Speak with the developer privately about its effect and the agreed norms.
-- B. Reprimand the developer in the next daily meeting.
+- B. Reprimand the developer in the next daily meeting so that others learn.
 - C. Ignore it, since it happened only once.
 - D. Ask the supplier to replace the developer.
 
@@ -469,7 +469,7 @@ What should happen in week 5?
 
 - A. Email the charter to everyone with the rule highlighted.
 - B. Make each nurse report one concern every day.
-- C. Replace the charter with stricter rules written by the project manager.
+- C. Replace the charter with stricter rules written by the project manager so that no doubt remains.
 - D. Facilitate a session where nurses and developers revisit and revise it together.
 
 **Question 10 (matching).** Match each situation to a conflict handling style.
@@ -490,7 +490,7 @@ What should happen in week 5?
 
 **Question 12.** During a heated meeting, two members begin attacking each other's motives. What is the **best** immediate action?
 
-- A. Let it run so that feelings are released.
+- A. Let it run so that feelings are released naturally and members can clear the air among themselves.
 - B. Take a vote on the disputed point.
 - C. Pause the discussion, restate the ground rules and agree when to continue.
 - D. End the project phase.
@@ -500,7 +500,7 @@ What should happen in week 5?
 - A. Praise the team for its harmony.
 - B. Invite dissent openly and respond well when someone raises it.
 - C. Add more sign-off signatures.
-- D. Ask the sponsor to attend every meeting.
+- D. Ask the sponsor to attend every meeting until it is resolved.
 
 **Question 14. (Choose two.)** Which criteria are most useful as objective standards in a dispute over a design?
 
@@ -514,7 +514,7 @@ What should happen in week 5?
 
 - A. Delete the thread.
 - B. Escalate to both functional managers.
-- C. Ask everyone to stop discussing the interface.
+- C. Ask everyone to stop discussing the interface for now.
 - D. Arrange a live conversation with those involved.
 
 ---

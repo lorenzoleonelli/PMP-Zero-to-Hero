@@ -376,12 +376,12 @@ Choose one answer unless the question says otherwise.
 
 - A. Wait until a fix is found before telling anyone.
 - B. Confirm the facts, analyze options and inform the sponsor.
-- C. Lower the requirement in the document without comment.
+- C. Lower the requirement in the document without comment so it passes.
 - D. Tell customers the launch is cancelled.
 
 **Question 2.** From 100 responses, 50 score 9 or 10, 30 score 7 or 8 and 20 score 0 to 6. What is the Net Promoter Score?
 
-- A. 50
+- A. 50 channels
 - B. 80
 - C. 20
 - D. 30
@@ -389,13 +389,13 @@ Choose one answer unless the question says otherwise.
 **Question 3.** A system passes every acceptance test, but the support department says it cannot maintain it. Which statement is most accurate?
 
 - A. Support is not a customer because it does not pay.
-- B. The complaint should be rejected since tests passed.
+- B. The complaint should be rejected since tests passed immediately.
 - C. An internal customer's expectations were not identified or addressed.
 - D. The product owner should be replaced.
 
 **Question 4.** A developer proposes adding an unrequested dashboard "to surprise the client". What should the project manager do?
 
-- A. Approve it if the developer has spare time.
+- A. Approve it if the developer has spare time in the sprint.
 - B. Redirect it to the product owner or change process to assess value.
 - C. Add it and bill the client later.
 - D. Ask the team never to suggest ideas.
@@ -431,12 +431,12 @@ Choose one answer unless the question says otherwise.
 - A. The team delivered less than specified.
 - B. What was communicated to customers does not match what can be delivered.
 - C. The regulator misunderstood the bank.
-- D. Branch staff specified the wrong product.
+- D. Branch staff specified the wrong product, so they should pay.
 
 **Question 8.** What is the **best** course?
 
 - A. Remove the identity check.
-- B. Launch and handle complaints as they come.
+- B. Launch and handle complaints as they come so that the date is kept and real issues show.
 - C. Delay indefinitely without explanation.
 - D. Present facts and options to the sponsor and marketing, improve the flow where allowed and correct the claim before launch.
 
@@ -461,13 +461,13 @@ Choose one answer unless the question says otherwise.
 
 - A. A final survey
 - B. A baseline measurement taken before the change
-- C. A bigger sample after launch
+- C. A bigger sample after launch taken
 - D. A new contract
 
 **Question 12.** A client is angry about a feature they believed was included. It is not in the written requirements. What should the project manager do **first**?
 
 - A. Show them the signed document.
-- B. Build the feature immediately at no charge.
+- B. Build the feature immediately at no charge to keep them satisfied.
 - C. Refer the matter to the legal department.
 - D. Listen, acknowledge the expectation and establish how it arose.
 
@@ -481,7 +481,7 @@ Choose one answer unless the question says otherwise.
 **Question 14.** A delivery satisfies the contract, but the customer's main business goal is not being met. What should the project manager do?
 
 - A. Close the project, since obligations are met.
-- B. Add features freely until the customer is happy.
+- B. Add features freely until the customer is happy so that nothing is refused.
 - C. Raise the gap with the sponsor and customer and explore options.
 - D. Blame the customer's requirements.
 

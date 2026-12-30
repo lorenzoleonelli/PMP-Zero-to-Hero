@@ -159,7 +159,7 @@ A library wants fewer people queuing. The **project** installs self-service retu
 
 **Question 1.** Which is a project?
 
-- A. Processing monthly payroll
+- A. Processing monthly payroll each month
 - B. Answering customer calls
 - C. Moving the company to new offices
 - D. Daily server backups
@@ -173,7 +173,7 @@ A library wants fewer people queuing. The **project** installs self-service retu
 
 **Question 3.** Related projects managed together for benefits none would achieve alone form a:
 
-- A. Portfolio
+- A. Portfolio of work
 - B. Programme
 - C. Phase
 - D. Operation
@@ -188,14 +188,14 @@ A library wants fewer people queuing. The **project** installs self-service retu
 **Question 5.** When is changing the product usually cheapest?
 
 - A. Early in the project
-- B. Just before release
+- B. Just before release to customers
 - C. After closure
 - D. It never varies
 
 **Question 6.** A portfolio is managed mainly to:
 
 - A. Deliver one product
-- B. Run daily operations only
+- B. Run daily operations only activity
 - C. Get the best mix of investments for strategy
 - D. Replace project managers
 
@@ -208,7 +208,7 @@ A library wants fewer people queuing. The **project** installs self-service retu
 
 **Question 8.** A project finishes on time and budget, but nobody uses the result. It is best described as:
 
-- A. A full success
+- A. A full success to close
 - B. A portfolio
 - C. An operation
 - D. Delivered but not yet creating value

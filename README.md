@@ -4,7 +4,7 @@
 
 A study book for the PMP certification exam, built on the Examination Content Outline that applies from July 2026. Each chapter has a lesson, original exam-style questions with explanations and a one-page recap, framed by a running story that is kept separate from the theory.
 
-**Status: work in progress.** The introduction, the foundations and all three domains are written. The toolkit and the mock exam are still to come.
+**Status: work in progress.** All parts are written. The book has not yet had an independent technical review.
 
 ## Contents
 
@@ -69,5 +69,27 @@ A study book for the PMP certification exam, built on the Examination Content Ou
 | 8 | [Evaluate external environment changes](DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task8_%20Evaluate%20external%20environment%20changes.md) |
 
 ---
+
+### Toolkit
+
+| # | Chapter |
+|---|---|
+| 1 | [Formulas](PART5%20-%20TOOLKIT/Chapter1_%20Formulas.md) |
+| 2 | [Artifacts and documents](PART5%20-%20TOOLKIT/Chapter2_%20Artifacts%20and%20documents.md) |
+| 3 | [Agile and contracts](PART5%20-%20TOOLKIT/Chapter3_%20Agile%20and%20contracts.md) |
+| 4 | [Glossary](PART5%20-%20TOOLKIT/Chapter4_%20Glossary.md) |
+| 5 | [Exam day](PART5%20-%20TOOLKIT/Chapter5_%20Exam%20day.md) |
+
+### Mock exam
+
+| # | Chapter |
+|---|---|
+| 1 | [Instructions and score sheet](PART6%20-%20MOCK%20EXAM/Chapter1_%20Instructions%20and%20score%20sheet.md) |
+| 2 | [Questions 1 to 60](PART6%20-%20MOCK%20EXAM/Chapter2_%20Questions%201%20to%2060.md) |
+| 3 | [Questions 61 to 120](PART6%20-%20MOCK%20EXAM/Chapter3_%20Questions%2061%20to%20120.md) |
+| 4 | [Questions 121 to 180](PART6%20-%20MOCK%20EXAM/Chapter4_%20Questions%20121%20to%20180.md) |
+| 5 | [Answers 1 to 60](PART6%20-%20MOCK%20EXAM/Chapter5_%20Answers%201%20to%2060.md) |
+| 6 | [Answers 61 to 120](PART6%20-%20MOCK%20EXAM/Chapter6_%20Answers%2061%20to%20120.md) |
+| 7 | [Answers 121 to 180](PART6%20-%20MOCK%20EXAM/Chapter7_%20Answers%20121%20to%20180.md) |
 
 *PMP and PMBOK are registered marks of the Project Management Institute, Inc. This book is independent and is not endorsed by PMI. The story, its characters and all practice questions are fictional and original.*

@@ -411,7 +411,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 1.** A director tells customers that a new portal will include live chat. It is not in scope. What should the project manager do **first**?
 
-- A. Add live chat to the scope to protect the director.
+- A. Add live chat to the scope to protect the director from the complaint.
 - B. Email all customers to correct the director.
 - C. Discuss it privately with the director, explaining the impact and options.
 - D. Ignore it until a customer complains.
@@ -434,7 +434,7 @@ Choose one answer unless the question says otherwise.
 
 - A. A mentoring relationship with an experienced practitioner
 - B. A performance warning
-- C. A one-hour tool training course
+- C. A one-hour tool training course given to all users on the same day
 - D. Closer task supervision
 
 **Question 5.** After a workshop, two stakeholders remember different agreements. What would **best** have prevented this?
@@ -442,7 +442,7 @@ Choose one answer unless the question says otherwise.
 - A. A longer workshop
 - B. Fewer participants
 - C. A prompt written record of decisions, including exclusions, confirmed by participants
-- D. Recording attendance
+- D. Recording attendance and following up anyone who fails to attend the session
 
 **Question 6 (graphic-based).** A team runs a fist-of-five vote on a release plan.
 
@@ -463,7 +463,7 @@ What should the facilitator do?
 
 **Question 7.** What should the project manager do first to align expectations?
 
-- A. Ask the estates office, as budget holder, to set the requirements.
+- A. Ask the estates office, as budget holder, to set the requirements and then design to whatever they are willing to fund.
 - B. Begin configuration and adjust after complaints.
 - C. Survey students only, as the largest group.
 - D. Elicit each group's expectations and bring representatives together against the project objectives.
@@ -473,7 +473,7 @@ What should the facilitator do?
 - A. Make the trade-off visible, agree criteria with a decision maker present and record what will not be offered.
 - B. Promise each group what it wants.
 - C. Let the system vendor decide.
-- D. Drop the room target without telling estates.
+- D. Drop the room target without telling estates and report the saving once the work has been completed.
 
 **Question 9.** How should the project manager help the junior analyst?
 
@@ -493,7 +493,7 @@ What should the facilitator do?
 
 **Question 11.** A sponsor states that date, budget, scope and quality are all fixed, while estimates show they cannot all be met. What should the project manager do?
 
-- A. Accept and hope estimates were pessimistic.
+- A. Accept and hope estimates were pessimistic from the start.
 - B. Show the consequences and help the sponsor choose what can flex.
 - C. Silently reduce quality.
 - D. Refuse to plan until one is removed.
@@ -501,7 +501,7 @@ What should the facilitator do?
 **Question 12.** A project manager shows a clickable mock-up and stakeholders start asking when they can begin using it next week. What should have been done?
 
 - A. Avoid prototypes altogether.
-- B. Show the mock-up only to developers.
+- B. Show the mock-up only to developers so that staff are not unsettled.
 - C. Explain clearly what the prototype is for and what is not yet built.
 - D. Deliver the mock-up as the product.
 
@@ -509,14 +509,14 @@ What should the facilitator do?
 
 - A. Asking each group for concrete examples of what they expect
 - B. Holding a shorter meeting
-- C. Increasing the number of signatures
+- C. Increasing the number of signatures needed for each approval
 - D. Removing the statement
 
 **Question 14.** A stakeholder quotes an early rough estimate as a firm delivery date. What should the project manager do?
 
 - A. Adopt the date as a commitment.
 - B. Stop estimating.
-- C. Tell others the stakeholder is mistaken.
+- C. Tell others the stakeholder is mistaken privately so that the view does not spread.
 - D. Clarify privately that it is a forecast with a range, and agree how updates will be shared.
 
 **Question 15.** Which is the clearest sign that a mentoring relationship is succeeding?

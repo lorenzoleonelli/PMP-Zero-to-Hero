@@ -194,7 +194,7 @@ With several teams, the problem moves from the work inside a team to the work be
 
 **Question 2.** Which is the Scrum Master's concern?
 
-- A. Ordering the backlog
+- A. Ordering the backlog items
 - B. Writing all the code
 - C. Approving the budget
 - D. The team's effectiveness and removal of impediments
@@ -204,11 +204,11 @@ With several teams, the problem moves from the work inside a team to the work be
 - A. Definition of Done
 - B. Sprint Goal
 - C. Product Goal
-- D. Project charter
+- D. Project charter document
 
 **Question 4.** A support team receives unpredictable requests daily. What may suit them?
 
-- A. A five-year baseline
+- A. A five-year baseline set at the start
 - B. A large phase gate
 - C. Kanban with limits on work in progress
 - D. One annual release
@@ -232,7 +232,7 @@ With several teams, the problem moves from the work inside a team to the work be
 - A. It plans at several horizons and revises often.
 - B. It has no planning.
 - C. It forbids documentation.
-- D. It fixes all scope at the start.
+- D. It fixes all scope at the start so that no change is needed.
 
 **Question 8.** The main purpose of limiting work in progress is to:
 

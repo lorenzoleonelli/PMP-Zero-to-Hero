@@ -490,7 +490,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 4.** A control chart shows seven consecutive points above the mean, all within limits. What should the team do?
 
-- A. Nothing, since all are within limits
+- A. Nothing, since all are within limits between the two control limits
 - B. Widen the limits
 - C. Delete the points
 - D. Investigate a possible non-random cause
@@ -520,7 +520,7 @@ What should be addressed first?
 
 **Question 7.** Which is preventive action?
 
-- A. Reworking a failed unit
+- A. Reworking a failed unit before delivery
 - B. Refunding a customer
 - C. Scrapping a batch
 - D. Changing a process to stop a likely future defect
@@ -548,12 +548,12 @@ What should be addressed first?
 - A. Ship and monitor complaints.
 - B. Hide the test results.
 - C. Raise the noncompliance with the responsible people and resolve it before release.
-- D. Remove the weight from the label without approval.
+- D. Remove the weight from the label without approval so that the increment can still be released.
 
 **Question 11.** What kind of process problem is this?
 
 - A. Stable but not capable of meeting the specification
-- B. Unstable with random spikes
+- B. Unstable with random spikes and unpredictable
 - C. No problem
 - D. A scheduling problem only
 
@@ -567,7 +567,7 @@ What should be addressed first?
 
 **Question 13.** PDCA's "Check" step means:
 
-- A. Define standards for the first time
+- A. Define standards for the first time used
 - B. Fire those who made errors
 - C. Compare results with what was expected
 - D. Close the project
@@ -576,7 +576,7 @@ What should be addressed first?
 
 - A. Agree immediately.
 - B. Explain the likely effect on failure costs and risk, with evidence.
-- C. Add inspections without telling anyone.
+- C. Add inspections without telling anyone so that they are not prepared.
 - D. Stop measuring defects.
 
 **Question 15 (matching).**

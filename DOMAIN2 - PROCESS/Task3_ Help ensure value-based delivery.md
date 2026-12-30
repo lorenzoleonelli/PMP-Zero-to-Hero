@@ -460,14 +460,14 @@ Choose one answer unless the question says otherwise.
 - A. B, because it is shorter
 - B. Neither
 - C. A, because its NPV is higher
-- D. Both must have equal value
+- D. Both must have equal value before either one
 
 **Question 2.** What is the main purpose of a minimum viable product?
 
 - A. To test key assumptions with real users at least cost
 - B. To deliver every feature at low quality
 - C. To replace all testing
-- D. To finish the project early regardless of value
+- D. To finish the project early regardless of value delivered
 
 **Question 3.** Items have these cost of delay and size: P (30, 10), Q (18, 3), R (20, 5). Using WSJF, which goes first?
 
@@ -481,7 +481,7 @@ Choose one answer unless the question says otherwise.
 - A. Only the money already spent
 - B. The future costs and future benefits of each option
 - C. The team's attachment to the work
-- D. The original enthusiasm of the sponsor
+- D. The original enthusiasm of the sponsor who approved it
 
 **Question 5.** Who orders the Product Backlog in Scrum?
 
@@ -508,7 +508,7 @@ The goal was to increase orders. What does the data suggest?
 
 - A. Before the change is introduced
 - B. A year after closure
-- C. Only if benefits disappoint
+- C. Only if benefits disappoint fall short
 - D. It is not needed
 
 **Question 8.** Which slice best represents incremental value?
@@ -532,7 +532,7 @@ The goal was to increase orders. What does the data suggest?
 **Question 10.** Which measure best shows the value of that increment?
 
 - A. Lines of code written
-- B. Number of meetings held
+- B. Number of meetings held about the feature
 - C. Pages of documentation
 - D. Time to complete an application, against the baseline
 
@@ -540,7 +540,7 @@ The goal was to increase orders. What does the data suggest?
 
 - A. Present its value and cost of delay against alternatives for the product owner and director to discuss.
 - B. Build it secretly last.
-- C. Do it first without discussion.
+- C. Do it first without discussion so that any problems surface while there is still time.
 - D. Refuse to talk about it.
 
 **Question 12. (Choose two.)** Which belong in a benefits management plan?
@@ -553,7 +553,7 @@ The goal was to increase orders. What does the data suggest?
 
 **Question 13.** Invest 50,000 and receive 20,000 a year, undiscounted. What is the payback period?
 
-- A. 2 years
+- A. 2 years years
 - B. 3 years
 - C. 2.5 years
 - D. 4 years
@@ -561,7 +561,7 @@ The goal was to increase orders. What does the data suggest?
 **Question 14.** A benefit-cost ratio of 0.8 means:
 
 - A. Benefits are less than costs
-- B. Benefits exceed costs by 80%
+- B. Benefits exceed costs by 80% in total
 - C. Payback takes 0.8 years
 - D. The return is 80%
 

@@ -458,7 +458,7 @@ Choose one answer unless the question says otherwise.
 **Question 3.** A risk has probability 0.3 and impact 50,000. What is the EMV?
 
 - A. 15,000
-- B. 50,000
+- B. 50,000 in total
 - C. 35,000
 - D. 1,500
 
@@ -466,12 +466,12 @@ Choose one answer unless the question says otherwise.
 
 - A. The least important risk
 - B. A risk that arises from implementing a response
-- C. The amount left after response
+- C. The amount left after response is done
 - D. A risk owned by the sponsor
 
 **Question 5.** To make certain an opportunity occurs, which strategy is used?
 
-- A. Enhance
+- A. Enhance it
 - B. Share
 - C. Accept
 - D. Exploit
@@ -494,7 +494,7 @@ Which has the higher expected net value?
 
 - A. "Weather"
 - B. "Because installation is in winter, storms may halt crane work, delaying commissioning"
-- C. "Things could go wrong"
+- C. "Things could go wrong" with the project at some point before it finishes
 - D. "The project is late"
 
 **Question 8.** A tornado diagram mainly shows:
@@ -510,14 +510,14 @@ Which has the higher expected net value?
 
 **Question 9.** How should the single developer be treated?
 
-- A. As certain to stay
+- A. As certain to stay until closure since it was recorded in the baseline
 - B. As a threat, with a response such as cross-training and documentation
 - C. As an opportunity
 - D. As irrelevant
 
 **Question 10.** The joint promotion is best described as:
 
-- A. An issue only
+- A. An issue only and should be handled only once it affects the schedule
 - B. A constraint
 - C. An opportunity, which also creates a capacity risk to manage
 - D. A defect
@@ -526,7 +526,7 @@ Which has the higher expected net value?
 
 - A. Hope traffic is low.
 - B. Cancel the launch.
-- C. Test after the season.
+- C. Test after the season so that the whole period of use informs the result.
 - D. Record the risk, plan load testing and a contingency, and assign an owner.
 
 **Question 12. (Choose two.)** Which are strategies for opportunities?
@@ -541,7 +541,7 @@ Which has the higher expected net value?
 
 - A. Ignore it.
 - B. Escalate it to the appropriate owner.
-- C. Mitigate it by the team alone.
+- C. Mitigate it by the team alone alone.
 - D. Close it as impossible.
 
 **Question 14.** What is the main purpose of a risk audit?

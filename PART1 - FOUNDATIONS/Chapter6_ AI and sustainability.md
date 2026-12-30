@@ -128,7 +128,7 @@ Two lighting systems: one costs 20,000 and 4,000 a year to run; the other 28,000
 
 - A. Verify it against the source before using it.
 - B. Send it, since the tool produced it.
-- C. Say the tool is responsible if wrong.
+- C. Say the tool is responsible if wrong because it made the figure.
 - D. Delete all AI tools.
 
 **Question 2.** A team member wants to paste client contracts into a public AI service. What applies?
@@ -136,11 +136,11 @@ Two lighting systems: one costs 20,000 and 4,000 a year to run; the other 28,000
 - A. It saves time, so proceed.
 - B. Only the file name matters.
 - C. Check policy and confidentiality; do not use an unapproved tool for that data.
-- D. Ask the tool whether it is allowed.
+- D. Ask the tool whether it is allowed and follow what it says.
 
 **Question 3.** Which is a social sustainability concern?
 
-- A. Currency rate
+- A. Currency rate movements
 - B. Story points
 - C. Critical path
 - D. Safety of workers in the supply chain
@@ -157,18 +157,18 @@ Two lighting systems: one costs 20,000 and 4,000 a year to run; the other 28,000
 - A. The software
 - B. Nobody
 - C. The people with authority who make it
-- D. The internet provider
+- D. The internet provider used by the team
 
 **Question 6.** A cheaper component will be far harder to recycle. What should happen?
 
 - A. Make the life-cycle trade-off visible for decision.
 - B. Choose it without comment.
-- C. Refuse to buy any component.
+- C. Refuse to buy any component until a perfect one exists.
 - D. Hide the disposal cost.
 
 **Question 7.** A model's accuracy worsens months after release. What was needed?
 
-- A. A longer charter
+- A. A longer charter and more detail
 - B. Fewer users
 - C. No testing
 - D. Monitoring after release with an owner
@@ -177,7 +177,7 @@ Two lighting systems: one costs 20,000 and 4,000 a year to run; the other 28,000
 
 - A. Added at closure
 - B. Defined early and measurably
-- C. Left to marketing
+- C. Left to marketing to describe later
 - D. Verbal only
 
 ---

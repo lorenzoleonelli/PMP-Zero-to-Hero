@@ -399,7 +399,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 1.** The only engineer who understands a legacy interface resigns, with four weeks' notice. What should the project manager do **first**?
 
-- A. Ask the engineer to write complete documentation alone before leaving.
+- A. Ask the engineer to write complete documentation alone before leaving so that nothing is lost.
 - B. Identify the critical knowledge and arrange pairing and recorded walkthroughs with successors.
 - C. Hire a consultant after the engineer has left.
 - D. Postpone the project until someone learns the interface.
@@ -409,11 +409,11 @@ Choose one answer unless the question says otherwise.
 - A. Externalization
 - B. Socialization
 - C. Combination
-- D. Internalization
+- D. Internalization of knowledge
 
 **Question 3.** When should lessons learned be captured?
 
-- A. Only during project closure
+- A. Only during project closure so that delivery is not interrupted
 - B. Only after a failure
 - C. Only when the sponsor asks
 - D. Throughout the project, including at iteration and phase ends
@@ -430,7 +430,7 @@ Choose one answer unless the question says otherwise.
 - A. A longer manual
 - B. Practice by operations staff, verified before handover
 - C. A second signature
-- D. A new risk register
+- D. A new risk register with a longer history
 
 **Question 6 (graphic-based).**
 
@@ -457,7 +457,7 @@ Which should be addressed first?
 - A. The manuals are too long.
 - B. The operators are resisting change.
 - C. They capture explicit knowledge but not the operators' tacit knowledge.
-- D. The new line needs no knowledge from the old one.
+- D. The new line needs no knowledge from the old one because it is new.
 
 **Question 8. (Choose two.)** Which actions would capture what is missing?
 
@@ -469,7 +469,7 @@ Which should be addressed first?
 
 **Question 9.** How can the project manager encourage the veterans to take part?
 
-- A. Make participation a condition of their retirement pay.
+- A. Make participation a condition of their retirement pay so that they have a reason to take part.
 - B. Involve them as recognized experts in designing the training, with time set aside for it.
 - C. Ask them to do it in unpaid evenings.
 - D. Tell them the procedures are already final.
@@ -485,7 +485,7 @@ Which should be addressed first?
 
 **Question 11.** A lessons register holds hundreds of entries such as "improve planning", and the same problems recur. What should change?
 
-- A. Collect even more entries.
+- A. Collect even more entries so that the repository becomes complete over time.
 - B. Record causes and specific actions with owners, and build them into processes and templates.
 - C. Delete the register.
 - D. Review it only at closure.
@@ -501,12 +501,12 @@ Which should be addressed first?
 
 - A. There is no evidence that the team can operate and support the system.
 - B. The slides may be too long.
-- C. The supplier will send a final invoice.
+- C. The supplier will send a final invoice next month.
 - D. The team attended in person.
 
 **Question 14.** Which measure **best** shows that dependence on one person has reduced?
 
-- A. The number of pages written
+- A. The number of pages written and filed in the repository
 - B. The number of meetings held
 - C. The size of the repository
 - D. The number of critical tasks that at least two people can perform
@@ -516,7 +516,7 @@ Which should be addressed first?
 - A. Tell them to ask less.
 - B. Treat it as useful feedback and assign an owner to correct the material.
 - C. Wait for a second complaint.
-- D. Remove the onboarding material.
+- D. Remove the onboarding material to shorten the course.
 
 ---
 

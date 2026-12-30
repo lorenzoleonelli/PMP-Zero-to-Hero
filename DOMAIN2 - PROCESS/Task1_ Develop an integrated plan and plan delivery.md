@@ -480,14 +480,14 @@ Choose one answer unless the question says otherwise.
 
 **Question 2.** Optimistic is 4 days, most likely 6, pessimistic 14. What is the beta (PERT) estimate?
 
-- A. 8
+- A. 8 people
 - B. 6
 - C. 9
 - D. 7
 
 **Question 3.** Two component plans assume the same specialist full time in the same month. What should the project manager do **first**?
 
-- A. Let the specialist decide whom to disappoint.
+- A. Let the specialist decide whom to disappoint on the day.
 - B. Hire a second specialist immediately.
 - C. Review both needs with the leads and assess options for sequencing or capacity.
 - D. Extend the project end date.
@@ -501,7 +501,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 5.** After an approved change doubles part of the work, the old schedule baseline is meaningless. What should happen?
 
-- A. Keep measuring against it and explain variances forever.
+- A. Keep measuring against it and explain variances forever so that the history stays comparable.
 - B. The team edits the dates when convenient.
 - C. Delete the baseline.
 - D. Rebaseline through the authorized change process and keep the history.
@@ -524,7 +524,7 @@ Both are in one project. What should the project manager recommend?
 
 - A. They are always equal.
 - B. Effort is work content; duration is elapsed time.
-- C. Doubling people always halves duration.
+- C. Doubling people always halves duration on any activity.
 - D. Duration ignores calendars.
 
 **Question 8.** "Thirty of fifty tests have failed" is best described as:
@@ -541,7 +541,7 @@ Both are in one project. What should the project manager recommend?
 **Question 9.** What is the greatest concern with the sponsor's preference?
 
 - A. It takes too long.
-- B. It requires no training.
+- B. It requires no training before the people using it can rely on it.
 - C. It prevents iteration.
 - D. A single failure would affect all stores at a critical time.
 
@@ -549,7 +549,7 @@ Both are in one project. What should the project manager recommend?
 
 - A. Pilot in a few stores, then roll out in waves that finish before the peak.
 - B. Switch all stores during the peak.
-- C. Wait until software is finished before ordering hardware.
+- C. Wait until software is finished before ordering hardware so that nothing is ordered against a design that may change.
 - D. Let each store choose its date without coordination.
 
 **Question 11.** The integrated review finds that no plan includes staff training. What should the project manager do?
@@ -557,7 +557,7 @@ Both are in one project. What should the project manager recommend?
 - A. Assume HR will handle it.
 - B. Add it to the closure checklist.
 - C. Add it to the integrated plan with an owner, estimate and dependencies, using change control if baselines are affected.
-- D. Remove the need by simplifying the report.
+- D. Remove the need by simplifying the report until there is only one figure that nobody can dispute.
 
 **Question 12. (Choose two.)** Which belong to the performance measurement baseline?
 
@@ -576,7 +576,7 @@ Both are in one project. What should the project manager recommend?
 
 **Question 14.** Integration shows the combined cost now exceeds the expected benefit. What should the project manager do?
 
-- A. Continue, because planning is under way.
+- A. Continue, because planning is under way and the permit will follow.
 - B. Cut testing to close the gap.
 - C. Stop all work personally.
 - D. Present the analysis and options to the sponsor and governance.

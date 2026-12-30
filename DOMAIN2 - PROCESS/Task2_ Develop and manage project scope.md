@@ -506,7 +506,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 4.** Which tool shows that every requirement is linked to a test?
 
-- A. Responsibility matrix
+- A. Responsibility matrix for the team
 - B. Requirements traceability matrix
 - C. Network diagram
 - D. Stakeholder register
@@ -544,7 +544,7 @@ Which item should normally be done first?
 **Question 8.** During a sprint, a stakeholder asks a developer to add an urgent item. What should happen?
 
 - A. The developer adds it immediately.
-- B. The Scrum Master rewrites the Sprint Goal.
+- B. The Scrum Master rewrites the Sprint Goal to include it.
 - C. The request goes to the product owner to consider against the goal and backlog.
 - D. It is rejected permanently.
 
@@ -557,11 +557,11 @@ Which item should normally be done first?
 - A. It gives no testable boundaries, deliverables or exclusions.
 - B. It is too long.
 - C. It mentions users.
-- D. It lacks a schedule.
+- D. It lacks a schedule with dates for every item.
 
 **Question 10.** What should the project manager do about donors?
 
-- A. Assume fundraisers speak for them.
+- A. Assume fundraisers speak for them since they speak with users regularly and know the needs.
 - B. Consult them after launch.
 - C. Ask finance to define their needs.
 - D. Elicit their needs through suitable techniques and include them in agreeing scope.

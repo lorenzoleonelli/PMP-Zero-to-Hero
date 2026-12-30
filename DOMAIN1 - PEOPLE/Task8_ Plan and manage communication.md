@@ -449,7 +449,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 3.** Two teams have exchanged many emails about a requirement and disagree more with each one. What should the project manager do?
 
-- A. Ask each team to write a longer email.
+- A. Ask each team to write a longer email explaining the change.
 - B. Arrange a live conversation with both teams and record the outcome.
 - C. Copy the sponsor on the thread.
 - D. Freeze all email.
@@ -464,7 +464,7 @@ Choose one answer unless the question says otherwise.
 **Question 5.** A team reports green every month until a milestone is suddenly missed. What should the project manager address?
 
 - A. The colour scheme
-- B. The length of the meeting
+- B. The length of the meeting and how many people attended it
 - C. Whether people feel able to report problems, and the objective criteria for status
 - D. The milestone's name
 
@@ -490,14 +490,14 @@ What is the best change?
 
 **Question 7.** What should the project manager do **first**?
 
-- A. Include the incident in next week's steering report.
+- A. Include the incident in next week's steering report so that it is properly recorded.
 - B. Delete the test logs.
 - C. Follow the incident procedure immediately and notify the designated privacy and security roles.
 - D. Email all patients personally.
 
 **Question 8.** What should the project manager have established during planning?
 
-- A. That incidents would be discussed at project closure.
+- A. That incidents would be discussed at project closure and not before.
 - B. Reporting obligations, owners, time limits and escalation routes.
 - C. That the supplier decides what to report.
 - D. That only financial reporting is mandatory.
@@ -523,7 +523,7 @@ What is the best change?
 
 - A. A burnup chart showing completed work and total scope
 - B. A network diagram
-- C. An organization chart
+- C. An organization chart with names
 - D. A fishbone diagram
 
 **Question 12.** A cumulative flow diagram shows the "in testing" band widening steadily. What does it suggest?
@@ -535,7 +535,7 @@ What is the best change?
 
 **Question 13.** A project manager needs a sponsor's decision on a blocker. Which message is **best**?
 
-- A. "Things are difficult with the environment."
+- A. "Things are difficult with the environment." and everyone should be aware of it
 - B. "Please see the attached forty-page log."
 - C. "We may be late. Thoughts?"
 - D. A short statement of the issue, impact, options, recommendation, decision needed and date.
@@ -544,12 +544,12 @@ What is the best change?
 
 - A. Cancel the event.
 - B. Restore its purpose as the developers' planning event and give managers another way to see progress.
-- C. Make the report longer.
+- C. Make the report longer and add appendices so that every detail of the delay is covered.
 - D. Let managers run it.
 
 **Question 15.** During an organizational change, there is no news for several weeks and rumours spread. What should the project manager recommend?
 
-- A. Wait until everything is decided.
+- A. Wait until everything is decided and then share the complete decision with everyone affected.
 - B. Deny all rumours.
 - C. Communicate regularly what is known, what is not yet decided and when the next update comes.
 - D. Forbid discussion.

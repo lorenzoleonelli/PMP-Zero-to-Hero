@@ -400,7 +400,7 @@ Choose one answer unless the question says otherwise.
 
 - A. Archive the files and leave.
 - B. Obtain formal acceptance and complete closure activities.
-- C. Start another project without notice.
+- C. Start another project without notice so that the team stays busy.
 - D. Delete the lessons log.
 
 **Question 2.** A project is cancelled halfway. What should the project manager do?
@@ -413,7 +413,7 @@ Choose one answer unless the question says otherwise.
 **Question 3.** When should closure criteria be defined?
 
 - A. Early, and confirmed with those who will accept
-- B. After the customer complains
+- B. After the customer complains about the service
 - C. When funds run out
 - D. They are not needed
 
@@ -421,12 +421,12 @@ Choose one answer unless the question says otherwise.
 
 - A. Hand over anyway, since development is finished.
 - B. Ask the sponsor to force acceptance.
-- C. Keep the project open indefinitely without a plan.
+- C. Keep the project open indefinitely without a plan in case something arises.
 - D. Identify the gaps against readiness criteria and close them with owners and dates.
 
 **Question 5.** A minor cosmetic defect remains. The customer is otherwise satisfied. What is appropriate?
 
-- A. Refuse all acceptance.
+- A. Refuse all acceptance until every item is perfect.
 - B. Accept with the item recorded, owned and dated, if the criteria permit.
 - C. Hide the defect.
 - D. Cancel the contract.
@@ -449,7 +449,7 @@ Can the project be fully closed?
 
 **Question 7.** Who should own benefits that appear a year after closure?
 
-- A. The former project team informally
+- A. The former project team informally who built it
 - B. Nobody
 - C. The supplier
 - D. A named operational or business owner
@@ -470,18 +470,18 @@ Can the project be fully closed?
 - A. No celebration is planned.
 - B. No owner is ready to support the live system.
 - C. The logo is old.
-- D. The final report is not bound.
+- D. The final report is not bound or signed.
 
 **Question 10.** What should the project manager do?
 
-- A. Release the team and forward calls to voicemail.
+- A. Release the team and forward calls to voicemail so that nobody is tied up while users settle in.
 - B. Keep all users on both systems forever.
 - C. Agree support ownership, transfer knowledge and define exit criteria for intensive support.
 - D. Ask users to solve each other's issues.
 
 **Question 11.** What should be done about the old licence?
 
-- A. Renew automatically for five years.
+- A. Renew automatically for five years so that the warranty question does not come up.
 - B. Delete the old data today.
 - C. Ignore it.
 - D. Confirm migration and retention needs, then decide before the renewal date.
@@ -496,7 +496,7 @@ Can the project be fully closed?
 
 **Question 13.** A customer has not responded to the acceptance request. What should the project manager do?
 
-- A. Treat silence as acceptance.
+- A. Treat silence as acceptance once the review period passes.
 - B. Follow up, understand concerns and use agreed escalation if needed.
 - C. Close without telling them.
 - D. Withdraw the deliverables.

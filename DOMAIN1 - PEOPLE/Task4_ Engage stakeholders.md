@@ -429,7 +429,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 1.** Midway through a project, a department that was never consulted says the new process will break its month-end work. What should the project manager do **first**?
 
-- A. Explain that the scope was approved and cannot change.
+- A. Explain that the scope was approved and cannot change now that the baselines have been signed.
 - B. Meet the department to understand the impact, and record and analyze it as a stakeholder.
 - C. Submit a change request to remove the process.
 - D. Ask the sponsor to instruct the department to adapt.
@@ -446,13 +446,13 @@ Choose one answer unless the question says otherwise.
 - A. The work breakdown structure
 - B. The risk breakdown structure
 - C. The stakeholder engagement assessment matrix
-- D. The procurement statement of work
+- D. The procurement statement of work document
 
 **Question 4.** A project manager needs two days a week from an engineer whose manager is reluctant. The project manager has no authority over either. What is the **best** approach?
 
 - A. Ask the sponsor to order the assignment immediately.
 - B. Approach the engineer directly and agree it informally.
-- C. Add the engineer to the plan and inform the manager later.
+- C. Add the engineer to the plan and inform the manager later so that the date is protected.
 - D. Learn the manager's pressures and work out an arrangement that helps both.
 
 **Question 5.** A project manager sends a detailed weekly report, yet the sponsor says they never know what needs a decision. What should the project manager do?
@@ -460,7 +460,7 @@ Choose one answer unless the question says otherwise.
 - A. Send the report twice a week.
 - B. Ask what the sponsor needs and redesign the communication around decisions and key risks.
 - C. Add more charts to the existing report.
-- D. Ask the sponsor to read the report more carefully.
+- D. Ask the sponsor to read the report more carefully before any further meetings.
 
 **Question 6 (graphic-based).**
 
@@ -484,7 +484,7 @@ Which gap should worry the project manager **most**, given that the sponsor must
 
 **Question 7.** How would the shop owners' position be described using salience?
 
-- A. They have no attributes and can be ignored.
+- A. They have no attributes and can be ignored until they ask for involvement.
 - B. They have legitimacy and urgency, and are gaining power through an ally.
 - C. They have power only.
 - D. They are a team member stakeholder.
@@ -518,7 +518,7 @@ Which gap should worry the project manager **most**, given that the sponsor must
 - A. The meeting will run too long.
 - B. Residents will lose trust when they find their input cannot change the design.
 - C. The contract will lapse.
-- D. The residents will become team members.
+- D. The residents will become team members once the work begins on site.
 
 **Question 12.** A previously supportive department head has become hostile. What should the project manager do **first**?
 
@@ -530,13 +530,13 @@ Which gap should worry the project manager **most**, given that the sponsor must
 **Question 13.** In an agile project, user needs reach developers through three intermediaries and features often miss the mark. What should be done?
 
 - A. Give developers and users more direct contact, such as joint reviews, with the product owner involved.
-- B. Add a fourth role to check the messages.
+- B. Add a fourth role to check the messages every morning and forward what matters.
 - C. Ask users to write longer requirements.
 - D. Stop collecting user feedback.
 
 **Question 14.** Stakeholders have stopped answering the project's frequent surveys. What is the **best** response?
 
-- A. Make the surveys compulsory.
+- A. Make the surveys compulsory for every member of staff.
 - B. Send reminders daily.
 - C. Assume they are satisfied.
 - D. Reduce and combine requests, and show what earlier answers changed.

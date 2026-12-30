@@ -416,11 +416,11 @@ Choose one answer unless the question says otherwise.
 - A. Redesign immediately.
 - B. Assess its applicability and impact with the appropriate experts.
 - C. Wait for an audit.
-- D. Remove the affected feature without telling anyone.
+- D. Remove the affected feature without telling anyone until a solution is found.
 
 **Question 2.** Which best shows compliance is built into agile delivery?
 
-- A. A compliance phase after the last iteration
+- A. A compliance phase after the last iteration once the features are stable
 - B. A promise in the charter
 - C. A yearly email
 - D. Compliance checks in the definition of done
@@ -434,14 +434,14 @@ Choose one answer unless the question says otherwise.
 
 **Question 4.** Who can grant a waiver from a regulatory requirement?
 
-- A. The project manager
+- A. The project manager acting alone
 - B. The team by vote
 - C. The authority that owns the rule
 - D. The supplier
 
 **Question 5.** Which is **most** likely to count as evidence of compliance?
 
-- A. A team member's memory
+- A. A team member's memory of what was agreed
 - B. A dated test record signed by an authorized person
 - C. A plan to test
 - D. A verbal assurance
@@ -468,12 +468,12 @@ How many of the five are fully evidenced?
 - A. Meeting a service level agreed with the customer
 - B. National employment law
 - C. The company dress code
-- D. A colleague's preference
+- D. A colleague's preference about the tools
 
 **Question 8.** The sponsor asks the project manager to launch without a required licence. What is the **best** response?
 
 - A. Launch and apply later.
-- B. Resign immediately without explanation.
+- B. Resign immediately without explanation so that no responsibility attaches to you.
 - C. Explain the obligation and consequences, offer lawful options and escalate if necessary.
 - D. Launch quietly.
 
@@ -490,7 +490,7 @@ How many of the five are fully evidenced?
 
 **Question 10.** Which design choice follows privacy by design?
 
-- A. Collect everything in case it is useful.
+- A. Collect everything in case it is useful and decide later which parts might matter.
 - B. Share data with partners by default.
 - C. Keep data for ever.
 - D. Collect only what is needed, with informed choice and limited retention.
@@ -500,7 +500,7 @@ How many of the five are fully evidenced?
 - A. Release location collection anyway.
 - B. Present options, such as releasing without that feature until it is approved.
 - C. Fake the approval.
-- D. Cancel the whole programme without discussion.
+- D. Cancel the whole programme without discussion and begin a new one under the new rules.
 
 **Question 12. (Choose two.)** Which are threats to compliance?
 
@@ -512,7 +512,7 @@ How many of the five are fully evidenced?
 
 **Question 13.** An audit reports that records are missing for work that was done. What is **unacceptable**?
 
-- A. Searching for legitimate evidence
+- A. Searching for legitimate evidence to support it
 - B. Repeating the tests
 - C. Creating records that pretend checks occurred on earlier dates
 - D. Improving the record process
@@ -522,7 +522,7 @@ How many of the five are fully evidenced?
 - A. To understand expectations before design is fixed
 - B. To avoid ever being inspected
 - C. To transfer the project to them
-- D. To replace the team's own checks
+- D. To replace the team's own checks entirely
 
 **Question 15 (matching).**
 

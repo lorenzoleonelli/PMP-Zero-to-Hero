@@ -377,7 +377,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 1.** A supplier's strike, listed as a risk, has started. What should the project manager do **first**?
 
-- A. Recalculate the probability.
+- A. Recalculate the probability of failure.
 - B. Record it as an issue and carry out the planned response.
 - C. Delete it from all records.
 - D. Wait until the next phase.
@@ -405,7 +405,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 5.** A blocker is owned by another department that has not replied. What is **best**?
 
-- A. Do their work secretly.
+- A. Do their work secretly until they recover so that nobody notices the gap.
 - B. Contact them with impact and dates, and escalate through the agreed path if needed.
 - C. Drop the deliverable.
 - D. Complain publicly.
@@ -428,7 +428,7 @@ Which should be addressed first?
 
 **Question 7.** A workaround has been in place for months and costs hours weekly. What should happen?
 
-- A. Keep it as it solved the problem.
+- A. Keep it as it solved the problem and leave the records unchanged.
 - B. Hide its cost.
 - C. Remove it from the log.
 - D. Prioritize a permanent solution based on its cost.
@@ -438,7 +438,7 @@ Which should be addressed first?
 - A. A climate where raising problems early is safe and followed by help
 - B. Penalizing late reports
 - C. Ending daily coordination
-- D. Assigning all blockers to the newest member
+- D. Assigning all blockers to the newest member so that they learn the organization
 
 ### Case set (questions 9–11)
 
@@ -456,14 +456,14 @@ Which should be addressed first?
 - A. Sharing an administrator password
 - B. An agreed, secured extract with masked or limited data and security approval
 - C. Ignoring security
-- D. Typing the data by hand without checks
+- D. Typing the data by hand without checks to save time
 
 **Question 11.** Agreement cannot be reached and the date is threatened. What next?
 
 - A. Escalate with the facts, impact and options.
 - B. Proceed regardless.
 - C. Say nothing until go-live.
-- D. Remove the risk from the register.
+- D. Remove the risk from the register and note it at closure.
 
 **Question 12. (Choose two.)** What should an issue log entry include?
 
@@ -477,12 +477,12 @@ Which should be addressed first?
 
 - A. Forget it.
 - B. Delete the entry.
-- C. Blame the cause publicly.
+- C. Blame the cause publicly so that others are more careful.
 - D. Confirm the effect is gone, record the outcome and capture the lesson.
 
 **Question 14.** A response to one issue creates a new possible problem. This is a:
 
-- A. Primary issue
+- A. Primary issue only
 - B. Baseline
 - C. Secondary risk
 - D. Milestone

@@ -1,0 +1,498 @@
+@@case
+A charity is building a platform to match volunteers with food deliveries. An agile team releases monthly. A grant pays for half, on condition that the platform is accessible and that personal data is protected. The charity's coordinator, who will run the platform, has little time and has not attended the last three reviews.
+
+@@ 1.6 A
+What should the project manager do about the coordinator's absence?
++ Meet them, agree how they can contribute within their time and why it matters
+- Proceed and train them after release
+- Replace their views with the developers' guesses of what they would want
+- Report them to the grant body
+= The future operator is a key stakeholder. Engagement is adapted to their constraint.
+
+@@ 3.2 A
+choose2 Which two actions best protect compliance with the grant conditions? Choose two.
++ Put accessibility and data protection criteria in the definition of done
++ Keep evidence of checks as each increment is completed
+- Schedule one compliance review after the final release
+- Let each developer decide what accessible means
+- Remove personal data fields after launch if anyone complains
+= Built-in criteria and continuing evidence meet the conditions. Late or private approaches cannot show it.
+
+@@ 2.10 A
+The grant ends in two months and the platform will continue. What should be settled now?
++ Who operates and pays for it, with handover of knowledge and access
+- Which developer keeps the passwords personally
+- Whether to delete the documentation
+- Nothing until the grant has ended
+= Transition and running costs must be owned before the funding stops.
+
+@@ 2.3 A
+How should the charity judge whether the platform delivers value?
++ By measures such as unfilled deliveries and coordinator hours against a baseline
+- By the number of features
+- By story points completed
+- By the number of meetings held and training sessions held for volunteers
+= Outcomes for the charity show value. Activity counts do not.
+
+@@end
+
+@@ 1.1 P
+A project charter states objectives, but the team does not know which matters most when they conflict. What should the project manager do?
++ Agree with the sponsor the priority among constraints and share it
+- Let each member choose
+- Treat all as equally fixed
+- Wait for the first conflict between two of them and then decide
+= Knowing what gives way first lets the team decide consistently.
+
+@@ 3.5 H
+A project depends on one developer who knows the integration with a partner system. How should this be treated?
++ As a risk, with cross-training and documentation as responses
+- As a certainty that needs no action beyond documenting the developer's name
+- As an opportunity
+- As a closed issue
+= A single point of failure is a threat to plan for.
+
+@@ 2.4 P
+Resource use has peaks, but the end date must not change. Which technique applies?
++ Resource smoothing
+- Resource levelling
+- Fast tracking
+- Rebaselining
+= Smoothing works within float. Levelling may move the finish.
+
+@@ 1.4 A
+The users of a product are busy clinicians who cannot attend two-hour reviews. What should the project manager do?
++ Arrange short sessions and observation that fit their work
+- Proceed without their feedback
+- Require attendance through their director
+- Use the developers as substitute users
+= Engagement should fit the stakeholder.
+
+@@ 2.6 P
+BAC 250,000, EV 100,000, AC 125,000. What efficiency is needed on the remaining work to finish on the original budget?
++ 1.20
+- 0.80
+- 1.00
+- 1.50
+= TCPI = (250,000 - 100,000) / (250,000 - 125,000) = 1.20.
+
+@@ 3.3 P
+A team member finds that an unapproved change was made to a design and works well. What should the project manager do?
++ Assess it, take it through change control and address why the process was bypassed
+- Say nothing since it works
+- Reverse it immediately without analysis
+- Remove the record of the original design so that the documents match what was built
+= Records and authority must be restored, and the cause fixed.
+
+@@ 1.5 P
+The project manager must tell a sponsor that a promised date cannot be met. What is the best way?
++ Early, with the cause, options and a recommendation
+- At the final review, when certain
+- By changing the plan without comment and explaining it only if asked
+- Through a team member
+= Early honesty preserves choices and trust.
+
+@@ 2.7 A
+Which practice most directly finds integration faults early?
++ Continuous integration with automated tests
+- A final integration month
+- Annual code review
+- Writing the user manual first so that the intended behaviour is clear
+= Frequent merging and testing exposes faults while they are small.
+
+@@ 3.1 H
+Two organizations run a joint project, each with its own approval rules. What should be established first?
++ An agreed governance arrangement stating who decides what and which rules apply
+- A single team chat
+- The colour of reports
+- Separate plans with no shared authority
+= Joint work needs agreed authority before decisions arise.
+
+@@ 1.2 H
+A long-running dispute between a designer and an engineer is delaying approvals. Private talks and facilitation have failed, and the delay threatens a milestone. What should the project manager do next?
++ Involve those with authority over both, with the facts and the effect on the project
+- Ignore it
+- Remove both people without notice
+- Make the design decision without expertise yourself, so that approvals can resume
+= Escalation is proper after direct efforts fail and objectives are at risk.
+
+@@ 2.8 P
+Design and construction are planned in sequence. To save time, construction starts on stable parts before design is finished. What is this, and what is its main risk?
++ Fast tracking, with a risk of rework
+- Crashing, with a risk of higher rates only
+- Levelling, with a risk of delay
+- Smoothing, with no risk
+= Overlapping work saves time and exposes it to later design change.
+
+@@ 1.7 A
+A team wants to share knowledge without writing long documents. Which is most effective?
++ Pairing and rotating work, with brief shared notes on key decisions
+- Keeping expertise with specialists and asking them when something is unclear
+- Annual presentations only
+- Storing all messages without order
+= Tacit knowledge spreads through working together.
+
+@@ 3.4 H
+An external approval blocks a hybrid team, and calls to the officer handling it go unanswered. What should the project manager do?
++ Escalate through the agreed path with the impact and a specific request, and resequence work meanwhile
+- Proceed without approval
+- Keep calling daily and change nothing until the officer responds, keeping the plan unchanged
+- Remove the approval from the plan
+= Escalation plus a workaround limits the damage lawfully.
+
+@@ 2.1 P
+A sponsor asks for work to start at once and planning to follow later. What should the project manager do?
++ Explain the risk and plan enough to start well-understood work, agreeing when the rest is planned
+- Refuse to start anything for six months until every requirement has been fully specified
+- Start everything with no plan
+- Write a plan that nobody will use
+= Progressive planning answers urgency without abandoning control.
+
+@@ 1.8 H
+A rumour says the project will close two offices. It is untrue. What should the project manager do?
++ With the sponsor, state the facts promptly through trusted channels and invite questions
+- Ignore it
+- Forbid discussion
+- Confirm it to appear open
+= Silence lets rumours grow. Accurate, timely communication answers them.
+
+@@ 3.6 A
+When should an agile team act on lessons?
++ Continually, through retrospectives whose actions enter the work
+- Only at project closure
+- Only after a failure
+- When an audit requires it or a gate review formally asks for it
+= Short loops let lessons pay off within the project.
+
+@@ 2.5 H
+Scope is uncertain and the buyer wants to limit exposure while working in increments. Which arrangement fits best?
++ Time and materials with a cap, or priced increments with the right to stop
+- One firm fixed price for undefined scope
+- An open-ended rate contract with no limit on hours, reviewed when the money runs out
+- A purchase order for standard goods
+= These allow adaptation while bounding cost.
+
+@@ 1.3 H
+A team is exhausted after months of overtime, and defects are rising. What should the project manager do?
++ Replan with the sponsor to restore a sustainable pace
+- Offer a prize for working weekends so that the backlog is cleared sooner
+- Hide the defects until release
+- Add daily progress meetings
+= Sustained overtime harms quality and people. The plan must change.
+
+@@ 2.9 A
+graphic A cumulative flow diagram gives the figures below. Where is the constraint?
+| Week | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| Items in development | 4 | 4 | 4 | 4 |
+| Items in testing | 3 | 6 | 10 | 15 |
++ Testing
+- Development
+- There is none
+- The product backlog
+= Work piles up in testing, so help should go there before starting more.
+
+@@ 3.8 P
+A new government policy may end the funding programme behind the project after next year's election. What should the project manager do?
++ Prepare scenarios and responses with the sponsor and monitor the signs
+- Stop all work now
+- Ignore politics
+- Spend the whole budget at once now, while it is certainly still available
+= Plausible futures are prepared for while facts develop.
+
+@@ 1.6 P
+A stakeholder complains of receiving too many messages and missing the important ones. What should the project manager do?
++ Agree what they need, when and in what form
+- Send everything marked urgent
+- Stop all messages
+- Ask a colleague to summarize privately without agreement
+= The communications approach is adjusted to the need.
+
+@@ 2.2 P
+Which document best shows that every requirement is covered by a test?
++ Requirements traceability matrix
+- Stakeholder register
+- Network diagram
+- Resource calendar
+= Traceability links each need to its delivery and verification.
+
+@@ 3.2 P
+A project has 25 compliance obligations. What best shows the extent of compliance?
++ A register showing which obligations have verified evidence and which findings are open
+- A statement that the team is careful
+- The number of meetings about compliance held and the number of people who attended them
+- A plan to audit after closure
+= Measured, evidenced status shows the position.
+
+@@ 1.4 H
+Two groups of users want opposite things, and both are important. What should the project manager do first?
++ Explore the needs behind each request with both groups
+- Choose the larger group
+- Build both without telling anyone about the conflict
+- Exclude both until they agree
+= Needs often allow solutions that stated wants do not.
+
+@@ 2.10 P
+A project is cancelled halfway. What should the project manager do?
++ Carry out closure: record the state of work, settle contracts, capture lessons and release people
+- Walk away
+- Continue quietly
+- Destroy the records and release the team immediately to other work
+= Cancelled projects are closed properly.
+
+@@ 3.7 A
+A company with a strict command culture asks a new team to work in an agile way. What should the project manager do first?
++ Assess the culture and secure leaders' support for delegated decisions, starting with a pilot
+- Announce that hierarchy no longer exists so that teams can decide everything themselves
+- Rename managers as Scrum Masters
+- Impose every agile practice at once
+= Culture shapes adoption. A supported pilot builds evidence and trust.
+
+@@ 1.2 A
+A product owner and developers argue repeatedly over whether work is finished. What would best prevent this?
++ An agreed definition of done and acceptance criteria
+- A second product owner
+- Longer sprints
+- Fewer reviews
+= Shared criteria replace opinion.
+
+@@ 2.3 P
+A business case assumed benefits that new data show will be much smaller. Half the budget is spent. What should guide the decision?
++ Future costs and future benefits of each option, reviewed with governance
+- The money already spent
+- The team's attachment to the work and the reputation of those who proposed it
+- The original optimism
+= Sunk cost should not steer the choice.
+
+@@ 3.5 P
+graphic The table lists risks. Which has the highest expected monetary value?
+| Risk | Probability | Impact |
+|---|---|---|
+| Fire | 0.05 | 600,000 |
+| Delay | 0.60 | 70,000 |
+| Price rise | 0.30 | 110,000 |
+| Rework | 0.40 | 80,000 |
++ Delay
+- Fire
+- Price rise
+- Rework
+= Delay is 42,000, price rise 33,000, rework 32,000 and fire 30,000. A catastrophic low-probability risk still deserves separate attention.
+
+@@ 1.7 P
+An important decision made early is being questioned, and nobody recalls the reasons. What would have helped?
++ A decision log with the reasons and who decided
+- A longer risk register updated more often
+- A second schedule
+- More status meetings
+= Recorded reasoning preserves knowledge.
+
+@@ 2.4 H
+A contractor crew arrives to find the site not ready. What should the project manager do to prevent a repeat?
++ Check prerequisites and confirm readiness before each booking
+- Book crews earlier without checks and ask the crew to confirm on arrival
+- Stop using contractors
+- Charge the crew for waiting
+= The cause is a missing readiness check.
+
+@@ 3.3 A
+How should a stakeholder's new idea normally be handled in an agile project within budget and vision?
++ Add it to the product backlog for the product owner to order
+- Raise a formal request to a change board before anyone discusses it
+- Start it immediately
+- Reject it because planning is over
+= Adaptive delivery expects change and orders it by value.
+
+@@ 2.6 P
+The cost baseline is 870,000 and management reserve is 40,000. What is the project budget?
++ 910,000
+- 870,000
+- 830,000
+- 950,000
+= Budget is the cost baseline plus management reserve.
+
+@@ 1.5 H
+An external partner believes the project will train their staff. No agreement says so. What should the project manager do first?
++ Clarify the expectation and the agreement with the partner and sponsor
+- Deliver the training without budget to protect the relationship
+- Ignore the belief
+- Cancel the partnership
+= Misaligned expectations are surfaced and settled openly.
+
+@@ 2.7 H
+A sample of a supplier's welds shows defects. What should happen?
++ Widen inspection, contain affected items and find the cause in the process
+- Repair only the sampled welds
+- Accept the batch since most passed
+- Let the supplier pick a new sample alone to show that the process is sound
+= A failed sample suggests a wider problem.
+
+@@ 3.1 P
+A supplier offers the project manager expensive hospitality during a bid evaluation. What should the project manager do?
++ Decline and report it as policy requires
+- Accept if the evaluation criteria are fixed
+- Accept after the award without saying
+- Send a colleague instead
+= It creates a conflict of interest, or the appearance of one.
+
+@@ 2.8 A
+Average work in progress is 24 items and the team finishes 8 a week. What is the average cycle time?
++ 3 weeks
+- 8 weeks
+- 16 weeks
+- 192 weeks
+= Little's Law: 24 divided by 8 is 3.
+
+@@ 1.1 A
+During a release planning session, the team cannot agree what the release is for. What should happen first?
++ Agree a release goal tied to the product vision
+- Estimate every backlog item
+- Fill the sprint with the oldest items until the team capacity is reached
+- Cancel the release
+= A goal gives the basis for choosing items.
+
+@@ 3.4 P
+An issue has been open for two months with no progress. What is most likely missing?
++ A named owner with an action and a date
+- A longer description
+- A second issue log
+- A higher number in the register
+= Items without ownership age.
+
+@@ 2.9 P
+Status colours are chosen by each lead's opinion, and reports are green until late failures. What should the project manager do?
++ Define colour rules based on forecasts and evidence
+- Ban red status
+- Report only once a quarter
+- Let the sponsor choose the colours
+= Written rules make status checkable.
+
+@@ 1.3 P
+A team member asks to lead a workshop for the first time. The risk of a poor first attempt is modest. What should the project manager do?
++ Agree the aim, coach the person and let them lead it with support
+- Refuse until they are expert
+- Give no guidance at all
+- Run it and let them take notes forever while you facilitate
+= Development needs real opportunity with support.
+
+@@ 2.5 P
+Bids are in. One is 40% below the independent estimate. What should the project manager recommend first?
++ Confirm the bidder's understanding of the scope and ability to deliver
+- Award at once
+- Reject without contact
+- Ask the others to match it before evaluating anything else
+= A very low price may signal a misunderstanding.
+
+@@ 3.5 A
+A team finds an opportunity to reuse a tested component that would save two sprints. Which response makes sure the benefit is obtained?
++ Exploit
+- Accept
+- Transfer
+- Avoid
+= Exploit acts to make the opportunity certain.
+
+@@ 2.1 H
+An integrated review finds that no plan includes data migration. What should the project manager do?
++ Add it with an owner, estimate and dependencies, using change control if baselines are affected
+- Assume operations will do it
+- Put it in the closure checklist so that it is not forgotten at the end
+- Leave it until go-live
+= A gap needs an owner and a place in the plan.
+
+@@ 1.6 A
+A sponsor bypasses the product owner and asks developers to change priorities. What should the project manager do?
++ Explain the effect to the sponsor and agree that priorities go through the product owner
+- Tell developers to do as asked
+- Remove the product owner
+- Tell developers to ignore the sponsor without speaking to them so that the team's focus is protected
+= The role boundary protects focus, and the sponsor needs a clear route.
+
+@@ 3.8 H
+A technology used by the product will lose security support next year. What should the project manager do?
++ Assess the impact and plan replacement through the backlog or change control as appropriate
+- Wait until support ends
+- Remove all security testing
+- Tell users it is no longer a concern
+= A dated external change calls for planned action.
+
+@@ 2.2 A
+choose2 A team is splitting a large item. Which two ways keep each slice useful to a user? Choose two.
++ By workflow step that works end to end
++ By a simple case first, with exceptions later
+- All database work first
+- All screen designs without function
+- All testing in a separate last item
+= Vertical slices give something that can be tried and learned from.
+
+@@ 1.8 P
+choose2 Which two belong in a communications management plan? Choose two.
++ Information needs of each audience
++ Frequency and channel for each communication
+- The source code of the product
+- The salaries of stakeholders
+- The critical path calculation
+= The plan states who needs what, when and how.
+
+@@ 1.3 A
+choose2 Which two actions best support a self-managing team? Choose two.
++ Agree clear goals and boundaries
++ Remove obstacles the team cannot remove itself
+- Assign every task daily
+- Compare individuals' velocity publicly
+- Change team members each sprint
+= Teams manage themselves well when purpose and limits are clear and support is available.
+
+@@ 2.1 P
+match Match each estimating technique to its description.
+m Analogous | Uses a similar past case
+m Parametric | Multiplies a rate by a quantity
+m Bottom-up | Adds estimates of the work packages
+m Three-point | Combines optimistic, likely and pessimistic values
+= Each technique suits a different level of detail and uncertainty.
+
+@@ 3.5 P
+match Match each action to its threat response.
+m Remove a risky feature from the design | Avoid
+m Buy a warranty | Transfer
+m Build a prototype to lower the chance of failure | Mitigate
+m Hold reserve and proceed | Accept
+= Removing, shifting, reducing and acknowledging are distinct responses.
+
+@@ 1.4 A
+A support team that will receive the product has never seen it. What should the project manager do?
++ Invite them to reviews and include their needs in the backlog
+- Send them the code on release day
+- Wait for their first complaint
+- Tell them support needs are out of scope and will be handled after release by others
+= Those who will run a product are stakeholders throughout.
+
+@@ 1.7 H
+Two teams repeatedly solve the same technical problem independently. What would help most?
++ A light regular exchange between them with a shared, searchable record of solutions
+- A ban on solving problems
+- A yearly conference only
+- Making one person approve all technical work before either team starts to build
+= Knowledge needs a route between teams, kept small enough to be used.
+
+@@ 2.2 H
+A project delivers a building predictively and its booking system iteratively. How is scope best recorded?
++ A work breakdown structure for the building and an ordered backlog for the system, linked at their interfaces
+- One backlog with no record of the building work
+- One fixed specification that freezes the booking system before any of the work starts on either part
+- No scope record for either part
+= Each part keeps a fitting form of scope, with the joints between them visible.
+
+@@ 2.7 A
+Users find the same kind of error in several increments. What should the team do?
++ Find the root cause and change the process, then check that the error stops
+- Fix each instance and move on
+- Stop users from reporting it
+- Add one large test phase at the end of the project so that all errors are found together
+= Correcting the cause prevents recurrence.
+
+@@ 2.1 H
+Two parts of a hybrid project report progress in different ways, and the sponsor cannot tell whether the whole is on track. What should the project manager do?
++ Create one view built on shared milestones and outcomes, fed by each team's own measures
+- Force both teams to use story points
+- Send the sponsor both sets of raw data
+- Report only the part that is on track
+= Integration gives one honest picture without distorting how each team works.
