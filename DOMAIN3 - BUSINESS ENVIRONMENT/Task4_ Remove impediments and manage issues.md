@@ -158,6 +158,105 @@ Some impediments are human: unclear priorities, a slow approval, a dispute, fear
 
 ---
 
+### Impediments in depth: looking underneath
+
+The stated blocker is often a symptom.
+
+| Stated | Underneath |
+|---|---|
+| "Waiting for review" | Only one person can review |
+| "Unclear requirement" | Product owner unavailable |
+| "Environment down" | No owner for the environment |
+| "Waiting for approval" | Threshold set too low |
+| "Too many meetings" | Decisions have no forum |
+
+Ask what would have to be true for this never to happen again, and decide whether that is worth the effort.
+
+### Escalating an impediment
+
+Before you escalate, try what is within your reach and record it. When you do escalate, ask for something specific: a decision, a resource, a phone call to a named person, by a date. "We need help" leaves the reader to design the solution. "Please ask the head of security to approve the masked extract by Thursday" can be done in five minutes.
+
+### Measures of flow
+
+| Measure | Use |
+|---|---|
+| Age of open blockers | Are things stuck? |
+| Time to remove | Is help effective? |
+| Blocked time as share of cycle time | Size of the problem |
+| Repeat blockers | Are causes fixed? |
+
+Use them to improve the system, never to shame the person who raised a blocker.
+
+### When an issue cannot be solved
+
+Sometimes a problem cannot be removed. Then the honest work is to replan: change sequence, scope or date, record the decision and its owner, and tell those affected what will now happen. Carrying an unsolvable issue as "open" for months, while the plan pretends it will close, is the worst option.
+
+---
+
+### Second example: a team that cannot finish anything
+
+A team has twelve items in progress and has completed none in two weeks.
+
+**Look before pushing.** The board shows eight items waiting in review. Two senior people may review, and both are on support duty.
+
+**Name the impediment.** It is not "slow developers". It is a review bottleneck created by an approval rule and a support rota.
+
+**Intervene now.** Stop starting new work. The team agrees a limit of four items in review and helps clear it first.
+
+**Intervene structurally.** Ask the engineering manager to allow trained peers to review low-risk changes, and separate support duty from reviewers' days.
+
+**Negotiate.** The manager worries about quality. Propose a four-week trial with escaped defects measured.
+
+**Reassess.** Cycle time falls from nine days to four; defects unchanged. The rule is adopted.
+
+### Problem solving together
+
+A simple structure keeps a difficult session useful: agree the problem statement, gather facts, list causes without debating them, choose the likely ones, generate options, pick with stated criteria and name an owner and a check date. Keep the people who do the work in the room.
+
+### Explain it in your own words
+
+Explain how a risk, an issue and an impediment differ, what you do when an unidentified problem appears and how you know a blocker is truly gone.
+
+---
+
+### Reading exam questions on issues and impediments
+
+**Has it happened?** If yes, it is an issue: registers of probability are behind you.
+
+**Was it foreseen?** If yes, look for the planned response. If no, look for assessment and a workaround.
+
+**Whose is it?** Within the team's reach, help them act. Outside it, contact the owner. Beyond their cooperation, escalate.
+
+**Walk-through.** *A team member reports that a needed server will be unavailable for a week, starting today.* First understand the effect on current work, then act: an alternative environment, resequencing, a call to the owner. Waiting for the next steering meeting fails on urgency. Telling the member to solve it alone fails on support.
+
+**Walk-through.** *The same integration fault has been patched four times.* Another patch is the tempting answer. The better one is to analyze the root cause with the people involved and give the fix an owner.
+
+**Walk-through.** *A stakeholder is angry about an issue and demands daily calls.* Agree a communication rhythm that fits the severity, give facts and next actions and keep the team working. Refusing contact and promising what you cannot are both poor.
+
+---
+
+### Removing impediments as a leader
+
+A team judges a leader partly by what happens after it reports a problem. If nothing happens, reports stop and the problems remain. So close the loop every time, even when the answer is "I could not move it": say what you tried, what you learned and what happens next.
+
+It also helps to separate three kinds of blocker. **Ones the team can remove** need permission and a little time. **Ones you can remove** need your calls, your relationships and your patience. **Ones the organization must remove** need evidence gathered over weeks: how often, how long, at what cost. A single anecdote rarely changes a policy. Ten dated entries often do.
+
+### Preventing the next one
+
+Look ahead at the coming two or three iterations or phases and ask what each item needs before it can start: decisions, access, data, people, environments, approvals. Anything with a long lead time gets an action now. Teams that do this have fewer blockers to celebrate removing, which is the better outcome.
+
+| Coming work | Needs | Lead time | Action now |
+|---|---|---|---|
+| Payment testing | Masked test data | 2 weeks | Request this week |
+| Site installation | Access permit | 4 weeks | Apply today |
+| Pilot | Trained users | 3 weeks | Book sessions |
+
+### Protecting focus
+
+Interruptions are impediments that do not announce themselves. If half the team's capacity goes to unplanned support, show it, and agree with stakeholders how support is to be handled: a rota, a triage owner or an explicit allowance in capacity. Planning as though the interruptions did not exist guarantees missed commitments.
+
+---
+
 ### Case walkthrough: the delayed access
 
 *A new developer cannot work for a week because access requests take days.*

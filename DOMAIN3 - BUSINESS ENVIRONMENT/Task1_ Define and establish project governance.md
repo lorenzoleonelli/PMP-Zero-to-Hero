@@ -209,6 +209,102 @@ Too little governance gives drift and unaccountable decisions. Too much gives de
 
 ---
 
+### Governance in depth: decision rights on paper
+
+The clearest tool is a table of decision types against roles. For each decision, mark who **decides**, who must be **consulted** and who is **informed**. Only one party decides.
+
+| Decision | Project manager | Product owner | Sponsor | Board |
+|---|---|---|---|---|
+| Order of backlog items | Informed | Decides | Informed | |
+| Spend within reserve | Decides | Consulted | Informed | |
+| New deliverable | Consulted | Consulted | Decides | Informed |
+| Change of objectives | Consulted | Consulted | Consulted | Decides |
+
+Two tests show whether it works. Pick a real recent decision and ask three people who should have made it. If the answers differ, the table is not yet governance. Then time it: how long did the decision take from the moment the facts were available?
+
+### Gates that decide something
+
+A gate is only useful if stopping is possible. Agree the criteria before the phase starts, give the reviewers the evidence in advance and record one of a small number of outcomes: proceed, proceed with named conditions, rework, hold or stop. "Noted" is not a decision. Conditions need an owner and a date, and someone who checks them.
+
+| Gate question | Evidence |
+|---|---|
+| Is the case still sound? | Updated costs, benefits and risks |
+| Is the last phase complete? | Accepted deliverables |
+| Is the next phase ready? | Plan, resources, approvals |
+| What could stop us? | Top risks and issues |
+
+### Governance with several organizations
+
+Joint projects add partners with their own rules. Agree early which organization's policy applies to what, who represents each with authority to commit, how disputes are settled and who owns the results. A representative who must "take it back" for every decision is a source of delay that the governance design should expose.
+
+### Signs that governance is failing
+
+| Sign | Likely cause |
+|---|---|
+| Decisions reopened | Wrong people in the room, or no record |
+| Long approval queues | Thresholds too low |
+| Surprises at board level | Escalation paths unused or unsafe |
+| Teams working around controls | Control costs more than it protects |
+| Nobody stops anything | Gates are ceremonial |
+
+Fix the design, with the sponsor. Urging people to follow a process that does not work rarely helps.
+
+---
+
+### Second example: inheriting a project with no governance
+
+You take over a warehouse system project in month five. Three managers give the team instructions, the budget holder has not seen a report since the start and two changes were made that nobody can trace.
+
+**First, listen.** Ask the sponsor, the three managers and the team who they believe decides what. The differences are your evidence.
+
+**Stabilize.** Ask the sponsor for a short interim rule: new requests come to one log, and nothing that affects cost or date proceeds without the sponsor until the structure is agreed.
+
+**Reconstruct.** Establish the current scope, spend and forecast. Record the two untraced changes, assess them and have them accepted or removed.
+
+**Design with the organization's assets.** Use the company's approval limits and change form. Propose a steering group of the three managers with the sponsor in the chair, decision rights on one page and a monthly one-page report.
+
+**Agree and use it.** The first test comes quickly: a manager instructs a developer directly. The developer refers it to the log, and the sponsor backs them publicly. That single moment does more than the document.
+
+**Review.** After two months the group meets for longer than it needs. Small configuration decisions are delegated to the operations lead.
+
+### Choosing success measures that do not fight each other
+
+| If you measure only | You may get | Balance with |
+|---|---|---|
+| Speed of delivery | Defects | Quality measure |
+| Cost saving | Cut training, weak adoption | Adoption measure |
+| Utilisation of people | Queues and delay | Flow measure |
+| Number of features | Unused features | Outcome measure |
+| Closing tickets | Split or premature closure | Customer resolution time |
+
+Choose a small set that describes success from more than one side, and state which takes precedence when they conflict.
+
+### Explain it in your own words
+
+Without looking back, explain to an imagined new colleague the difference between a threshold and a tolerance, why an informal "yes" from a senior person may not authorize work, and what you would put in an escalation. If any answer comes out vague, reread that section.
+
+---
+
+### Reading exam questions on governance
+
+Governance questions usually describe someone wanting something decided. Work through them in four steps.
+
+**1. What is being decided?** Scope, money, date, risk, conduct or the way of working.
+
+**2. Who owns that kind of decision?** Look for clues: a product owner, a change board, a threshold, a policy.
+
+**3. Is it inside the project manager's authority?** If yes, the answer is usually to act. If no, it is to take it to the owner with facts.
+
+**4. Has something been skipped?** An option that reaches the right person without the analysis is weaker than one that brings it.
+
+**Walk-through.** *A regional manager tells a developer to add a report before Friday. The developer asks you what to do.* The thing decided is scope. The owner is the product owner or change process, not the regional manager. You protect the developer, speak to the manager, capture the need and route it. An answer such as "tell the developer to refuse" handles neither the need nor the relationship. "Add it, since a manager asked" hands authority to whoever speaks. "Escalate to the board" is too high for a first step.
+
+**Walk-through.** *Two sponsors of a joint project give opposite priorities.* Picking one is not yours to do. Ask who has final authority in the governance arrangements; if they are silent, that is the thing to fix, with both sponsors together.
+
+**Walk-through.** *A forecast will breach tolerance next month, though it has not yet.* The honest move is to raise it now with options. A threshold is not permission to wait while you can see it coming.
+
+---
+
 ### Case walkthrough: the shared services move
 
 *Three departments are moving to a shared finance system. Each director believes they can approve changes. A change to one department's screen altered another's reports.*

@@ -140,6 +140,105 @@ Speed does not excuse breaking rules. Front-loading imports before a tariff may 
 
 ---
 
+### External change in depth: how sure, how soon, what it changes
+
+Three questions sort most signals.
+
+| How sure? | How soon? | Sensible stance |
+|---|---|---|
+| High | Near | Act: change or backlog, with decision |
+| High | Far | Plan: schedule it, keep design options |
+| Low | Near | Prepare: contingency and trigger |
+| Low | Far | Watch: owner and review date |
+
+### Scenario planning in an hour
+
+1. Name the two uncertainties that matter most.
+2. Combine their extremes into a few scenarios.
+3. For each, ask what we would wish we had done.
+4. Find actions that help in several of them.
+5. Set the signs that show which is arriving.
+
+It does not predict. It stops the team from assuming that only one future exists.
+
+### Options that keep doors open
+
+| Option | Example |
+|---|---|
+| Modular design | Swap a component when a standard changes |
+| Short commitments | Renewable supplier terms |
+| Phased funding | Decide the next stage later |
+| Second source | Switch if trade rules change |
+| Space and capacity | Leave room for a future fitting |
+
+Keeping an option open has a cost. Pay it where uncertainty is high and reversal would otherwise be expensive.
+
+### Communicating external change
+
+State what has happened, what it may mean, how certain you are, what you are doing and when you will report again. Avoid both alarm and silence. Teams cope better with "we do not know yet, and here is how we will find out" than with confident statements that change each week.
+
+---
+
+### Second example: when the change is good news
+
+A housing association is retrofitting insulation in 400 homes. Mid-programme, a government scheme offers funding for heat pumps installed in insulated homes, with applications closing in five months.
+
+**Verify.** Published terms; eligibility confirmed by the finance lead.
+
+**Assess.** It could cut residents' bills further. It would need surveys, electrical upgrades, resident consent and installers who are in short supply.
+
+**Strategy.** An opportunity. Enhance the chance of winning by preparing surveys now; do not commit works before the award.
+
+**Protect the core.** The insulation programme is what was promised. The new work must not starve it.
+
+**Decide.** This changes objectives and budget, so it goes to the board, which approves a bid and, if successful, a separate phase with its own plan.
+
+**Backlog and schedule.** Surveys for heat pump suitability are added to the existing home visits, at little extra cost.
+
+**Review.** Watch the scheme for changes to terms and dates until the award.
+
+Not every external change is a threat, and not every opportunity belongs inside the current project.
+
+### The cost of not looking
+
+Teams deep in delivery stop looking up. Put one short standing item in a regular meeting: what has changed outside since last time? Rotate who answers it. Most weeks the answer is nothing, which is cheap. The week it is not, you have time.
+
+### Explain it in your own words
+
+Explain how you treat a certain change, a likely one and a rumour, how an agile team responds to a new mandatory rule and when stopping a project is the right advice.
+
+---
+
+### Reading exam questions on the external environment
+
+**Separate the signal from the response.** The exam rewards checking the facts and judging impact before doing anything expensive.
+
+**Ask whether value survives.** An option that keeps building something no longer wanted is weak, however efficient.
+
+**Respect authority.** A change that alters objectives, funding or contracts goes to governance even on an agile team.
+
+**Walk-through.** *A new technology could replace your main component.* Assess maturity, benefit, switching cost and risk; consult the sponsor and product owner. "Switch immediately" and "ignore until release" both skip judgement.
+
+**Walk-through.** *A regulator publishes a final rule that applies after your project ends but during the product's life.* The product will have to comply in use. Assess now whether designing for it is cheaper than changing later, and let the owner decide.
+
+**Walk-through.** *Exchange rate movement raises imported costs by 8%.* This is happening. Quantify it, check contracts and reserves, look at options and report according to thresholds.
+
+---
+
+### Reading early signals
+
+Weak signals are easy to dismiss because each is small: a consultation paper, a supplier's changed payment terms, a new question from customers, a job advertisement by a competitor. Keep a short list, note the date of each and look monthly for two or three pointing the same way. A pattern justifies attention before any single item would.
+
+### Impact on contracts and suppliers
+
+External change often reaches the project through its suppliers. Check which contracts allow price adjustment, who bears the risk of a change in law, what notice is required and whether a force majeure clause applies. These are legal questions; involve procurement and legal specialists before assuming the answer, and give any required notice in time.
+
+### Keeping the business case alive
+
+At each major external change, restate the case in three lines: what we expected to gain, what has changed, what we now expect. If the three lines no longer support the spending, that is information the sponsor needs promptly, even when the team has done everything well. Stopping or reshaping a project because the world moved is a sign that governance is working.
+
+---
+
 ### Case walkthrough: the delivery app
 
 *During development, the operating system maker announces that apps may no longer track location in the background without new consent.*

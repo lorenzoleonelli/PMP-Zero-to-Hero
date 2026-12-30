@@ -163,6 +163,103 @@ People report problems where it is safe to do so. A **blameless review** asks ho
 
 ---
 
+### Improvement in depth: choosing what to improve
+
+A team cannot fix everything. Choose with evidence.
+
+| Question | Why |
+|---|---|
+| How often does it happen? | Frequency |
+| What does it cost each time? | Size |
+| Can we influence it? | Feasibility |
+| How soon would we know? | Learning speed |
+
+Theory of constraints, from Eliyahu Goldratt, adds a useful warning: improving a step that is not the bottleneck may not improve the whole. If testing limits delivery, faster coding only enlarges the queue.
+
+### Writing a lesson others can use
+
+| Weak | Useful |
+|---|---|
+| "Communication should be better" | "Tell the warehouse two weeks before any label change; name the contact" |
+| "Vendor was slow" | "Allow ten weeks for this vendor's security review; request it at contract" |
+| "Test earlier" | "Run a data import trial before design approval" |
+
+A useful lesson names the situation, the action and the trigger for using it.
+
+### Transferring knowledge across teams
+
+Documents travel; understanding often does not. Pair people from the two teams, invite the earlier team to the later one's planning, hold short show-and-tell sessions and maintain a **community of practice**, a group that shares a craft and meets to improve it, a term associated with Etienne Wenger and Jean Lave.
+
+### Improvement under pressure
+
+When deadlines bite, improvement is dropped, and the problems that create the pressure remain. Protect a small, fixed share of capacity and choose improvements that pay back within the project. A change that saves an hour a day is worth a day's work in the second week.
+
+---
+
+### Second example: improvement across projects
+
+A PMO notices that four recent projects all finished user training late.
+
+**Look for the pattern.** Each had scheduled training after testing. Testing overran, and training was squeezed.
+
+**Cause.** The standard schedule template links training to the end of testing.
+
+**Change.** Training preparation starts from a stable design, with delivery linked to a readiness milestone.
+
+**Owner.** The PMO lead owns the template.
+
+**Trial.** Two new projects use it, with training completion at go-live as the measure.
+
+**Result.** One meets the target; the other has material that needs rework after late design changes. The template gains a check: freeze the screens used in training, or budget rework.
+
+A single project could not have seen this. Organizational assets are where scattered experience becomes a pattern.
+
+### Asking for improvement ideas
+
+Ask narrow questions. "What made you wait this week?" produces more than "How can we improve?" Act on something small and soon, then say that you did. People offer ideas when they have seen one used.
+
+### Explain it in your own words
+
+Explain why a recorded lesson may still be unlearned, what a retrospective should produce and who should approve a change to an organizational template.
+
+---
+
+### Reading exam questions on improvement
+
+**Prefer action on causes over reminders.** "Tell the team to be more careful" is rarely the best answer.
+
+**Prefer the team's own analysis over an imposed fix.** Those doing the work see what others miss.
+
+**Look for timing.** Lessons are used at the start and captured throughout, not only at the end.
+
+**Walk-through.** *A new project manager on a second phase finds the first phase's lessons log empty.* Do not give up. Interview people from the first phase, review its records and begin capturing now.
+
+**Walk-through.** *A retrospective action was agreed three sprints ago and not done.* Ask what stopped it, then make room: put it in the backlog with an owner, or drop it honestly. Adding it again unchanged repeats the failure.
+
+**Walk-through.** *One team's practice halves defects and another team is asked to copy it.* Share it, let the second team try it and check the effect. Conditions differ.
+
+---
+
+### Measuring whether improvement is real
+
+One good month proves little. Look for a sustained shift over several periods, check whether anything else changed at the same time and watch a balancing measure so that the gain has not been bought elsewhere. Faster delivery with more defects is movement, not improvement.
+
+| Improvement aim | Measure | Balancing measure |
+|---|---|---|
+| Faster approvals | Days to decision | Decisions reversed |
+| Fewer defects | Escaped defects | Cycle time |
+| Less meeting time | Hours per week | Missed information |
+
+### Knowledge that leaves with people
+
+Before someone moves on, ask what only they know. Ask for the unusual cases, the workarounds, the people to call and the mistakes not to repeat. A recorded walk-through or a week of pairing often captures more than a handover document written alone on the last day.
+
+### Where improvement fits in a predictive project
+
+Predictive work has fewer natural loops, so create them: a short review after each phase, each major pour, each rollout site. Repetition is what makes improvement pay. The second floor of a building, the fourth store of a rollout and the third vessel of a fleet can each be better than the one before, but only if someone asks what the last one taught while there is still time to act on it.
+
+---
+
 ### Case walkthrough: the help desk rollout
 
 *The second of five sites goes live and repeats the first site's password problem.*

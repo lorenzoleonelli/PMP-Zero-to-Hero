@@ -150,6 +150,102 @@ Plan these activities in the schedule and budget. They are project work, not an 
 
 ---
 
+### Organizational change in depth: the people in the middle
+
+Line managers carry a change. Staff ask them what it really means. If managers learn of it at the same time as their teams, or do not believe in it, the message dies there. Brief them first, give them time to react, equip them with answers, including "I do not know yet", and listen to what they hear.
+
+### Readiness assessment
+
+| Area | Question |
+|---|---|
+| Leadership | Do sponsors act as well as speak? |
+| Capacity | Can people absorb this now? |
+| History | What happened last time? |
+| Skills | What gap must training close? |
+| Systems | Do incentives and tools support the new way? |
+| Trust | Do people believe what they are told? |
+
+Low readiness is a risk with responses: more time, a smaller pilot, stronger sponsorship or different sequencing.
+
+### The dip
+
+Performance often falls for a while after a change, as people work more slowly in the new way. Plan for it: extra cover, help on the floor, reduced targets for a period. If the organization expects instant improvement, people will return to the old way to meet the old numbers.
+
+### Loss and respect
+
+A change can make a hard-won skill less valuable. Saying that the old way was wrong insults those who did it well. Acknowledge what it achieved, take from it what still applies and offer a real route to the new expertise.
+
+### Handing adoption on
+
+Adoption is rarely complete when the project ends. Name the operational owner of the new way, give them the measures and agree what happens if use falls back.
+
+---
+
+### Second example: a reorganization lands on your project
+
+Halfway through a system project, the company merges two departments. Your sponsor leaves, one of your two key users changes role and the new head has a different priority.
+
+**Assess.** Which objectives still hold? Which roles are empty? Which decisions are now without an owner?
+
+**Meet the new head early.** Bring one page: purpose, benefits, cost to date, forecast, what has been promised to whom. Ask what matters to them. Be ready to hear that part of the scope no longer fits.
+
+**Repair governance.** Name an acting sponsor at once; unmade decisions stop the team.
+
+**Re-examine stakeholders.** The merged department has people who have never heard of the project and will have to use it.
+
+**Adjust.** Two processes are now one, so a planned module is redundant. Raise the change; report the saving.
+
+**Care for the team.** Tell them what is known. Uncertainty drives good people to look elsewhere.
+
+### Influencing culture without owning it
+
+A project manager cannot rewrite a culture, but can create a small space that works differently: meetings where problems are welcomed, decisions recorded openly, credit given to those who did the work. Others notice. Do not promise transformation; keep the promises within your reach.
+
+### Explain it in your own words
+
+Explain the difference between change and transition, what to do when people know how but will not, and how a new sponsor affects your project.
+
+---
+
+### Reading exam questions on organizational change
+
+**Ask which change is moving.** Is the organization changing around the project, or is the project changing people's work? The first calls for reassessing alignment, roles and governance. The second calls for adoption work.
+
+**Diagnose before prescribing.** Match the response to what is missing.
+
+| Symptom | Likely gap | Response |
+|---|---|---|
+| "Why are we doing this?" | Awareness | Explain the reasons |
+| "I won't" | Desire | Listen; show what matters to them |
+| "I don't know how" | Knowledge | Train |
+| "I can't yet" | Ability | Practise, coach |
+| "Back to the old way" | Reinforcement | Align measures, recognize |
+
+**Walk-through.** *A department head supports the project in meetings and tells their staff to keep the old spreadsheet.* Speak with the head privately, find the concern and involve the sponsor if needed. More training for staff misses the cause.
+
+---
+
+### Communication during change
+
+People need the same message more than once, from people they trust, in a form that invites reply. Plan who says what. The reasons and direction are best heard from senior leaders. The effect on one's own job is best heard from the direct manager. Practical "how" is often best heard from a skilled peer.
+
+| Stage | People ask | Give them |
+|---|---|---|
+| Announcement | Why? What happens to me? | Reasons, honesty, dates |
+| Preparation | Will I cope? | Training plan, involvement |
+| Go-live | Who helps me now? | Floor support, quick fixes |
+| Afterwards | Was it worth it? | Results, including shortfalls |
+
+### Involvement that is real
+
+Inviting comments on a decision already made, while pretending otherwise, costs more trust than saying it is made. Say which parts are fixed and which are open. Then use what people offer and show where it changed the result. Where you cannot use it, explain why.
+
+### Saturation and sequencing
+
+Each person has limited capacity to learn and adjust. Map the changes landing on each group over the year. If three arrive in the same month as the busiest trading period, sequence them with the portfolio owner. A well designed change delivered to exhausted people can fail for reasons that have nothing to do with its design.
+
+---
+
 ### Case walkthrough: the hybrid office
 
 *A company moves teams to shared desks.*

@@ -185,6 +185,102 @@ Agility does not remove obligations. Put them in the definition of done, include
 
 ---
 
+### Compliance in depth: from obligation to evidence
+
+Follow one obligation all the way through. "Personal data must not be kept longer than necessary."
+
+| Step | Result |
+|---|---|
+| Interpret | The privacy officer sets 24 months for this data |
+| Requirement | Records older than 24 months are deleted automatically |
+| Design | Scheduled deletion job with a log |
+| Test | Seeded old records are removed; recent ones remain |
+| Operate | Monthly check of the log by a named role |
+| Evidence | Test results and monthly logs |
+
+Every obligation should be able to tell this story. Where the chain breaks, compliance is a hope.
+
+### Working with specialists
+
+Invite them when choices are still open. Bring a plain description of what will be built, what data or materials it uses, who it affects and the dates. Ask what would stop a release, what evidence they need and how long their review takes. Put their lead time in the schedule. A specialist consulted in the last week has only two answers, a delay or an uncomfortable yes.
+
+### Supply chain obligations
+
+Your obligations do not stop at your own team. Where suppliers handle data, materials or workers on your behalf, the contract should carry the relevant duties, a right to inspect or audit, a duty to report incidents quickly and consequences for breach. Check, do not assume.
+
+### When rules conflict
+
+Two obligations can pull against each other, such as a duty to keep records and a duty to delete personal data. Do not choose privately. Record the conflict, obtain specialist advice and a decision from the accountable owner, and document the reasoning.
+
+### A compliance dashboard
+
+| Item | Status | Trend | Next action |
+|---|---|---|---|
+| Obligations evidenced | 34 of 40 | Up | Six due by month end |
+| Major findings | 0 | Flat | None |
+| Minor findings open | 3 | Down | Owners named |
+| Training | 96% | Up | Night shift |
+
+Keep it short and true. An all-green page that nobody can trace to evidence is a risk of its own.
+
+---
+
+### Second example: compliance changes mid-project
+
+A company is building an online training platform. In month seven, a rule is confirmed requiring stronger accessibility for services offered to the public, applying from a date four months after launch.
+
+**Applicability.** The legal adviser confirms the platform is covered.
+
+**Gap assessment.** An accessibility specialist tests the current build: captions missing on videos, two screens unusable by keyboard, low contrast in places.
+
+**Options.** Fix everything before launch, delaying six weeks; fix the two blocking screens before launch and the rest before the legal date; launch to internal users only until complete.
+
+**Consequences.** The second option is lawful on the dates, but users who rely on captions would be excluded at launch. That is an ethical matter as well as a legal one, and you say so.
+
+**Decision.** The sponsor chooses to fix the blocking screens and caption the mandatory courses before launch, with the remainder scheduled and published.
+
+**Embed.** Accessibility checks enter the definition of done, video suppliers must deliver captions and one tester is trained.
+
+**Measure.** Open accessibility defects by severity, and the share of courses captioned.
+
+### Three lines of assurance
+
+Many organizations separate assurance into layers: those who do the work and check it, functions that set rules and oversee (such as risk and compliance), and independent audit. Know which layer is asking you for what. The project team owns compliance in its work; an auditor's visit does not transfer that ownership.
+
+### Explain it in your own words
+
+Explain why compliance added at the end is expensive, what makes a record good evidence and why some risks of noncompliance are not weighed like other risks.
+
+---
+
+### Reading exam questions on compliance
+
+**Look for danger first.** If people, data or the environment are at risk now, containment comes before analysis, reports and plans.
+
+**Then ask whether the obligation is confirmed.** If there is doubt whether a rule applies, the step is to consult the relevant specialist, neither to ignore it nor to rebuild the product.
+
+**Then look for the route.** A confirmed obligation that alters the plan goes through impact assessment and change control, or into the backlog with the right priority.
+
+**Never choose an option that hides, fakes or trades away a legal duty.** Such options are often phrased attractively: "to protect the date", "to avoid worrying the client".
+
+**Walk-through.** *Testing shows that customer records are visible to other customers.* This is a live breach. Take the function out of use or block access, inform the privacy and security owners, then investigate. "Add it to the risk register" is wrong: it has happened.
+
+**Walk-through.** *A supplier says its certificate "is being renewed".* Do not assume. Ask for evidence, check with the compliance lead what may be accepted meanwhile and hold affected items if the rule requires a valid certificate.
+
+**Walk-through.** *The team argues that documentation is not agile.* Working agreements do not remove legal evidence. Produce what is required as part of done, as lightly as the obligation permits.
+
+---
+
+### Proving compliance at a gate
+
+Before a release or a go-live, bring the compliance register and ask of each open line: does it block? Some gaps are lawful to carry with a dated plan and an accountable owner's acceptance. Others block absolutely. Decide which is which with the specialists before the pressure of the date, and write the decision down.
+
+### Culture of speaking up
+
+Controls catch some problems; people catch the rest. Make it easy to report a concern, protect those who do, respond quickly and say what was done. A project where nobody has ever reported a compliance concern has either a very unusual record or a reporting problem.
+
+---
+
 ### Case walkthrough: the patient messaging tool
 
 *A clinic is adding text reminders. The team plans to include the appointment type in the message.*

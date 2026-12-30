@@ -175,6 +175,106 @@ In hybrid work, state in advance which route applies to which part, and check th
 
 ---
 
+### Change control in depth: writing an impact assessment
+
+A decision maker should be able to decide from one page.
+
+| Heading | Example |
+|---|---|
+| Request | Add a second delivery address per customer |
+| Reason | 12% of support contacts concern this |
+| Affects | Checkout, database, two reports, help pages |
+| Effort and cost | 25 days; no new licences |
+| Schedule | Two weeks on current path unless item Z is deferred |
+| Risks | Address errors in existing orders |
+| If we do nothing | Support contacts continue |
+| Options | Full now; simple version now; next release |
+| Recommendation | Simple version now, defer item Z |
+
+The line "if we do nothing" is the one most often left out and most often needed.
+
+### The hidden cost of change
+
+A change late in the life cycle costs more than its own work. It disturbs plans, requires retesting, interrupts people and can unsettle suppliers. It may still be worth it. Include these effects in the estimate so that the decision is informed.
+
+### Freeze points
+
+Some choices become expensive to alter after a date: ordering long-lead items, pouring foundations, printing. Publish these **last responsible moments** so that requesters know when to speak. In adaptive work the same idea appears as delaying a decision until it must be made, and no longer.
+
+### Change and contracts
+
+A project may approve a change that a contract does not yet reflect. Until the variation is agreed by authorized people, the supplier is bound to the old terms, and you may be exposed to claims for work you asked for informally. Coordinate the internal decision and the contract change.
+
+### Measuring the change process
+
+| Measure | What it shows |
+|---|---|
+| Time from request to decision | Is the route too slow? |
+| Share approved | Are requests well filtered? |
+| Changes found unapproved | Is the process bypassed? |
+| Rework caused by changes | Is assessment thorough? |
+| Source of changes | Where is requirements work weak? |
+
+A rush of changes from one source is a signal to fix something upstream.
+
+---
+
+### Second example: change in a fixed-price engagement
+
+A firm builds a booking system for a client under a fixed price. During a demonstration the client says, "Of course it should handle group bookings."
+
+**Check the agreement.** The statement of work lists individual bookings. Group bookings are not mentioned, neither included nor excluded.
+
+**Do not argue first.** Ask what the client means and why: tour operators, about a tenth of revenue.
+
+**Assess.** Payments, seat allocation and cancellations all change. About six weeks.
+
+**Options.** A full variation; a simple version allowing staff to enter groups manually; a later phase.
+
+**Decide together.** The client's authorized representative chooses the manual version now as a paid variation and the full version later. It is written and signed before work starts.
+
+**Learn.** The supplier adds a question on group and bulk use to its requirements checklist, and an explicit exclusions section to its statements of work.
+
+Notice that both parties behaved reasonably. The dispute that did not happen was prevented by assessing before anyone said "that was included" or "that is extra".
+
+### Saying no, or not yet
+
+A rejection explained well keeps trust: what was asked, what was weighed, why the answer is no for now and what would change it. A vague "maybe later" keeps the request alive in the requester's mind and nowhere else.
+
+### Explain it in your own words
+
+Explain the order of steps for a change in a predictive project, how the route differs for a new idea in an agile team and what you must update after approval.
+
+---
+
+### Reading exam questions on change
+
+**Identify the delivery approach.** A backlog, product owner or sprint points to adaptive handling. A baseline, contract or change board points to formal change control.
+
+**Identify the stage.** Is the change merely requested, already approved, or already done without approval? Each has a different next step.
+
+| Stage | Usual next step |
+|---|---|
+| Just requested | Understand and assess impact |
+| Assessed | Submit to the decision maker |
+| Approved | Update plans and documents, implement |
+| Rejected | Record and inform |
+| Done without approval | Assess, regularize or remove, fix the cause |
+
+**Walk-through.** *The change board approved a new interface last week. What should the project manager do?* The decision is made; answers about assessing it again are behind the situation. Update the affected plans, tell the people concerned and make sure the work is scheduled.
+
+**Walk-through.** *A client's engineer asks your technician on site to move a sensor "while you're here".* The technician should not do it on that request. Record it and route it, however small and friendly.
+
+**Walk-through.** *A product owner adds items every day of the sprint.* This is not a change control matter. It is a working agreement: help the product owner put new ideas in the backlog and protect the sprint goal.
+
+---
+
+### A change calendar
+
+Where many changes affect the same users or systems, publish a calendar showing what is released when and any **freeze periods** during peaks. It prevents two changes colliding, gives operations time to prepare and makes the cost of a late addition visible to the person asking for it.
+
+---
+
 ### Case walkthrough: the office fit-out
 
 *Halfway through, a department head wants a second meeting room.*

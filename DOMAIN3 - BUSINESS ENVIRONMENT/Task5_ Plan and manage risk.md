@@ -219,6 +219,99 @@ Risk is managed through short cycles: early work on uncertain items, a **risk-ad
 
 ---
 
+### Risk in depth: thresholds and attitude
+
+Agree what "high" means before scoring, or each person will score against a private scale.
+
+| Rating | Probability | Schedule impact | Cost impact |
+|---|---|---|---|
+| Low | Under 20% | Under 1 week | Under 1% |
+| Medium | 20–60% | 1–4 weeks | 1–5% |
+| High | Over 60% | Over 4 weeks | Over 5% |
+
+These bands are only an example. An organization with a low appetite will set lower thresholds for action.
+
+### Overall project risk
+
+A register of individual risks can look manageable while the project as a whole is fragile: a new technology, a new team, a fixed date and one supplier. Say so to the sponsor. Responses to **overall risk** are larger: reshape scope, phase the work, run a pilot, add reserve, or decide not to proceed.
+
+### Probabilities and their limits
+
+A simulation might show an 80% chance of finishing by 30 June. That means that, under its assumptions, two runs in ten finished later. It is not a promise, and it is only as good as the ranges and dependencies fed into it. Use it to compare options and to discuss how much confidence the organization wants to buy.
+
+### Response selection
+
+| Ask | Why |
+|---|---|
+| Does it cost less than the exposure it removes? | Proportion |
+| Can it be done in time? | Feasibility |
+| Does it create new risk? | Secondary effects |
+| Who will do it? | Ownership |
+| How will we know it worked? | Residual |
+
+A response costing 50,000 to remove an EMV of 5,000 needs a reason other than arithmetic, such as safety or law.
+
+---
+
+### Second example: a portfolio of small risks
+
+A firm is moving two hundred users to new laptops.
+
+| Risk | Probability | Impact per case | Response |
+|---|---|---|---|
+| A needed old application will not run | 60% | High | Inventory and test before ordering |
+| Delivery slips | 30% | Medium | Order in two batches |
+| Users lose local files | 40% | Medium | Automatic backup before swap |
+| Support desk overwhelmed | 70% | Medium | Waves of twenty, extra cover |
+| Old devices mishandled | 10% | High | Certified disposal with records |
+
+The list looks ordinary. Its value is in the column on the right: each line changed the plan. Inventory moved before the order. The rollout became waves. Backup became a gate. Disposal entered a contract.
+
+**After wave one**, file loss did not occur and the support load was half the estimate. The team reduces the probability, enlarges the waves and records why. Monitoring should lower ratings as readily as raise them.
+
+### Bias in risk work
+
+| Bias | Effect | Counter |
+|---|---|---|
+| Recency | Last failure dominates | Use lists and history |
+| Group agreement | Dissent disappears | Write first, discuss after |
+| Authority | Senior view sets scores | Anonymous scoring |
+| Optimism | Probabilities too low | Compare with past outcomes |
+
+### Explain it in your own words
+
+Explain the difference between mitigating and avoiding, what a risk owner does and why an accepted risk still needs a record.
+
+---
+
+### Reading exam questions on risk
+
+**Check the tense.** "May", "could" and "might" mean a risk. "Has", "did" and "is" mean an issue.
+
+**Check the stage.** Newly found risks are recorded and analyzed. Analyzed risks get owners and responses. Occurred risks get the planned response. Passed risks are closed.
+
+**Match the strategy to the action.** Ask what the action does: removes the threat, moves it to another party, makes it smaller, or simply acknowledges it.
+
+| Action in the scenario | Strategy |
+|---|---|
+| Drop the risky feature | Avoid |
+| Buy a warranty or insurance | Transfer |
+| Add a prototype | Mitigate |
+| Set money aside and proceed | Accept, actively |
+| Send to the organization's legal function | Escalate |
+
+**Walk-through.** *A stakeholder raises a new risk in a meeting and asks what you will do.* Promise neither action nor dismissal. Record it, analyze it with the right people, assign an owner and report back.
+
+**Walk-through.** *A response reduced the probability, but some exposure remains.* That is residual risk. Decide whether it is acceptable and keep watching.
+
+---
+
+### Keeping risk work proportionate
+
+A two-week internal task needs a short conversation and three lines in a list. A safety system for a public service needs formal analysis, independent review and evidence. Match the effort to what is at stake, and say in the plan what level you have chosen and why, so that nobody mistakes lightness for neglect.
+
+---
+
 ### Case walkthrough: the outdoor event
 
 *A charity plans a fundraising walk.*
