@@ -13,9 +13,21 @@ ASSETS = ROOT / "assets"
 TEAL, INK, DARK, MID, LIGHT, PALE = "#009688", "#212121", "#616161", "#BDBDBD", "#EEEEEE", "#FAFAFA"
 FONT = "Segoe UI, Helvetica Neue, Arial, sans-serif"
 
-FOLDERS = {1: "DOMAIN1 - PEOPLE", 2: "DOMAIN2 - PROCESS", 3: "DOMAIN3 - BUSINESS ENVIRONMENT"}
+FOLDERS = {"S": "PART0 - START HERE", "F": "PART1 - FOUNDATIONS", 1: "DOMAIN1 - PEOPLE", 2: "DOMAIN2 - PROCESS", 3: "DOMAIN3 - BUSINESS ENVIRONMENT"}
+# Parts before the domains use "Chapter" numbering and have no exam weight.
+PARTS = {"S": "START HERE", "F": "FOUNDATIONS"}
+
 DOMAINS = {1: ("I", "PEOPLE", "33%"), 2: ("II", "PROCESS", "41%"), 3: ("III", "BUSINESS ENVIRONMENT", "26%")}
 CHAPTERS = [
+    ("S", 1, "How to use this book", "How to use this book"),
+    ("S", 2, "The exam and how to apply", "The exam and how to apply"),
+    ("S", 3, "Your study plan", "Your study plan"),
+    ("F", 1, "Projects and value", "Projects and value"),
+    ("F", 2, "Organizations and roles", "Organizations and roles"),
+    ("F", 3, "Predictive, agile and hybrid", "Predictive, agile and hybrid"),
+    ("F", 4, "Principles and performance domains", "Principles and performance domains"),
+    ("F", 5, "The exam mindset", "The exam mindset"),
+    ("F", 6, "AI and sustainability", "AI and sustainability"),
     (1, 1, "Develop a common vision", "Develop a common vision"),
     (1, 2, "Manage conflicts", "Manage conflicts"),
     (1, 3, "Lead the project team", "Lead the project team"),
@@ -85,11 +97,17 @@ def heading(title):
 
 
 def slug(domain, task):
+    if domain in PARTS:
+        return f"p{domain.lower()}{task:02d}"
     return f"d{domain}t{task:02d}"
 
 
+def unit(domain):
+    return "Chapter" if domain in PARTS else "Task"
+
+
 def filename(domain, task, name):
-    return f"Task{task}_ {name}.md"
+    return f"{unit(domain)}{task}_ {name}.md"
 
 
 def build_assets():
@@ -107,16 +125,20 @@ def build_assets():
              + text(44, 198, "Exam Content Outline, July 2026", 18, MID))
     (ASSETS / "cover.svg").write_text(svg(900, 240, cover, "PMP Zero to Hero"), encoding="utf-8")
     for domain, task, title, _ in CHAPTERS:
-        numeral, name, weight = DOMAINS[domain]
+        if domain in PARTS:
+            label = PARTS[domain]
+        else:
+            numeral, name, weight = DOMAINS[domain]
+            label = f"DOMAIN {numeral}  &#183;  {name}  &#183;  {weight} OF THE EXAM"
         body = (f'<rect width="900" height="176" rx="8" fill="{INK}"/>'
                 f'<rect x="0" y="0" width="10" height="176" fill="{TEAL}"/>'
-                + text(44, 46, f"DOMAIN {numeral}  &#183;  {name}  &#183;  {weight} OF THE EXAM", 13, MID, 600, 2)
+                + text(44, 46, label, 13, MID, 600, 2)
                 + heading(title)
                 + f'<rect x="44" y="130" width="64" height="4" fill="{TEAL}"/>'
                 + text(44, 158, "PMP ZERO TO HERO", 12, MID, 400, 3)
                 + text(740, 122, f"{task:02d}", 92, TEAL, 700))
         (ASSETS / f"{slug(domain, task)}.svg").write_text(
-            svg(900, 176, body, f"Task {task}: {title}"), encoding="utf-8")
+            svg(900, 176, body, f"{unit(domain)} {task}: {title}"), encoding="utf-8")
 
 
 def location(entry):
@@ -127,13 +149,13 @@ def location(entry):
 def link(entry, current):
     domain, task, title, name = entry
     folder = "" if domain == current else "../" + quote(FOLDERS[domain]) + "/"
-    return f"[Task {task}: {title}]({folder}{quote(filename(domain, task, name))})"
+    return f"[{unit(domain)} {task}: {title}]({folder}{quote(filename(domain, task, name))})"
 
 
 def apply(path, index):
     domain, task, title, _ = CHAPTERS[index]
     page = path.read_text(encoding="utf-8")
-    page = page.replace("{{banner}}", f"![Task {task}: {title}](../assets/{slug(domain, task)}.svg)")
+    page = page.replace("{{banner}}", f"![{unit(domain)} {task}: {title}](../assets/{slug(domain, task)}.svg)")
     for key, (label, *_rest) in SECTIONS.items():
         page = page.replace("{{%s}}" % key, f"![{label.replace('  |  ', ' - ')}](../assets/{key}.svg)")
     nav = []

@@ -6,8 +6,8 @@ Target: about 170,000 words, built on the PMP Exam Content Outline (ECO) that ap
 
 | Part | Content | Words |
 |---|---|---|
-| 0. Start here | How to use the book, the exam, eligibility and application, study plans, meet the story | 4,000 |
-| 1. Foundations | Project basics and value, organisations and roles, predictive, agile and hybrid approaches, PMBOK 8 principles and domains, the exam mindset, AI and sustainability | 12,000 |
+| 0. Start here (written) | How to use the book, the exam, eligibility and application, study plans, meet the story | 4,000 |
+| 1. Foundations (written) | Project basics and value, organisations and roles, predictive, agile and hybrid approaches, PMBOK 8 principles and domains, the exam mindset, AI and sustainability | 12,000 |
 | 2. Domain I, People (33%) | 8 task chapters | 40,000 |
 | 3. Domain II, Process (41%) | 10 task chapters | 55,000 |
 | 4. Domain III, Business Environment (26%) | 8 task chapters | 40,000 |

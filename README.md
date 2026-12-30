@@ -4,9 +4,28 @@
 
 A study book for the PMP certification exam, built on the Examination Content Outline that applies from July 2026. Each chapter has a lesson, original exam-style questions with explanations and a one-page recap, framed by a running story that is kept separate from the theory.
 
-**Status: work in progress.** All three domains are written. The foundations, the toolkit and the mock exam are still to come.
+**Status: work in progress.** The introduction, the foundations and all three domains are written. The toolkit and the mock exam are still to come.
 
 ## Contents
+
+### Start here
+
+| # | Chapter |
+|---|---|
+| 1 | [How to use this book](PART0%20-%20START%20HERE/Chapter1_%20How%20to%20use%20this%20book.md) |
+| 2 | [The exam and how to apply](PART0%20-%20START%20HERE/Chapter2_%20The%20exam%20and%20how%20to%20apply.md) |
+| 3 | [Your study plan](PART0%20-%20START%20HERE/Chapter3_%20Your%20study%20plan.md) |
+
+### Foundations
+
+| # | Chapter |
+|---|---|
+| 1 | [Projects and value](PART1%20-%20FOUNDATIONS/Chapter1_%20Projects%20and%20value.md) |
+| 2 | [Organizations and roles](PART1%20-%20FOUNDATIONS/Chapter2_%20Organizations%20and%20roles.md) |
+| 3 | [Predictive, agile and hybrid](PART1%20-%20FOUNDATIONS/Chapter3_%20Predictive%2C%20agile%20and%20hybrid.md) |
+| 4 | [Principles and performance domains](PART1%20-%20FOUNDATIONS/Chapter4_%20Principles%20and%20performance%20domains.md) |
+| 5 | [The exam mindset](PART1%20-%20FOUNDATIONS/Chapter5_%20The%20exam%20mindset.md) |
+| 6 | [AI and sustainability](PART1%20-%20FOUNDATIONS/Chapter6_%20AI%20and%20sustainability.md) |
 
 ### Domain I: People (33% of the exam)
 

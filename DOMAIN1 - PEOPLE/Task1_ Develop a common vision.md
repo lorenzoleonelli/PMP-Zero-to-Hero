@@ -617,7 +617,7 @@ What does the table indicate, and what should the project manager do?
 ---
 
 <!-- nav -->
-[Contents](../README.md) | Next: [Task 2: Manage conflicts](Task2_%20Manage%20conflicts.md)
+Previous: [Chapter 6: AI and sustainability](../PART1%20-%20FOUNDATIONS/Chapter6_%20AI%20and%20sustainability.md) | [Contents](../README.md) | Next: [Task 2: Manage conflicts](Task2_%20Manage%20conflicts.md)
 <!-- /nav -->
 
 *PMP and PMBOK are registered marks of the Project Management Institute, Inc. This book is independent and is not endorsed by PMI. The story, its characters and all practice questions are fictional and original.*
