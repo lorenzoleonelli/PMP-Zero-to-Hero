@@ -479,7 +479,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 2.** A risk has a 25% probability and a cost impact of 80,000. What is its EMV?
 
-- A. The cost baseline only
+- A. 80,000 in total
 - B. 20,000
 - C. 60,000
 - D. 25,000
@@ -523,7 +523,7 @@ In which month does the cumulative position first become negative?
 
 - A. Rough order of magnitude
 - B. Definitive
-- C. 80,000
+- C. Bottom-up to the last activity
 - D. Actual cost
 
 **Question 8.** CPI is 0.80. What does it mean?

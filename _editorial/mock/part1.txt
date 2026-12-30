@@ -51,7 +51,7 @@ An activity not on the critical path has 6 days of total float. It will take 4 d
 + None, though 2 days of float remain on that path
 - It moves 4 days later
 - It moves 2 days later
-- It moves 10 days later than the date originally planned
+- It moves 10 days later from its original planned finish date
 = The delay is inside the float. The path should be watched, since less protection is left.
 
 @@ 1.3 A
@@ -82,7 +82,7 @@ A project has BAC 400,000, EV 150,000, AC 200,000 and PV 180,000. If current cos
 A residents' group, not identified at the start, objects to construction traffic two weeks before work begins. What should the project manager do first?
 + Meet them to understand their concerns and add them to the stakeholder analysis
 - Proceed, since planning is complete
-- Ask the legal team to warn the group not to disrupt approved work
+- Ask the legal team to warn them off about disrupting work that has already been approved
 - Move the whole project to another site
 = A newly found stakeholder is analyzed and engaged. Ignoring or confronting them raises the risk, and relocating is out of proportion.
 
@@ -122,7 +122,7 @@ Two critical activities need the same specialist in the same week, and neither h
 The team reports that a test environment has been unavailable for four days. The item depending on it is part of the sprint goal. What should the Scrum Master do?
 + Act now to get it restored or arrange an alternative, involving whoever owns it
 - Add it to the retrospective agenda
-- Tell the developers to stop raising it until the environment is restored
+- Tell the developers to stop reporting it again until the environment has been restored
 - Remove the item from the board without telling anyone
 = A blocker on the sprint goal cannot wait for the retrospective. The cause can be studied later.
 
@@ -161,7 +161,7 @@ A project manager starts a rollout similar to one done last year. What should th
 @@ 2.7 P
 A control chart shows seven consecutive results above the mean, all within control limits. What should the team do?
 + Investigate, because the pattern suggests a non-random change
-- Nothing, because every point is inside the chart's limits
+- Nothing, because no point is outside the limits the chart's limits
 - Widen the control limits
 - Remove the seven results from the data
 = A long run on one side is a common signal of a shift. Widening limits or deleting data hides it.
@@ -275,7 +275,7 @@ Two department heads disagree about which requirement comes first, and the team 
 + Take the options and their consequences to the sponsor for a decision
 - Choose the requirement of the louder head
 - Build half of each
-- Stop the project until the two department heads reach an agreement
+- Stop the project until they agree until the two of them reach an agreement
 = The project manager facilitates first and escalates to the owner of the decision with facts.
 
 @@ 3.1 P
@@ -330,7 +330,7 @@ A regulator's representative wants more detailed evidence than the agile team's 
 A manager proposes moving one developer between three teams to keep everyone busy. What is the main concern?
 + Switching costs and lost team stability will slow delivery
 - The developer may learn too much
-- Tell the regulator that agile teams do not document as other projects do
+- Velocity of all teams will triple once work is spread out
 - The product backlog will no longer be needed
 = Utilization is not the same as flow. Stable teams deliver more predictably.
 
@@ -370,7 +370,7 @@ A supplier asks for payment for extra work requested verbally by a team member. 
 A sponsor says status reports are too long to read and then complains of surprises. What should the project manager do?
 + Ask what decisions the sponsor needs to make and tailor the report to them
 - Send the same report twice
-- Stop reporting until the sponsor asks for specific information
+- Stop reporting until asked until the sponsor asks for a particular piece of information
 - Add more charts and appendices
 = Communication is designed for its reader. More of the same does not help.
 
@@ -409,7 +409,7 @@ The organization restructures and the project's sponsor changes. What should the
 @@ 2.1 A
 A team must produce a roadmap for a product whose needs will evolve. What is the best way to plan?
 + Plan in layers, detailing the near term and keeping the later horizon broad
-- Fix every task for the next two years, so nothing is left to decide later
+- Fix every task for two years now now so that nothing has to be decided later on
 - Do no planning beyond today
 - Copy the plan of an unrelated project
 = Rolling wave planning matches detail to knowledge.
@@ -418,7 +418,7 @@ A team must produce a roadmap for a product whose needs will evolve. What is the
 On a power and interest grid, a stakeholder has high power and low interest. Which approach fits?
 + Keep satisfied, with well-chosen contact
 - Ignore entirely
-- Involve them in every working meeting
+- Involve in every working meeting meetings
 - Send all team messages to them
 = Their power matters, so keep them satisfied without overloading them.
 
@@ -451,7 +451,7 @@ A project is within its total budget but a large supplier payment falls before t
 + Cash flow, to be resolved with finance through timing or funding arrangements
 - Cost overrun requiring a new baseline
 - Scope creep
-- No concern, since the total still balances over the year
+- No concern, since the total balances, since the total still balances over the year
 = Budget and cash timing are different. The bill must be payable when due.
 
 @@ 3.8 P

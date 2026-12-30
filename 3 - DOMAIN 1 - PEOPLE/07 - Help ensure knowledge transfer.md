@@ -95,7 +95,7 @@ The **bus factor** (sometimes "lottery factor") is the number of people who woul
 
 #### Tools
 
-- Promise it now to keep goodwill and work out delivery later
+- **Knowledge audit or knowledge map:** who knows what, and who needs it
 - **Skills matrix**
 - **Process walkthroughs:** gaps show when someone says "and then you just sort of..."
 
@@ -421,7 +421,7 @@ Choose one answer unless the question says otherwise.
 **Question 4.** A senior specialist avoids sharing knowledge, apparently fearing redundancy. What is the **best** response?
 
 - A. Threaten a poor appraisal.
-- B. Internalization.
+- B. Remove the specialist immediately from the work and reassign it.
 - C. Discuss the concern honestly and recognize and value the specialist's role as a teacher.
 - D. Take notes secretly while they work.
 

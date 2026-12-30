@@ -488,7 +488,7 @@ What does the table indicate, and what should the project manager do?
 **Question 8.** What should the project manager do about the community group?
 
 - A. Treat the petition as a communication issue and publish a press release.
-- B. Print a larger copy of the vision and repeat it at every team meeting.
+- B. Refer the group to the architect, since the concern is about the building alone.
 - C. Wait until the petition is formally submitted.
 - D. Engage the group to understand its needs and include it in revisiting the vision.
 
@@ -497,7 +497,7 @@ What does the table indicate, and what should the project manager do?
 - A. Let the sponsor write a new vision alone, as the role's authority allows.
 - B. Ask the sponsor to endorse the existing statement to avoid reopening decisions.
 - C. Present the vision, its assumptions and the open disagreements to the sponsor, and revalidate them together with key stakeholders.
-- D. The new sponsor has not yet signed a replacement charter.
+- D. Freeze the building work and the backlog until the sponsor's first quarterly review so that nothing can diverge before the sponsor has seen it.
 
 **Question 10 (matching).** Match each situation to the best tool.
 
@@ -532,7 +532,7 @@ What does the table indicate, and what should the project manager do?
 **Question 14.** A budget cut means one intended group of users can no longer be served in the first release. What should the project manager do **first**?
 
 - A. Remove the group from all documents.
-- B. Remove both and rely on the schedule until the teams agree.
+- B. Keep the plan unchanged and hope for more funding appears before the money actually runs out.
 - C. Assess the effect on the vision and benefits and take options to the sponsor and product owner.
 - D. Ask the team to work unpaid hours.
 

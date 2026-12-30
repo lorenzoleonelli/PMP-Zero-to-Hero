@@ -472,7 +472,7 @@ Use for questions 1 to 4: BAC 600, PV 300, EV 240, AC 320.
 
 **Question 1.** What is the CPI?
 
-- A. The project is in fact on time
+- A. 1.33 or so
 - B. 0.80
 - C. 0.75
 - D. 1.25
@@ -496,7 +496,7 @@ Use for questions 1 to 4: BAC 600, PV 300, EV 240, AC 320.
 - A. 0.75
 - B. 1.00
 - C. About 1.29
-- D. 1.33
+- D. About 0.78 so far
 
 **Question 5.** A one-time equipment failure caused an overrun; the remaining work is expected to go to plan. Which formula fits?
 
@@ -522,8 +522,8 @@ What best explains the slipping finish?
 **Question 7.** A task has been reported "90% complete" for four weeks. What would **best** prevent this?
 
 - A. Objective rules for earning progress, such as defined milestones
-- B. 680
-- C. About 0.78
+- B. Asking more often whether it is on track or not
+- C. Removing the task from reports until they are finished
 - D. Reporting 100%
 
 **Question 8.** Which log records a problem currently affecting the project?
@@ -539,7 +539,7 @@ What best explains the slipping finish?
 
 **Question 9.** What should the project manager do **first**?
 
-- A. Asking more often whether the task is on track.
+- A. Report the highest completion figure, since it reflects the most recent view.
 - B. Cancel the meeting without explanation and send the slides.
 - C. Average the three.
 - D. Reconcile the sources and definitions, and state clearly what is not yet confirmed.

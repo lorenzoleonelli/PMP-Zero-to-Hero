@@ -541,7 +541,7 @@ What should be addressed first?
 - A. Packaging colour
 - B. A legal requirement may be breached
 - C. The line is too consistent
-- D. Nothing, since every point is within the control limits
+- D. The team lacks a logo and a chosen name
 
 **Question 10.** What should the project manager do?
 
@@ -567,7 +567,7 @@ What should be addressed first?
 
 **Question 13.** PDCA's "Check" step means:
 
-- A. A scheduling problem only
+- A. Define standards for the first time used
 - B. Fire those who made errors
 - C. Compare results with what was expected
 - D. Close the project
@@ -576,7 +576,7 @@ What should be addressed first?
 
 - A. Agree immediately.
 - B. Explain the likely effect on failure costs and risk, with evidence.
-- C. Define standards for the first time.
+- C. Add inspections without telling anyone so that they are not prepared.
 - D. Stop measuring defects.
 
 **Question 15 (matching).**

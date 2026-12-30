@@ -401,7 +401,7 @@ Choose one answer unless the question says otherwise.
 - A. A few actionable improvements with owners
 - B. A performance rating for each person at the end
 - C. A new charter
-- D. Do, plan, act, check
+- D. A list of guilty people
 
 **Question 4.** The same defect recurs despite being in the lessons log. What is **most** needed?
 

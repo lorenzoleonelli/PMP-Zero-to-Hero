@@ -113,7 +113,7 @@ Note how many answers are asked for. Treat each option as true or false for the 
 - Answer every question: an unanswered one cannot score
 - Flag and move on rather than stall
 - Change an answer only when you find a specific reason
-- The Manifesto for Agile Software
+- Use breaks to reset; finish reviewing a section before leaving it
 - One hard question says nothing about the next
 
 ### Three more worked questions
@@ -171,30 +171,30 @@ Note how many answers are asked for. Treat each option as true or false for the 
 
 **Question 5.** What should you identify first about delivery?
 
-- A. Ask each team for a status report
+- A. The font of the report used in the report
 - B. The sponsor's age
 - C. Whether the scenario is predictive, agile or hybrid
-- D. Acting with the people affected
+- D. The team's location only and time zones
 
 **Question 6.** An option says "always escalate conflicts". How should you treat it?
 
 - A. With caution, because absolute rules rarely fit
 - B. As certainly correct
 - C. As an official rule
-- D. The font used in the report
+- D. As the only agile answer that there is
 
 **Question 7.** You have no idea of the answer. What should you do?
 
-- A. The team's location and time zones.
+- A. Leave it blank and move on.
 - B. Spend ten minutes.
 - C. End the exam.
-- D. As the only agile answer.
+- D. Eliminate what you can, choose, flag and move on.
 
 **Question 8.** The sponsor will be unhappy with a forecast. What is sound?
 
 - A. Delay the report.
 - B. Report it early with causes and options.
-- C. Leave it blank and move on.
+- C. Change the figures in the report.
 - D. Tell only the team.
 
 ---

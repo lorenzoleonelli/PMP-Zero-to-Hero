@@ -488,7 +488,7 @@ Choose one answer unless the question says otherwise.
 **Question 3.** Two component plans assume the same specialist full time in the same month. What should the project manager do **first**?
 
 - A. Let the specialist decide whom to disappoint on the day.
-- B. 8.
+- B. Hire a second specialist immediately before looking at priorities.
 - C. Review both needs with the leads and assess options for sequencing or capacity.
 - D. Extend the project end date.
 

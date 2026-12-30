@@ -65,7 +65,7 @@
 **Question 9.** Two department heads disagree about which requirement comes first, and the team is stalled. Authority over priorities rests with the sponsor. What should the project manager do after failing to reach agreement with both?
 
 - A. Build half of each
-- B. Stop the project until the two department heads reach an agreement
+- B. Stop the project until they agree until the two of them reach an agreement
 - C. Take the options and their consequences to the sponsor for a decision
 - D. Choose the requirement of the louder head
 
@@ -108,7 +108,7 @@
 
 - A. Keep satisfied, with well-chosen contact
 - B. Ignore entirely
-- C. Involve them in every working meeting
+- C. Involve in every working meeting meetings
 - D. Send all team messages to them
 
 **Question 16.** The sponsor, operations director and supplier each describe the project goal differently. What should the project manager do?
@@ -151,7 +151,7 @@
 - A. Proceed, since planning is complete
 - B. Meet them to understand their concerns and add them to the stakeholder analysis
 - C. Move the whole project to another site
-- D. Ask the legal team to warn the group not to disrupt approved work
+- D. Ask the legal team to warn them off about disrupting work that has already been approved
 
 **Question 22.** During a weekly review, a team member reports that a supplier's only factory lies in an area now under flood warning. Delivery is due in six weeks. What should the project manager do first?
 
@@ -162,7 +162,7 @@
 
 **Question 23.** A project is within its total budget but a large supplier payment falls before the funding that covers it arrives. What is the concern?
 
-- A. No concern, since the total still balances over the year
+- A. No concern, since the total balances, since the total still balances over the year
 - B. Scope creep
 - C. Cost overrun requiring a new baseline
 - D. Cash flow, to be resolved with finance through timing or funding arrangements
@@ -293,7 +293,7 @@
 - A. Do no planning beyond today
 - B. Plan in layers, detailing the near term and keeping the later horizon broad
 - C. Copy the plan of an unrelated project
-- D. Fix every task for the next two years, so nothing is left to decide later
+- D. Fix every task for two years now now so that nothing has to be decided later on
 
 **Question 42.** A new team has started its second iteration. Developers describe the product in very different ways and keep building features that pull in different directions. What should the project manager do first?
 
@@ -306,7 +306,7 @@
 
 - A. Remove the item from the board without telling anyone
 - B. Act now to get it restored or arrange an alternative, involving whoever owns it
-- C. Tell the developers to stop raising it until the environment is restored
+- C. Tell the developers to stop reporting it again until the environment has been restored
 - D. Add it to the retrospective agenda
 
 **Question 44.** A team rarely discusses risk, and problems repeatedly surprise it. What is the best improvement?
@@ -335,7 +335,7 @@
 - A. Ask what decisions the sponsor needs to make and tailor the report to them
 - B. Add more charts and appendices
 - C. Send the same report twice
-- D. Stop reporting until the sponsor asks for specific information
+- D. Stop reporting until asked until the sponsor asks for a particular piece of information
 
 **Question 48.** The organization restructures and the project's sponsor changes. What should the project manager do first?
 
@@ -390,7 +390,7 @@
 
 - A. None, though 2 days of float remain on that path
 - B. It moves 4 days later
-- C. It moves 10 days later than the date originally planned
+- C. It moves 10 days later from its original planned finish date
 - D. It moves 2 days later
 
 **Question 56.** A manager proposes moving one developer between three teams to keep everyone busy. What is the main concern?
@@ -398,7 +398,7 @@
 - A. The developer may learn too much
 - B. Switching costs and lost team stability will slow delivery
 - C. The product backlog will no longer be needed
-- D. Tell the regulator that agile teams do not document as other projects do
+- D. Velocity of all teams will triple once work is spread out
 
 **Question 57.** A news report suggests that import duties on a key material may rise next year. What should the project manager do first?
 
@@ -417,7 +417,7 @@
 **Question 59.** A control chart shows seven consecutive results above the mean, all within control limits. What should the team do?
 
 - A. Investigate, because the pattern suggests a non-random change
-- B. Nothing, because every point is inside the chart's limits
+- B. Nothing, because no point is outside the limits the chart's limits
 - C. Remove the seven results from the data
 - D. Widen the control limits
 

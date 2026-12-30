@@ -411,7 +411,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 2.** Senior managers keep asking developers for small extra features directly, and the Sprint Goal is at risk. What should the project leader do?
 
-- A. Delegating, because the analyst is very highly skilled.
+- A. Tell the developers to refuse all requests until the retrospective has taken place.
 - B. Ask the developers to work overtime to fit them in.
 - C. Cancel the Sprint and replan.
 - D. Route requests to the product owner and explain to the managers how work is prioritized.
@@ -434,7 +434,7 @@ Choose one answer unless the question says otherwise.
 
 - A. Agree, and ask the team to find a way.
 - B. Refuse without further discussion.
-- C. The team is adjourning; start closing activities and collect lessons.
+- C. Reduce testing quietly to meet the date and catch up on it after release.
 - D. Present the team's evidence and options for scope, resources or phased delivery.
 
 **Question 6 (graphic-based).** A skills matrix shows the following (0 none, 3 expert).
@@ -499,7 +499,7 @@ Which risk should be addressed first?
 - A. Ask that person not to take leave.
 - B. Write the risk down and take no further action until the problem actually appears.
 - C. Plan pairing so that others can perform it, and allow capacity for this.
-- D. More status meetings to review the work.
+- D. Hire a replacement immediately.
 
 **Question 13.** In a hybrid meeting, those in the office talk freely while remote members rarely speak. What should the leader try first?
 

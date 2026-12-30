@@ -147,7 +147,7 @@ Whatever the structure, four values from PMI's Code of Ethics and Professional C
 - A. Functional
 - B. Weak matrix
 - C. Project-oriented
-- D. A complete success
+- D. Balanced matrix structure
 
 **Question 2.** Which is an enterprise environmental factor?
 
@@ -161,13 +161,13 @@ Whatever the structure, four values from PMI's Code of Ethics and Professional C
 - A. Product Owner
 - B. Scrum Master
 - C. Sponsor's assistant
-- D. An ongoing operation
+- D. Developers alone
 
 **Question 4.** A team member reports to both a department head and a project manager. This is typical of a:
 
-- A. Balanced matrix
-- B. Developers alone
-- C. Functional structure
+- A. Functional structure
+- B. Matrix structure
+- C. Project-oriented structure
 - D. Portfolio
 
 **Question 5.** Who mainly owns the business case and funding?
@@ -194,7 +194,7 @@ Whatever the structure, four values from PMI's Code of Ethics and Professional C
 **Question 8.** Which is a common weakness of a matrix?
 
 - A. Competing priorities from two managers
-- B. Matrix structure
+- B. No specialists at all in the team
 - C. No projects possible
 - D. No need to communicate
 

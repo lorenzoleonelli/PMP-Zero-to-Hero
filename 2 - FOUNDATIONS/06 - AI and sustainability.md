@@ -156,8 +156,8 @@ Two lighting systems: one costs 20,000 and 4,000 a year to run; the other 28,000
 
 - A. The software
 - B. Nobody
-- C. Currency rate movements
-- D. Critical path method
+- C. The people with authority who make it
+- D. The internet provider used by the team
 
 **Question 6.** A cheaper component will be far harder to recycle. What should happen?
 

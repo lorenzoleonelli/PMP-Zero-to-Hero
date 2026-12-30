@@ -13,7 +13,7 @@ What should the project manager do first about the sceptical branch manager?
 The hardware supplier's delivery dates and the sprint plan were prepared separately. What should the project manager do?
 + Align them through shared integration milestones and a dependency review
 - Ask the supplier to work in sprints
-- Stop the software team until all the hardware has been installed
+- Stop the software team until all hardware arrives is delivered and installed
 - Leave integration to the final branch
 = Both streams keep their method but must meet at planned points.
 
@@ -72,7 +72,7 @@ A client expects an acceptance demonstration to include reports that the signed 
 + Review the agreed scope with the client and understand the need behind the expectation
 - Build the reports secretly before the demonstration
 - Cancel the demonstration
-- Tell the client that the signed requirements settle the matter
+- Tell the client they cannot read that the signed requirements settle the matter
 = Return to the agreement while listening. A real need can become a change request.
 
 @@ 2.4 H
@@ -210,7 +210,7 @@ Invest 80,000 and receive 25,000 a year, undiscounted. When is the investment pa
 @@ 3.8 H
 A rival announces the main feature your project was built to offer. What should the project manager do?
 + Reassess value and priorities with the product owner and sponsor
-- After 2 years
+- Ignore it because the plan is approved and review the case at closure
 - Cancel without analysis
 - Secretly change the scope
 = External change can alter the business case, which governance should see.
@@ -448,7 +448,7 @@ A customer expects weekly releases. The organization's release window allows onl
 @@ 1.1 H
 Engineers describe success as technical performance, while the business describes it as customers served. What should the project manager do?
 + Facilitate agreement on shared success measures that connect the two
-- Keep both definitions and report each to the sponsor separately
+- Keep separate definitions and report both without discussion separately to the sponsor
 - Adopt the engineers' measure because it is easier to test
 - Ask the newest team member to decide
 = A common definition lets trade-offs be judged the same way.

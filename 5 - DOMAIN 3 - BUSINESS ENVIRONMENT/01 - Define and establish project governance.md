@@ -514,7 +514,7 @@ A forecast overrun of 65,000 appears. Who decides?
 **Question 11.** Which matter should still go to the committee?
 
 - A. A button label
-- B. "Customers will be happier than they are today"
+- B. The order of two small stories in the list
 - C. A developer's choice of method
 - D. A change that alters the funded objectives
 

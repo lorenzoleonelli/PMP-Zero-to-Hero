@@ -544,7 +544,7 @@ Which item should normally be done first?
 **Question 8.** During a sprint, a stakeholder asks a developer to add an urgent item. What should happen?
 
 - A. The developer adds it immediately and updates the board.
-- B. A responsibility matrix for the team.
+- B. The Scrum Master rewrites the Sprint Goal to include it.
 - C. The request goes to the product owner to consider against the goal and backlog.
 - D. It is rejected permanently.
 
@@ -556,7 +556,7 @@ Which item should normally be done first?
 
 - A. It gives no testable boundaries, deliverables or exclusions.
 - B. It is too long.
-- C. The developer adds it at once and updates the board.
+- C. It mentions users by name.
 - D. It lacks a schedule with dates for every item.
 
 **Question 10.** What should the project manager do about donors?

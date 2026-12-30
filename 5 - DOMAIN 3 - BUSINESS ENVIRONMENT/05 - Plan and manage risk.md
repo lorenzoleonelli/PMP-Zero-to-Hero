@@ -471,7 +471,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 5.** To make certain an opportunity occurs, which strategy is used?
 
-- A. 50,000
+- A. Enhance it
 - B. Share
 - C. Accept
 - D. Exploit
@@ -501,7 +501,7 @@ Which has the higher expected net value?
 
 - A. Which uncertainties have the greatest effect on the result
 - B. The sequence of activities
-- C. Enhance
+- C. The organization chart of the team
 - D. Team velocity
 
 ### Case set (questions 9–11)
@@ -541,7 +541,7 @@ Which has the higher expected net value?
 
 - A. Ignore it.
 - B. Escalate it to the appropriate owner.
-- C. Mitigate it within the team alone.
+- C. Mitigate it by the team alone alone.
 - D. Close it as impossible.
 
 **Question 14.** What is the main purpose of a risk audit?
