@@ -165,6 +165,81 @@ Plan release as carefully as acquisition: give notice, capture knowledge, recogn
 
 A resource that only one person or one machine can supply is a **risk**. Record it, and choose a response: cross-train, book early, secure a backup, or redesign so it is not needed.
 
+### The resource management plan
+
+| Section | Content |
+|---|---|
+| Identification | Skills and items needed, and how quantified |
+| Acquisition | Sources, approvals, lead times |
+| Roles | Responsibilities and authority |
+| Organization | Chart and reporting lines |
+| Development | Training and coaching |
+| Control | How physical resources are tracked |
+| Recognition | How contribution is acknowledged |
+| Release | When and how |
+
+### Estimating resources
+
+Start from activities, not job titles. For each, ask what skill level is needed, for how much effort and when. A senior person may do in two days what a newcomer does in six; the estimate must say who is assumed.
+
+| Activity | Skill | Effort | Window |
+|---|---|---|---|
+| Design review | Senior electrical | 3 days | Week 6 |
+| Cable installation | Two installers | 16 person-days | Weeks 8 to 9 |
+| Commissioning | Certified engineer | 2 days | Week 10 |
+
+**Realistic availability** is less than contracted hours. Meetings, support, leave and switching all take their share.
+
+### Negotiating for people
+
+| Prepare | Why |
+|---|---|
+| Exact need: skill, dates, effort | Vague requests are easy to refuse |
+| Priority and sponsor backing | Shows where the work ranks |
+| What the person gains | Managers care about development |
+| The manager's peak periods | Shows respect |
+| A fallback | Keeps the talk constructive |
+
+Put the agreement in writing and review it, because operational pressure erodes informal promises.
+
+### Virtual and contracted resources
+
+| Question | Action |
+|---|---|
+| Will they have access on day one? | Request accounts and equipment in advance |
+| Who directs their work? | Follow the contract's channel |
+| How will they learn the context? | Plan onboarding time |
+| What leaves with them? | Plan knowledge transfer from the start |
+
+### Levelling, step by step
+
+Three activities need the same technician.
+
+| Activity | Duration | Float | Planned week |
+|---|---|---|---|
+| J | 3 days | 0 | 1 |
+| K | 3 days | 6 days | 1 |
+| L | 2 days | 3 days | 1 |
+
+Eight days of work fall in a five-day week. J stays because it is critical. L takes days four and five: it uses its float and finishes on time. K moves to week two, within its six days of float. The end date is unchanged, so this was achieved by smoothing. Had K's float been only one day, the finish would have moved: levelling.
+
+### Physical resources on site
+
+Track what was ordered, received, used and wasted. Inspect on arrival, store to protect quality and reconcile quantities. A large gap between received and used is a finding: waste, theft, error or an estimate that was wrong.
+
+Sustainability belongs here too: order what is needed, reuse where standards allow, and plan the disposal of packaging and surplus.
+
+### Signs of resource trouble
+
+| Sign | Likely meaning |
+|---|---|
+| Tasks start late although predecessors finished | People are not free |
+| The same names on every critical task | Concentration risk |
+| Rising overtime | Plan exceeds capacity |
+| Idle equipment with hire charges | Poor sequencing |
+
+---
+
 ### Case walkthrough: the event venue
 
 *A conference team needs audio engineers, a rented stage and a registration system. The only in-house engineer is shared with the building team.*

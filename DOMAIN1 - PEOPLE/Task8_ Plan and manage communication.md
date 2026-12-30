@@ -622,5 +622,5 @@ What is the best change?
 **You have finished Domain I.** In the story, the vision has survived a design dispute, a divided team, a blockade, a café, a timetable, a retirement and a headline. Domain II turns to the process of actually delivering it.
 
 <!-- nav -->
-Previous: [Task 7: Help ensure knowledge transfer](Task7_%20Help%20ensure%20knowledge%20transfer.md) | [Contents](../README.md)
+Previous: [Task 7: Help ensure knowledge transfer](Task7_%20Help%20ensure%20knowledge%20transfer.md) | [Contents](../README.md) | Next: [Task 1: Develop an integrated plan and plan delivery](../DOMAIN2%20-%20PROCESS/Task1_%20Develop%20an%20integrated%20plan%20and%20plan%20delivery.md)
 <!-- /nav -->

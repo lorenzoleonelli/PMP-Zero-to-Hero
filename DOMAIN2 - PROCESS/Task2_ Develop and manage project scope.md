@@ -211,6 +211,85 @@ In Scrum, the increment must meet the definition of done, and stakeholders inspe
 
 ---
 
+### Planning how scope will be managed
+
+Before gathering a single requirement, agree the rules. A **scope management plan** says how scope will be defined, broken down, validated and controlled. A **requirements management plan** says how requirements are collected, prioritized, traced and changed. In small or agile work these can be a page, or a set of working agreements, but the questions still need answers.
+
+### Running a requirements workshop
+
+| Stage | Action |
+|---|---|
+| Frame | State the goal and what is already fixed |
+| Explore | Walk through real situations from start to finish |
+| Capture | One need per note, with who and why |
+| Probe | "What happens when it goes wrong?" |
+| Order | Prioritize together |
+| Confirm | Read back and send the record |
+
+Ask about exceptions. Most missed requirements hide in the unusual day: the refund, the power cut, the customer with two accounts.
+
+### Writing good requirements
+
+| Weak | Problem | Better |
+|---|---|---|
+| "The system should be fast" | Not measurable | "Search results appear within two seconds for 95% of queries" |
+| "Easy for staff" | Subjective | "A new employee completes a return unaided within five minutes" |
+| "Support all formats" | Unbounded | "Accept PDF, JPEG and PNG up to 10 MB" |
+| "Use technology X" | Solution, not need | State the need; record the constraint separately if real |
+
+A useful requirement is necessary, clear, testable, feasible and traceable.
+
+### Acceptance criteria in two styles
+
+A checklist: *Email confirmation is sent. The order number is included. Failed payments send no confirmation.*
+
+A scenario form, often called **Given, When, Then**: *Given a paid order, when payment is confirmed, then a confirmation with the order number is sent within one minute.* The second form translates easily into a test.
+
+### Splitting large items
+
+| Split by | Example |
+|---|---|
+| Workflow step | Search, then select, then pay |
+| Rule | Domestic delivery first, international later |
+| User type | Member before guest |
+| Data | One file type first |
+| Happy path and exceptions | Successful payment before failures |
+
+Each slice should still deliver something a user can try.
+
+### A WBS dictionary entry
+
+| Field | Content |
+|---|---|
+| Code | 1.3.2 |
+| Name | Staff training materials |
+| Description | Guides and exercises for the new returns process |
+| Owner | Learning lead |
+| Acceptance | Reviewed by two store managers; pilot group completes a return unaided |
+| Depends on | Final screen designs |
+| Estimate | 18 days |
+| Exclusions | Delivering the training sessions |
+
+The exclusions line prevents the most common argument about a work package.
+
+### How scope creep starts
+
+| Entry point | Defence |
+|---|---|
+| Friendly requests to team members | A single, easy route for requests |
+| "While you are there..." | Ask what it replaces or costs |
+| Vague statements | Testable criteria and exclusions |
+| Meetings with new people | Identify stakeholders early |
+| Review comments | Separate defects from new ideas |
+
+Saying "yes, let us look at what it takes" is better than either "yes" or "no".
+
+### Verifying traceability
+
+Trace in both directions. **Forward**, from need to design to test, shows that nothing is missing. **Backward**, from feature to need, shows that nothing is unwanted. When a change arrives, the links show what else it touches.
+
+---
+
 ### Case walkthrough: the clinic waiting room
 
 *A clinic wants a "modern check-in". Reception wants a kiosk. Clinicians want arrival alerts. Patients want shorter queues. The budget covers one release this year.*

@@ -201,6 +201,82 @@ Demonstrate with **working results and measured effects**, not slides about prog
 
 ---
 
+### Choosing between projects
+
+Organizations rarely have money for everything. Selection methods fall into two groups.
+
+| Group | Examples |
+|---|---|
+| Benefit measurement | NPV, IRR, BCR, payback, scoring models |
+| Constrained optimization | Mathematical models of the best mix |
+
+**A scoring model.**
+
+| Criterion | Weight | Project X | Project Y |
+|---|---|---|---|
+| Strategic fit | 0.4 | 5 | 3 |
+| Financial return | 0.3 | 2 | 5 |
+| Risk (higher is safer) | 0.2 | 3 | 4 |
+| Social benefit | 0.1 | 4 | 2 |
+| **Score** | | **3.6** | **3.7** |
+
+Y leads narrowly. A change in the weight of strategic fit would reverse it, which is worth saying to the decision makers.
+
+### Value stream thinking
+
+A **value stream** is the sequence of steps that takes a request to a delivered result. **Value stream mapping**, from lean practice, records work time and waiting time.
+
+| Step | Work time | Waiting time |
+|---|---|---|
+| Request | 1 hour | 3 days |
+| Analysis | 4 hours | 8 days |
+| Build | 3 days | 2 days |
+| Approval | 1 hour | 10 days |
+
+Most elapsed time is waiting. Faster building would barely help; faster approval would.
+
+### Feedback that changes priorities
+
+| Source | What it tells you |
+|---|---|
+| Review comments | Whether the increment meets expectations |
+| Usage data | What people really do |
+| Support requests | Where they struggle |
+| Interviews | Why |
+| Market signals | What is changing outside |
+
+Weigh evidence, not volume. One regulator's observation may outweigh a hundred cosmetic requests.
+
+### Defining the minimum well
+
+Ask: **What is the riskiest assumption?** Then ask what is the cheapest way to test it with real users. An MVP can be a manual service behind a simple screen. If people will not use the manual version, automating it will not help. An MVP still has to be safe, lawful and honest.
+
+### Release decisions
+
+| Release when | Hold when |
+|---|---|
+| It meets the definition of done | Quality would harm users |
+| Users can absorb the change | It is their busiest period |
+| Value outweighs release cost | Dependencies are missing |
+
+**Release on demand** separates deploying software from switching features on, often with **feature flags**.
+
+### Value for non-commercial projects
+
+Public and charitable work still has value: lives protected, access widened, time saved, trust kept. State it in measurable terms where possible, and do not invent money figures that no one believes. **Compliance projects** are valuable because they avoid harm and keep the licence to operate; prioritize them by the consequence and date of non-compliance.
+
+### Reporting value
+
+| Report this | Alongside |
+|---|---|
+| Benefits achieved against target | Cost to date and forecast |
+| Value delivered this period | What feedback changed |
+| Assumptions still untested | How they will be tested |
+
+A short value statement in each status report keeps the question alive: what is better today than last month, and for whom?
+
+---
+
 ### Case walkthrough: the archive
 
 *A county archive will digitize records over three years. The original plan opens the online search when everything is scanned. Funding is reviewed each year.*

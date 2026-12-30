@@ -213,6 +213,75 @@ flowchart LR
 
 ---
 
+### Writing a quality metric
+
+| Element | Example |
+|---|---|
+| What | Orders delivered complete |
+| Operational definition | All lines present and undamaged on first delivery |
+| Target and tolerance | 98%, not below 97% |
+| Data source | Delivery scans and customer reports |
+| Frequency | Weekly |
+| Owner | Warehouse lead |
+| Action if missed | Pareto review within three days |
+
+The **operational definition** matters most. Without it two honest people count differently.
+
+### Design for quality
+
+**Design of experiments** changes several factors in a planned way to find which affect the result, and how they interact. Testing one factor at a time can miss interactions.
+
+**Design for X** means designing with a goal in view, such as manufacture, maintenance, assembly or accessibility.
+
+**Mistake-proofing**, often called *poka-yoke* and associated with Shigeo Shingo, makes errors impossible or obvious: a connector that fits only one way, a form that will not submit without a date.
+
+### Reading a scatter diagram and a histogram
+
+| Pattern | Meaning |
+|---|---|
+| Points rise together | Positive correlation |
+| One rises as the other falls | Negative correlation |
+| Cloud with no shape | Little relation |
+| Histogram with two peaks | Perhaps two processes mixed |
+| Histogram cut off sharply | Perhaps items rejected or data adjusted |
+
+Correlation does not prove cause.
+
+### A control chart read
+
+| Sample | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|
+| Fill weight (g) | 501 | 499 | 502 | 503 | 502 | 504 | 503 | 502 |
+
+Target 500, control limits 494 and 506. All points are inside. Samples 3 to 8 are all above the mean: six in a row, one short of the common rule of seven. Watch the next sample and check the filler setting.
+
+### Nonconformance handling
+
+1. **Identify and isolate** the item so that it is not used by mistake.
+2. **Record** what, where, when and against which requirement.
+3. **Decide** disposition with someone authorized.
+4. **Correct** and verify.
+5. **Analyze** cause if the severity or frequency justifies it.
+6. **Close** with evidence.
+
+Accepting an item that does not meet requirements needs formal **concession** from the authority concerned, never a quiet decision by the team.
+
+### Quality and suppliers
+
+| Practice | Purpose |
+|---|---|
+| Qualify processes before production | Prevent defects |
+| Buyer selects samples | Independent evidence |
+| Hold points | Work stops until inspected |
+| Witness tests | Buyer observes |
+| Records as deliverables | Proof is received, not requested later |
+
+### The quality mindset
+
+Deming urged organizations to **stop depending on inspection** to achieve quality and to **drive out fear**, so that people report problems. A team that is punished for defects will hide them, and hidden defects are the most expensive kind.
+
+---
+
 ### Case walkthrough: the call centre script
 
 *Customers are being given wrong delivery dates by a new system.*

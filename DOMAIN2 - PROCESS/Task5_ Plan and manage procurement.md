@@ -230,6 +230,79 @@ A gap between two contracts belongs to the buyer unless a contract says otherwis
 
 ---
 
+### The procurement cycle in detail
+
+| Step | Output |
+|---|---|
+| Identify need | Make-or-buy decision |
+| Plan | Strategy, plan, statement of work, criteria |
+| Solicit | Documents issued, questions answered |
+| Evaluate | Scores, clarifications, due diligence |
+| Negotiate | Agreed terms |
+| Award | Signed contract |
+| Administer | Performance, payments, changes |
+| Close | Acceptance, settlement, records |
+
+**Due diligence** checks that a supplier is what it claims: financial health, references, capacity, certifications, security and legal standing.
+
+### A statement of work that works
+
+| Include | Because |
+|---|---|
+| Objectives and context | Sellers can propose sensibly |
+| Deliverables and quantities | Defines what is bought |
+| Standards and acceptance tests | Defines when it is done |
+| Interfaces and dependencies | Prevents gaps |
+| Schedule and milestones | Links payment to progress |
+| Buyer's obligations | Your lateness can cause their claim |
+| Exclusions | Prevents assumptions |
+
+The buyer's obligations are often forgotten. If you promise access, data or approvals by a date, put them on your own schedule.
+
+### Fairness and ethics
+
+Treat bidders equally: same information, same deadline, criteria applied as published. Declare conflicts of interest and step back where needed. Do not accept gifts that could influence a decision. Keep confidential information confidential. PMI's Code of Ethics and Professional Conduct expects responsibility, respect, fairness and honesty.
+
+### Incentives that backfire
+
+| Incentive | Possible side effect |
+|---|---|
+| Bonus for early delivery | Corners cut unless quality gates hold payment |
+| Penalty per defect found | Arguments about what counts |
+| Payment per hour | Little reason to be efficient |
+| Payment only at the end | Cash pressure and higher price |
+
+Balance speed, quality and cooperation. Pay on verified outcomes where you can.
+
+### Managing the relationship
+
+| Practice | Purpose |
+|---|---|
+| Joint risk register for shared risks | Early warning |
+| Regular working meetings | Small problems surface |
+| Clear escalation on both sides | Disputes do not fester |
+| Fair and prompt payment | Trust and priority |
+| Performance scorecard | Facts, not impressions |
+
+A supplier is also a stakeholder. Engage them as one, while keeping formal matters formal.
+
+### When a dispute arises
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD','xyChart':{'plotColorPalette':'#616161,#009688'}}}}%%
+flowchart LR
+    A["Facts and contract"] --> B["Direct negotiation"] --> C["Escalation"] --> D["Mediation"] --> E["Arbitration or court"]:::key
+    classDef key fill:#009688,stroke:#009688,color:#FFFFFF
+```
+
+Each step costs more and leaves less control to the parties. The contract may set the order.
+
+### Procurement in a hurry
+
+Emergencies may permit faster procedures, but not unrecorded ones. Use the organization's emergency route, document the justification, cap the value and duration and return to the normal process afterwards.
+
+---
+
 ### Case walkthrough: the website and the hosting
 
 *A college buys a website design from one firm and hosting from another. The design is paid fixed price. Pages load slowly at enrolment, and each supplier blames the other.*

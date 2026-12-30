@@ -274,6 +274,95 @@ Before acting on data, ask: Is it accurate? Current? Complete? Compared with wha
 
 ---
 
+### Inside the subsidiary plans
+
+The exam rarely asks you to recite a plan, but it often asks which plan should have answered a question.
+
+| Plan | Answers |
+|---|---|
+| Scope management | How will scope be defined, validated and controlled? |
+| Requirements management | How will needs be collected, prioritized and traced? |
+| Schedule management | Which method, units, thresholds and update rhythm? |
+| Cost management | How are costs estimated, budgeted and controlled? |
+| Quality management | Which standards, reviews and records? |
+| Resource management | How are people and things acquired, developed and released? |
+| Communications management | Who receives what, when and how? |
+| Risk management | How are risks identified, rated and owned? |
+| Procurement management | How is buying run? |
+| Stakeholder engagement | How will people be involved? |
+| Change management | Who can approve what, and how is a change requested? |
+| Configuration management | How are versions of items identified and controlled? |
+
+**Change management** and **configuration management** are easy to mix. Change management controls *decisions* about altering baselines. Configuration management controls the *identity and versions* of products and documents, so that everyone works from the right one.
+
+### The life cycle and its gates
+
+A **project life cycle** is the series of phases from start to finish. A **phase gate** at the end of a phase reviews evidence and decides to continue, change, repeat, pause or stop.
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD','xyChart':{'plotColorPalette':'#616161,#009688'}}}}%%
+flowchart LR
+    A["Initiate"] --> G1{"Gate"} --> B["Design"] --> G2{"Gate"} --> C["Build"] --> G3{"Gate"} --> D["Transition"]
+```
+
+Phases can run in sequence or overlap. Overlapping saves time and increases the chance of rework.
+
+The *PMBOK® Guide*, Eighth Edition, also groups management activity into five **focus areas**: initiating, planning, executing, monitoring and controlling, and closing. They are not phases. All five can happen within one phase or iteration.
+
+### Assumptions and constraints
+
+| Term | Meaning | Example |
+|---|---|---|
+| Assumption | Believed true for planning, without proof | "The vendor will have capacity in spring" |
+| Constraint | A limit on choices | "Must be live before the licence expires" |
+
+Keep an **assumption log**. Each important assumption deserves an owner, a way to test it and a date. An untested assumption with large consequences is a risk in disguise.
+
+### Planning with the team
+
+A plan written alone contains one person's blind spots. Planning together brings real estimates, exposes dependencies and creates commitment.
+
+| Workshop | Produces |
+|---|---|
+| Kick-off | Shared purpose and ground rules |
+| WBS session | Deliverables and gaps |
+| Dependency mapping | Sequence and interfaces |
+| Risk identification | Register entries and owners |
+| Release planning | Roadmap and first iterations |
+
+### Integrating a hybrid plan
+
+Three devices keep two rhythms together.
+
+1. **Integration milestones**: dates when both streams must deliver something that works together.
+2. **Interface agreements**: written statements of what passes between them.
+3. **A shared dependency review**: short and frequent, with someone from each stream.
+
+**Worked example.** A hardware team works to a twelve-month plan. A software team releases every two weeks. The integration milestones are a bench test in month four, a field test in month eight and acceptance in month eleven. The software backlog is ordered so that what each test needs arrives one iteration early. If the hardware prototype slips, the team tests against a simulator and records the added risk.
+
+### Sustainability in the plan
+
+| Planning element | Sustainability question |
+|---|---|
+| Requirements | What energy, material and end-of-life standards apply? |
+| Approach | Can we learn before we consume resources? |
+| Procurement | How do suppliers treat workers and waste? |
+| Quality | Will it last, and can it be repaired? |
+| Benefits | Which social and environmental effects will we measure? |
+
+### A decision tree
+
+A sponsor asks whether to prototype first. Without a prototype there is a 40% chance of rework costing 100,000. A prototype costs 15,000 and reduces that chance to 10%.
+
+| Option | Expected cost |
+|---|---|
+| No prototype | 0.4 × 100,000 = 40,000 |
+| Prototype | 15,000 + 0.1 × 100,000 = 25,000 |
+
+The prototype has the lower expected cost. The sponsor's tolerance for the worst case still matters.
+
+---
+
 ### Case walkthrough: the museum
 
 *A museum will refit two galleries and launch a digital guide before an anniversary. Building work needs heritage permits. Curators have not decided what visitors want from the guide.*

@@ -223,6 +223,90 @@ SPI is measured in money and tends toward 1.0 at completion even for late projec
 
 ---
 
+### From work packages to activities
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD','xyChart':{'plotColorPalette':'#616161,#009688'}}}}%%
+flowchart LR
+    A["Work package"] --> B["Activity list"] --> C["Sequence"] --> D["Estimate durations"] --> E["Network and dates"]:::key
+    classDef key fill:#009688,stroke:#009688,color:#FFFFFF
+```
+
+Each **activity** has a verb, a single owner and an observable end. "Design" is too vague; "Approve screen layouts" can be finished.
+
+A **milestone** has no duration. Use milestones for decisions, deliveries and external dates.
+
+### A second network, worked fully
+
+| Activity | Duration | Predecessor |
+|---|---|---|
+| G | 2 | none |
+| H | 7 | G |
+| I | 4 | G |
+| J | 3 | I |
+| K | 1 | H, J |
+
+| Activity | ES | EF | LS | LF | Float |
+|---|---|---|---|---|---|
+| G | 0 | 2 | 0 | 2 | 0 |
+| H | 2 | 9 | 2 | 9 | 0 |
+| I | 2 | 6 | 2 | 6 | 0 |
+| J | 6 | 9 | 6 | 9 | 0 |
+| K | 9 | 10 | 9 | 10 | 0 |
+
+Both G-H-K and G-I-J-K equal 10. There are **two critical paths**. Shortening H alone saves nothing, because I-J still takes seven days. To gain a day you must shorten G or K, or one activity on each branch.
+
+Some textbooks count from day 1 instead of day 0. The dates differ by one; the float does not.
+
+### Effect of a delay
+
+| Delay | Float | Project effect |
+|---|---|---|
+| 2 days | 3 days | None; 1 day of float remains |
+| 5 days | 3 days | 2 days late |
+| 1 day | 0 | 1 day late |
+
+### Release planning
+
+1. Set the release goal.
+2. Order the backlog.
+3. Estimate relative size.
+4. Use recent velocity, as a range.
+5. Allow for holidays and known interruptions.
+6. Forecast either what fits by a date, or when a set of items will be done.
+7. Update after every iteration.
+
+| Iterations left | Velocity range | Likely points |
+|---|---|---|
+| 5 | 18 to 24 | 90 to 120 |
+
+With 105 points of essential items, the lower bound does not cover them. Agree now what would be dropped.
+
+### Kanban
+
+Kanban manages flow without fixed iterations: visualize the work, **limit work in progress**, manage flow, make rules explicit and improve. When a column reaches its limit, people help finish before pulling new work.
+
+### Compressing with care
+
+| Before compressing, ask | Because |
+|---|---|
+| Is the date truly fixed? | Scope or date may be negotiable |
+| Which paths will become critical? | The gain may be smaller than expected |
+| What does rework cost? | Overlap can add time |
+| Are people available? | Money alone does not supply skill |
+
+### Schedule health checks
+
+- Activities without predecessors or successors
+- Many fixed dates forcing the logic
+- Very long activities that hide progress
+- No float anywhere, which suggests optimism
+- Actual dates not recorded
+
+A schedule with broken logic cannot tell you what a delay means.
+
+---
+
 ### Case walkthrough: the exhibition
 
 *Stands must be built before an immovable opening. The lighting supplier will be five days late. Lighting has two days of float.*

@@ -161,6 +161,65 @@ A **backlog handover** tells the owner what was deliberately not done and why.
 
 ---
 
+### Planning closure from the start
+
+| Planned early | Used at closure |
+|---|---|
+| Acceptance criteria | Approval |
+| Operational owner | Transition |
+| Records and retention rules | Archive |
+| Contract closure terms | Procurement closure |
+| Resource release plan | Fair reassignment |
+
+A project that first thinks about closure in its last week will find that the receivers were never asked.
+
+### A transition plan
+
+| Element | Content |
+|---|---|
+| What is transferred | Products, data, licences, documents, knowledge |
+| To whom | Named roles |
+| When | Dates and support period |
+| Readiness criteria | Observable tests |
+| Fallback | What happens if it fails |
+| Communication | What users are told |
+
+### Cut-over
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD','xyChart':{'plotColorPalette':'#616161,#009688'}}}}%%
+flowchart LR
+    A["Rehearse"] --> B["Go or no-go decision"]:::key --> C["Switch"] --> D["Verify"] --> E["Supported running"] --> F["Handover complete"]
+    classDef key fill:#009688,stroke:#009688,color:#FFFFFF
+```
+
+Agree the **go or no-go** criteria and who decides before the day. Include the point beyond which rollback is no longer possible.
+
+### Lessons that travel
+
+A final review benefits from a neutral facilitator. Ask what helped, what hindered and what you would tell the next team. Turn the best three into changes to templates or checklists, and name who will make them.
+
+### The people
+
+Closure can unsettle. Some team members do not know what comes next.
+
+- Tell them dates early
+- Give specific feedback and, with their agreement, send it to their managers
+- Help with next assignments
+- Mark the achievement
+
+In Tuckman's terms this is **adjourning**, and it deserves the same attention as forming.
+
+### Phase closure
+
+At the end of a phase: confirm deliverables, review performance and risks, update the business case, decide at the gate and release or retain people. A phase closed properly means disputes about it do not resurface two phases later.
+
+### After closure
+
+A **post-implementation review**, some months later, asks whether benefits are appearing. It belongs to the organization or operational owner. The project should leave them the baseline, the measures and the date.
+
+---
+
 ### Case walkthrough: the intranet
 
 *A new intranet is live. The sponsor considers it done; the help desk receives calls it cannot answer; the old system still runs, costing money.*

@@ -219,6 +219,77 @@ Still "amber" by a rule, but heading one way. Say so.
 
 Ask periodically: Are records current? Do people find what they need? Are decisions traceable? Which artifacts has nobody opened? Then change the system.
 
+### Planning measurement
+
+Decide before work starts.
+
+| Decision | Example |
+|---|---|
+| Questions to answer | Will we meet the date? Is quality holding? |
+| Metrics | Milestone forecast, defect escape rate |
+| Collection | Automated where possible |
+| Frequency | Weekly for flow, monthly for cost |
+| Thresholds | Values that trigger action |
+| Owner | Who explains and acts |
+
+Measuring costs effort. A metric that never changes a decision should go.
+
+### Analyzing variance
+
+| Step | Question |
+|---|---|
+| Size | How large, absolute and relative? |
+| Significance | Does it cross a threshold or affect the critical path? |
+| Cause | What produced it? |
+| Trend | Is it growing? |
+| Forecast | Where does it lead? |
+| Action | Correct, prevent, accept or escalate? |
+
+### Interpreting the four quadrants
+
+| CPI | SPI | Reading | First questions |
+|---|---|---|---|
+| Above 1 | Above 1 | Under cost, ahead | Were estimates padded? Is quality holding? |
+| Above 1 | Below 1 | Under cost, behind | Is the work under-resourced? |
+| Below 1 | Above 1 | Over cost, ahead | Did we crash or use overtime? |
+| Below 1 | Below 1 | Over cost, behind | What is the root cause, and is the plan realistic? |
+
+Good indices deserve a question too.
+
+### Reading a burndown
+
+| Shape | Possible meaning |
+|---|---|
+| Flat, then a cliff | Work accepted only at the end; items too large |
+| Rises | Scope added |
+| Steadily above the ideal line | Over-commitment or blockers |
+| Far below early | Estimates too high or scope removed |
+
+Charts raise questions; the team supplies answers. Do not use them to judge individuals.
+
+### Information radiators and dashboards
+
+A good dashboard is current, small, honest and understandable without a narrator. State the date of the data. Show trend arrows with their basis. Avoid averages that hide a failing stream.
+
+| Poor | Better |
+|---|---|
+| "Testing 80%" | "240 of 300 tests passed; 12 failed; 48 not run" |
+| "On track" | "Forecast finish 12 June; baseline 10 June" |
+| "Some risks" | "Two high risks without an active response" |
+
+### Logs that earn their keep
+
+| Log | Minimum fields |
+|---|---|
+| Issue | Description, impact, owner, action, due date, status |
+| Change | Request, impact analysis, decision, decider, date |
+| Decision | What, why, who, date |
+| Assumption | Statement, owner, how and when tested |
+
+Review them in the meetings where action is decided, not in a separate ritual.
+
+---
+
 ### Case walkthrough: the training rollout
 
 *Forty courses are planned over ten months at 2,000 each. At month five, twenty were planned, sixteen delivered and 36,000 spent.*

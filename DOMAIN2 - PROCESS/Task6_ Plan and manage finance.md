@@ -212,6 +212,80 @@ Less is left than the open exposure: act now.
 
 Stable teams have a predictable cost per iteration: five people at a known rate, plus tools. The budget is often fixed and scope flexes. Funding may be released in increments, each dependent on demonstrated value. **Cost per increment** and forecast releases replace detailed cost baselines, though organizations may still require them.
 
+### The cost management plan
+
+| Question | Example answer |
+|---|---|
+| Units and precision | Thousands of euros |
+| Level of control | Control account |
+| Thresholds | Explain at 5%, escalate at 10% |
+| Measurement rules | 50/50 for short packages, milestones for long |
+| Reporting | Monthly, five working days after period end |
+| Reserve rules | Who approves each draw |
+
+### Estimating cost well
+
+| Include | Often forgotten |
+|---|---|
+| Labour at loaded rates | Onboarding and handover time |
+| Materials and equipment | Delivery, storage, waste |
+| Services and licences | Renewals during the project |
+| Travel and facilities | Test environments |
+| Quality | Rework allowance |
+| Risk | Response actions themselves |
+
+A **loaded rate** includes employment costs and overheads as the organization defines them.
+
+### A budget built step by step
+
+| Line | Amount |
+|---|---|
+| Work package estimates | 800,000 |
+| Contingency reserve | 70,000 |
+| **Cost baseline** | **870,000** |
+| Management reserve | 40,000 |
+| **Project budget** | **910,000** |
+
+Earned value is measured against the cost baseline, so BAC here is 870,000. An exam question may offer 910,000 as a distractor.
+
+### Accruals in practice
+
+A supplier completes 60,000 of work in March and invoices in April. Payments for March show nothing; actual cost for earned value should include the 60,000. Otherwise March looks excellent and April terrible. Agree with finance how work done but not invoiced is recorded.
+
+### Depreciation and accounting words
+
+You may meet these terms. **Depreciation** spreads the cost of an asset over its useful life. **Straight-line** depreciation charges the same amount each year. An asset of 50,000 with no residual value over five years is charged 10,000 a year. It is an accounting treatment, not a cash payment.
+
+### Funder conditions
+
+Grants and external funding often carry conditions.
+
+| Condition | What to do |
+|---|---|
+| Eligible costs only | Code spending correctly from day one |
+| Deadlines for spending | Plan backwards from them |
+| Evidence for claims | File it as work happens |
+| Change approval | Ask before altering scope |
+| Publicity and reporting | Add to the communications plan |
+
+Breaking a condition can mean repaying money already spent. Treat it as compliance, and the risk as real.
+
+### Telling finance news
+
+| Situation | Message |
+|---|---|
+| Timing difference | "The total is unchanged; payment moves to April. Cash is covered." |
+| Risk drawn | "The ground risk occurred. We used 40,000; 30,000 remains against 45,000 exposure." |
+| Forecast overrun | "Forecast is 6% over. Cause, options and the decision needed follow." |
+
+State the cause, the effect, the confidence and the decision. A number without these invites guesses.
+
+### Ethics with money
+
+Do not move costs between codes or periods to hide performance, split purchases to avoid approval limits or commit funds without authority. If asked to, decline and use the organization's reporting route.
+
+---
+
 ### Case walkthrough: the sports hall
 
 *A school builds a hall funded 60% by a donor in two instalments and 40% from reserves. The roof supplier wants payment in advance.*
