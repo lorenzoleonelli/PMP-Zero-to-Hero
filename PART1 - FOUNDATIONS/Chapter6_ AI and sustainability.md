@@ -101,6 +101,23 @@ A greener material may cost more and arrive later. Do not decide silently in eit
 
 Beyond reducing harm, some projects aim to restore: habitats, skills or local economies. Treat such aims as benefits, with measures and owners.
 
+### Using AI in study
+
+A tool can quiz you, explain an idea another way or play a difficult stakeholder for practice. It can also state wrong facts about the exam with complete confidence. Check anything that matters against the outline and official sources, and never ask a tool to produce or share real exam questions.
+
+### A short AI use case check
+
+| Question | If the answer is no |
+|---|---|
+| Is this tool approved for this data? | Do not use it |
+| Can I check the output? | Do not rely on it |
+| Would I be content to say I used it? | Reconsider |
+| Is there a person accountable for the result? | Assign one |
+
+### Sustainability in a decision
+
+Two lighting systems: one costs 20,000 and 4,000 a year to run; the other 28,000 and 2,000 a year. Over five years the totals are 40,000 and 38,000, before discounting. Over ten they are 60,000 and 48,000. The longer the life you consider, the better the second looks, and it also uses less energy. State the period you assumed; it can decide the answer.
+
 ---
 
 ![PRACTICE QUESTIONS](../assets/practice.svg)

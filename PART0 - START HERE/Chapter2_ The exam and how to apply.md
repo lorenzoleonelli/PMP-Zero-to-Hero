@@ -92,6 +92,29 @@ PMP holders earn **60 professional development units (PDUs) every three years** 
 
 You will be asked to agree to PMI's Code of Ethics and Professional Conduct and to the exam's confidentiality rules. Sharing or seeking real exam questions breaks them and can cost you the certification.
 
+## What the exam is trying to find out
+
+The outline describes what people who lead projects do, and the questions place you in that work. Few ask for a definition. Most give you a situation with incomplete information, competing wishes and several reasonable actions, and ask for your judgement. This is why memorizing lists carries you only part of the way: you need to know the ideas well enough to use them on a case you have not seen.
+
+## Accommodations and language
+
+PMI and its test provider offer accommodations for candidates who need them, and the exam is offered with support for several languages. Request accommodations **before** you book, with the documentation asked for, and check the current handbook for the language options and how they work.
+
+## Planning the costs
+
+Budget for the exam fee, which differs for members and non-members of PMI, the required training, any study materials and a possible retake. Fees change, so read them on PMI's site rather than relying on a figure in a book. Ask your employer: many support certification.
+
+## A short application checklist
+
+| Step | Done |
+|---|---|
+| Education level identified, with proof available | |
+| Projects listed with non-overlapping months | |
+| Experience written in terms of leading and directing | |
+| 35 training hours completed or scheduled | |
+| Name matches your identification | |
+| Contacts who can confirm experience informed | |
+
 <!-- nav -->
 Previous: [Chapter 1: How to use this book](Chapter1_%20How%20to%20use%20this%20book.md) | [Contents](../README.md) | Next: [Chapter 3: Your study plan](Chapter3_%20Your%20study%20plan.md)
 <!-- /nav -->

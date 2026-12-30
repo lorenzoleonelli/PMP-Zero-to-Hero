@@ -142,6 +142,43 @@ A sound hybrid names **integration points**, decision rules and one view of stat
 | Agile | Add to the backlog; product owner prioritizes |
 | Hybrid | Decide which part it touches, then use that route and check interfaces |
 
+### Life cycle pictures
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD','xyChart':{'plotColorPalette':'#616161,#009688'}}}}%%
+flowchart LR
+    subgraph Predictive
+    A["Requirements"] --> B["Design"] --> C["Build"] --> D["Test"] --> E["Deliver"]
+    end
+```
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD','xyChart':{'plotColorPalette':'#616161,#009688'}}}}%%
+flowchart LR
+    subgraph Agile
+    I["Increment 1"] --> J["Feedback"] --> K["Increment 2"] --> L["Feedback"] --> M["Increment 3"]:::key
+    end
+    classDef key fill:#009688,stroke:#009688,color:#FFFFFF
+```
+
+### Contracts and funding shape the approach
+
+An approach must fit how money and agreements work. A fixed price for a fixed specification leaves little room to learn. Capped time and materials, or a price per increment, allows adjustment. Annual budgets may force early estimates even in agile work. When the contract and the way of working disagree, the contract usually wins the argument late in the project, so settle it early.
+
+### Common misunderstandings
+
+| Claim | Better |
+|---|---|
+| Agile means no dates | Timeboxes are fixed; scope flexes; forecasts are given as ranges |
+| Predictive means no change | Change is allowed and controlled |
+| Hybrid means do a bit of everything | It means a designed combination with clear rules |
+| Stand-ups make a team agile | Frequent delivery and real adaptation do |
+| Agile suits every project | It suits some conditions better than others |
+
+### Scaling
+
+With several teams, the problem moves from the work inside a team to the work between teams: dependencies, a shared backlog or goals, integration and a common definition of done. Add as little coordination as will solve the problem.
+
 ---
 
 ![PRACTICE QUESTIONS](../assets/practice.svg)

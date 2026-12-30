@@ -74,6 +74,22 @@ The "why" column is the valuable one. Typical entries: did not notice the team w
 
 PMI, PMP and PMBOK are registered marks of the Project Management Institute, Inc.
 
+## If your time is uneven
+
+Most people do not study in a straight line. If you have twenty minutes, do flashcards or redo a recap from memory. If you have an hour, take one lesson section and its related questions. Keep the long sittings for a whole chapter and for timed sets. What matters is returning: four short sessions in a week usually leave more behind than one long one.
+
+## Studying with other people
+
+A partner or small group helps in one particular way: explaining. Take turns to teach a task from the recap alone, then let the others ask "what would you do first?" about a situation from their own work. Argue about the wrong options. Do not share or collect questions said to come from the real exam.
+
+## When you disagree with an answer
+
+It will happen. First reread the scenario for the approach, the role and what has already been done. Then state your reasoning in one sentence and compare it with the explanation. Sometimes you will find the detail you missed. Sometimes two options are closer than the explanation admits, and working out what would make yours right teaches more than the key does. If you believe a question is wrong, note it and tell the author.
+
+## How the chapters connect
+
+The domains overlap by design. A supplier who delivers late is procurement, schedule, risk and relationship at once. When a lesson sends you to another task, follow the link if it is fresh in your mind, or note it for revision. By the end you should be able to take any situation and name the two or three tasks it touches.
+
 <!-- nav -->
 [Contents](../README.md) | Next: [Chapter 2: The exam and how to apply](Chapter2_%20The%20exam%20and%20how%20to%20apply.md)
 <!-- /nav -->

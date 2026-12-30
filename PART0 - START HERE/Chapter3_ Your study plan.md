@@ -111,6 +111,19 @@ Scores on questions you have already seen measure memory of the question.
 
 Stop adding new material three days before. Review recaps, formulas and your error log. Check identification, route or system test. Sleep. A rested mind reads scenarios correctly; a tired one answers a question that was not asked.
 
+## When the plan slips
+
+It probably will. Replan the way you would replan a project. What is left, how much time is there, and what matters most? Move the exam date if your eligibility period allows and you are not ready, but give yourself a new date at once. A plan with no date drifts.
+
+| Situation | Adjustment |
+|---|---|
+| One week lost | Merge two review sessions; keep the questions |
+| Falling behind steadily | Move to the longer plan; do not skip practice |
+| One domain weak | Trade reading elsewhere for questions there |
+| Losing motivation | Read the next story episode, then one section |
+
+If you must cut something, cut rereading before you cut testing.
+
 <!-- nav -->
 Previous: [Chapter 2: The exam and how to apply](Chapter2_%20The%20exam%20and%20how%20to%20apply.md) | [Contents](../README.md) | Next: [Chapter 1: Projects and value](../PART1%20-%20FOUNDATIONS/Chapter1_%20Projects%20and%20value.md)
 <!-- /nav -->

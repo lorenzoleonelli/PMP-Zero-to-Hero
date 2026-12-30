@@ -113,6 +113,29 @@ No style is right everywhere. A new team in an emergency needs clearer direction
 
 This draws on French and Raven's work on bases of power. Project managers often have little positional power, so expertise and trust do most of the work.
 
+### Working across the structure
+
+In a matrix, agree early with functional managers who sets priorities, who approves leave, who gives feedback on performance and how conflicts are raised. Put it in writing. Most matrix disputes come from assumptions that were never compared.
+
+| Question to settle | With whom |
+|---|---|
+| How much of this person's time? | Functional manager |
+| Who decides technical standards? | Function or architecture |
+| Who decides what is built first? | Sponsor or product owner |
+| Who reports performance? | Both, by agreement |
+
+### Project teams over time
+
+Bruce Tuckman described teams moving through forming, storming, norming and performing, with adjourning added later. It is a useful picture, not a timetable: a change of members or goals can send a team back. The leader's help changes with the stage, from direction at the start to delegation later.
+
+### Communication channels
+
+As people are added, the number of possible one-to-one channels grows quickly: n(n − 1) / 2. Five people have 10 channels; ten have 45; twenty have 190. This is why larger efforts need structure, and why adding people is never free.
+
+### The project manager and ethics
+
+Whatever the structure, four values from PMI's Code of Ethics and Professional Conduct apply: **responsibility, respect, fairness and honesty**. They matter most when pressure is highest: an optimistic report requested, a shortcut proposed, a supplier offering hospitality.
+
 ---
 
 ![PRACTICE QUESTIONS](../assets/practice.svg)

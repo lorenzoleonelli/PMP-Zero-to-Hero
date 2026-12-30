@@ -116,6 +116,25 @@ Note how many answers are asked for. Treat each option as true or false for the 
 - Use breaks to reset; finish reviewing a section before leaving it
 - One hard question says nothing about the next
 
+### Three more worked questions
+
+**A vendor's deliverable fails acceptance testing. What should the project manager do first?** The problem is known, a contract exists and the role is yours. Review the results against the agreed acceptance criteria and discuss them with the vendor. Termination and escalation skip steps; accepting and fixing it yourself gives away what was paid for.
+
+**A team member stops contributing in meetings.** Nothing suggests danger or misconduct. Speak privately, find out why and support them. Raising it in front of the team or with their manager goes around the person.
+
+**A key stakeholder who was not identified appears late with objections.** Do not defend the plan first. Add them to the register, understand their concerns and interests, assess the effect and adjust the engagement approach. Then ask why they were missed.
+
+### Words that change the answer
+
+| Word | Signals |
+|---|---|
+| Newly | Onboard, assess, understand |
+| Already | Skip that step |
+| Contract | Check its terms and the authorized route |
+| Self-organizing | Facilitate, do not assign |
+| Regulatory | Not negotiable; involve specialists |
+| Baseline | Changes go through control |
+
 ---
 
 ![PRACTICE QUESTIONS](../assets/practice.svg)

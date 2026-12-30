@@ -90,6 +90,33 @@ The Guide expects you to adapt: to the product, the team, the organization and t
 | A cheap choice with costly disposal | Sustainability |
 | A team waiting for permission for everything | Empowered culture |
 
+### The principles under pressure
+
+A principle is most useful when two of them seem to pull apart. A sponsor wants an early release with a known weakness in data protection. **Focus on value** argues for getting something useful out. **Embed quality** and **be an accountable leader** argue against shipping a harmful flaw. The resolution is rarely to pick one and ignore the rest: release a narrower part that is safe, state the gap honestly and set a date for the remainder. Where law or safety is involved, that sets the floor.
+
+### From principle to behaviour
+
+| Principle | A behaviour you could observe |
+|---|---|
+| Holistic view | Asks who else is affected before approving |
+| Focus on value | Removes a report nobody uses |
+| Embed quality | Adds acceptance criteria before work starts |
+| Accountable leader | Says "that was my mistake" and what follows |
+| Sustainability | Puts running and disposal costs in the comparison |
+| Empowered culture | Lets the team decide how, and backs them |
+
+### What each domain tries to achieve
+
+| Domain | Going well looks like |
+|---|---|
+| Governance | Timely decisions by the right people |
+| Scope | Agreed, understood and delivered boundaries |
+| Schedule | A realistic forecast that is kept current |
+| Finance | Money available when needed and honestly reported |
+| Stakeholders | People informed, heard and engaged |
+| Resources | The right skills and items when needed |
+| Risk | Few avoidable surprises |
+
 ---
 
 ![PRACTICE QUESTIONS](../assets/practice.svg)

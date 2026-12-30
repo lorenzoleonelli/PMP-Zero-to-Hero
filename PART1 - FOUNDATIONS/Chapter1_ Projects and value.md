@@ -129,6 +129,28 @@ Moving one moves others. Your task is to show the trade and let the person with 
 
 The project manager is the person assigned to lead the team that achieves the objectives. The work is mostly **integration** and **communication**: seeing how the parts affect one another and making sure the right people know what they need. PMI describes the skills of the role as combining ways of working, power skills such as leadership and negotiation, and business acumen.
 
+### Choosing which projects to do
+
+Organizations have more ideas than money. Selection usually weighs strategic fit, expected benefit, cost, risk and what else the same people could be doing.
+
+| Method | Idea | Caution |
+|---|---|---|
+| Net present value | Today's worth of future cash flows less investment | Depends on forecasts |
+| Payback period | How soon money returns | Ignores what follows |
+| Benefit-cost ratio | Benefits divided by costs | Says nothing of size |
+| Weighted scoring | Criteria and weights | Weights can be bent |
+| Obligation | Law or safety requires it | Still choose the best way |
+
+Domain II, Task 3 works through the arithmetic.
+
+### Governance at a glance
+
+Someone must be able to say start, continue, change and stop. **Phase gates** are the usual moments: a phase ends, evidence is reviewed and a decision is made. Continuing because work is already under way is not a decision. Money already spent, the **sunk cost**, should not settle it; what matters is what is still to be spent and what can still be gained.
+
+### A worked illustration
+
+A library wants fewer people queuing. The **project** installs self-service returns. The **output** is the machines and software. The **outcome** is borrowers returning books themselves. The **benefit** is staff time freed and shorter queues. The **value** depends on what the staff do with the time, on what the machines cost to run and on whether people who cannot use them are still well served. After the project closes, running the machines is **operations**, and someone must be named to check that the benefit appeared.
+
 ---
 
 ![PRACTICE QUESTIONS](../assets/practice.svg)
