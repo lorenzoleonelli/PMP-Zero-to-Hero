@@ -31,7 +31,7 @@ The part budgets add up to 185,000 words at most; trim toward 170,000 as chapter
 | 7 | Help ensure knowledge transfer | Written |
 | 8 | Plan and manage communication | Written |
 
-### Domain II — Process
+### Domain II — Process (all ten written)
 
 1. Develop an integrated project management plan and plan delivery
 2. Develop and manage project scope
@@ -73,7 +73,7 @@ The part budgets add up to 185,000 words at most; trim toward 170,000 as chapter
 - All wording, scenarios and questions are original. Reference books are used to check facts, never copied.
 - Named models are credited to their authors.
 - Heuristics about "how the exam thinks" are presented as study advice, not as official PMI rules.
-- Before release, confirm the exam format (question count, scored items, breaks) on pmi.org. The July 2026 outline PDF on file and third-party sites disagree.
+- The exam has 180 questions (confirmed by the owner, 30 December 2026; the outline PDF on file says 185). Check scored items and breaks on pmi.org before release.
 
 ## Visual design
 

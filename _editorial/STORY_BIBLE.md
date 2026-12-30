@@ -48,3 +48,15 @@ Business chapters: governance thresholds, battery safety rules, change control, 
 - Berth ramp hinge moved on paper after Bert's easterly-wind knowledge; Bert has a retainer of six call-outs a year.
 - Monthly report opens with plain-language half page; crews briefed fortnightly; public web page (six-month trial).
 - Sam's card ("And the people who make it dependable?") now hangs in the crew room: pay it off in Domain III.
+
+## Established in Domain II (keep consistent)
+- Integrated plan lives on a wall in the ticket hall, updated fortnightly.
+- Bicycles: 18 aboard, 60 on racks; passengers strap their own; crew may refuse in heavy weather.
+- Live departures and occupancy released month 9 on the old ferries; people left behind fell from 31 to 19 a day by month 12.
+- Shipyard: Kallsen (fixed price, milestones). Rejected low bidder: Brannoch Marine. Batteries reserved early.
+- Weld porosity on hull one (damp filler wire); hull one fully retested; Authority now chooses the sampled welds.
+- Ground conditions used contingency; open risk exposure exceeded remaining contingency.
+- Hull one floated six weeks late; grant needs first vessel in service by end of month 24 (achieved within it).
+- Status colours follow a written rule; hull two tracked as 12 blocks.
+- First vessel: Estuary One. Old vessel Northern Star is spare until vessel two has run 30 days, then sold. Retention held for 30 punch-list items.
+- Still open for Domain III: Sam's card, crew futures, tariff on imported cells, governance thresholds, battery safety rules.
