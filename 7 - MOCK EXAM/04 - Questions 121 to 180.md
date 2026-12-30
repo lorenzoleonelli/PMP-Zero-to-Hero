@@ -123,7 +123,7 @@
 
 - A. Requirements traceability matrix
 - B. Network diagram
-- C. Resource calendar list
+- C. Resource calendar
 - D. Stakeholder register
 
 **Question 137.** Two organizations run a joint project, each with its own approval rules. What should be established first?
@@ -438,7 +438,7 @@
 
 **Question 179.** A new government policy may end the funding programme behind the project after next year's election. What should the project manager do?
 
-- A. Spend the whole budget at once now, while it is certainly still available
+- A. Add daily progress meetings
 - B. Prepare scenarios and responses with the sponsor and monitor the signs
 - C. Ignore politics
 - D. Stop all work now

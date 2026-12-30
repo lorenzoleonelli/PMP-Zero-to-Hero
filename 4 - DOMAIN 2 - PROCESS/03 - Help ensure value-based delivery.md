@@ -532,7 +532,7 @@ The goal was to increase orders. What does the data suggest?
 **Question 10.** Which measure best shows the value of that increment?
 
 - A. Lines of code written
-- B. Number of meetings held about the feature
+- B. Only if the benefits later disappoint
 - C. Pages of documentation produced for it
 - D. Time to complete an application, against the baseline
 
@@ -555,7 +555,7 @@ The goal was to increase orders. What does the data suggest?
 
 - A. 2 years years
 - B. 3 years
-- C. 2.5 years
+- C. 2 years
 - D. 4 years
 
 **Question 14.** A benefit-cost ratio of 0.8 means:

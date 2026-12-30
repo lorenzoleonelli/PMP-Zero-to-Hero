@@ -395,7 +395,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 4.** A developer proposes adding an unrequested dashboard "to surprise the client". What should the project manager do?
 
-- A. Approve it if the developer has spare time in the sprint.
+- A. 50.
 - B. Redirect it to the product owner or change process to assess value.
 - C. Add it and bill the client later.
 - D. Ask the team never to suggest ideas.
@@ -405,7 +405,7 @@ Choose one answer unless the question says otherwise.
 - A. Stop sharing any dates.
 - B. Convert every forecast into a fixed commitment.
 - C. Clearly distinguish commitments from forecasts and update forecasts regularly.
-- D. Give only optimistic dates so that nobody is later disappointed.
+- D. The complaint should be rejected because the tests passed.
 
 **Question 6 (graphic-based).**
 
@@ -466,7 +466,7 @@ Choose one answer unless the question says otherwise.
 
 **Question 12.** A client is angry about a feature they believed was included. It is not in the written requirements. What should the project manager do **first**?
 
-- A. Show them the signed document.
+- A. A larger sample taken after launch.
 - B. Build the feature immediately at no charge to keep them satisfied.
 - C. Refer the matter to the legal department.
 - D. Listen, acknowledge the expectation and establish how it arose.

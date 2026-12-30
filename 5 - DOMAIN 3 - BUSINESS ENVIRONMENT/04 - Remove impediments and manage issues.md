@@ -379,7 +379,7 @@ Choose one answer unless the question says otherwise.
 
 - A. Recalculate the probability of failure.
 - B. Record it as an issue and carry out the planned response.
-- C. Delete it from all records once it has closed.
+- C. Stop logging small items, to save time.
 - D. Wait until the next phase.
 
 **Question 2.** A problem that was never identified occurs. What is the immediate response called?

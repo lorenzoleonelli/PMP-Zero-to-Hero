@@ -369,7 +369,7 @@ Choose one answer unless the question says otherwise.
 **Question 1.** According to Schein, what is the deepest level of culture?
 
 - A. Office layout
-- B. Published values and posters
+- B. Doing the same fix twice
 - C. Dress code
 - D. Basic underlying assumptions
 

@@ -188,16 +188,16 @@ A library wants fewer people queuing. The **project** installs self-service retu
 **Question 5.** When is changing the product usually cheapest?
 
 - A. Early in the project
-- B. Just before release to customers
+- B. Processing monthly payroll
 - C. After closure
 - D. It never varies
 
 **Question 6.** A portfolio is managed mainly to:
 
 - A. Deliver one product
-- B. Run daily operations only activity
+- B. Portfolio
 - C. Get the best mix of investments for strategy
-- D. Replace project managers on the project
+- D. Just before release to customers
 
 **Question 7.** Which question does the business case answer?
 
@@ -208,9 +208,9 @@ A library wants fewer people queuing. The **project** installs self-service retu
 
 **Question 8.** A project finishes on time and budget, but nobody uses the result. It is best described as:
 
-- A. A full success to close
+- A. Run daily operations only
 - B. A portfolio
-- C. An operation of the business
+- C. Replace project managers
 - D. Delivered but not yet creating value
 
 ---

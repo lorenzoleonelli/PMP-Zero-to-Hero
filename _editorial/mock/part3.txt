@@ -197,7 +197,7 @@ A new government policy may end the funding programme behind the project after n
 + Prepare scenarios and responses with the sponsor and monitor the signs
 - Stop all work now
 - Ignore politics
-- Spend the whole budget at once now, while it is certainly still available
+- Add daily progress meetings
 = Plausible futures are prepared for while facts develop.
 
 @@ 1.6 P
@@ -213,7 +213,7 @@ Which document best shows that every requirement is covered by a test?
 + Requirements traceability matrix
 - Stakeholder register
 - Network diagram
-- Resource calendar list
+- Resource calendar
 = Traceability links each need to its delivery and verification.
 
 @@ 3.2 P

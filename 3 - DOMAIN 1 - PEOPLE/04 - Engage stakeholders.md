@@ -452,7 +452,7 @@ Choose one answer unless the question says otherwise.
 
 - A. Ask the sponsor to order the assignment immediately.
 - B. Approach the engineer directly and agree it informally.
-- C. Add the engineer to the plan and inform the manager later so that the date is protected.
+- C. The procurement statement of work.
 - D. Learn the manager's pressures and work out an arrangement that helps both.
 
 **Question 5.** A project manager sends a detailed weekly report, yet the sponsor says they never know what needs a decision. What should the project manager do?
@@ -518,7 +518,7 @@ Which gap should worry the project manager **most**, given that the sponsor must
 - A. The meeting will run too long.
 - B. Residents will lose trust when they find their input cannot change the design.
 - C. The contract will lapse.
-- D. The residents will become team members once the work begins on site.
+- D. They have power but no other attribute.
 
 **Question 12.** A previously supportive department head has become hostile. What should the project manager do **first**?
 

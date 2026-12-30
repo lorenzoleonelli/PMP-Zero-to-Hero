@@ -418,7 +418,7 @@ Which needs action first?
 - A. Only at initiation of the project
 - B. Continually, with defined watchers and review points
 - C. Only at closure
-- D. Never after baselining for any reason
+- D. A work breakdown structure
 
 ### Case set (questions 9–11)
 

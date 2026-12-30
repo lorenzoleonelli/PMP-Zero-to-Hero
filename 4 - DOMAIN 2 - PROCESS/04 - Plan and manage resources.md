@@ -437,16 +437,16 @@ Choose one answer unless the question says otherwise.
 
 **Question 4.** Which tool displays resources grouped by category and type?
 
-- A. Work breakdown structure dictionary
+- A. Assign an untrained person quietly and help them later if needed
 - B. Network diagram
 - C. Risk register
 - D. Resource breakdown structure
 
 **Question 5.** A team of six, each with 9 working days in a sprint, spends about one third of its time on support. What is the capacity for sprint work?
 
-- A. 54 days days
-- B. 45 days
-- C. 36 days
+- A. A WBS dictionary
+- B. Resource breakdown structure
+- C. 54 days
 - D. 18 days
 
 **Question 6 (graphic-based).** One tester's demand, with 5 days of capacity each week:
