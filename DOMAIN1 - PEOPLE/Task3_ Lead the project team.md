@@ -2,7 +2,7 @@
 
 # Lead the Project Team
 
-**Domain I: People, Task 3** | Reading time: about 35 minutes, plus 20 minutes of practice
+**Domain I: People, Task 3** | Reading time: about 35 minutes, plus 30 minutes of practice
 
 Management arranges the work. Leadership gives people a reason and the conditions to do it well. A project manager needs both, and the exam leans heavily toward a leader who serves the team rather than controls it.
 
@@ -285,6 +285,57 @@ Leadership is mostly exercised in short conversations. Three habits matter.
 
 Agile principles ask for a **sustainable pace**. Overtime may close a short gap; as a plan it lowers quality and loses people.
 
+### Building trust inside the team
+
+Teams perform when members can rely on each other. Trust grows from predictable behaviour.
+
+| Leader habit | What the team learns |
+|---|---|
+| Keeps small promises | Larger promises are probably real |
+| Admits mistakes | Mistakes can be reported |
+| Explains decisions, including unwelcome ones | Decisions are not arbitrary |
+| Protects people who raise bad news | Truth is safe |
+| Applies rules to everyone | Fairness is real |
+
+**Psychological safety** is not comfort and not low standards. A strong team has both high safety and high standards: people say what is wrong *because* the result matters.
+
+### Developing the team
+
+Development is part of delivery, not a reward after it.
+
+1. **Assess** the skills the work needs against the skills present.
+2. **Choose** the cheapest effective method: pairing, coaching, short training, a stretch assignment.
+3. **Plan the capacity.** Learning takes time that must appear in the schedule or backlog.
+4. **Check** that the skill is used.
+
+**Worked example.** A team of six has one person who can deploy to production. Releases wait for them, and they cannot take leave. The leader makes this visible as a risk, pairs two colleagues on the next four deployments, lets them lead the fifth with the expert watching, and counts that time in planning. Speed falls slightly for a month and then rises.
+
+### Hybrid and remote teams
+
+| Challenge | Practice |
+|---|---|
+| People in the room dominate | Everyone joins the discussion on equal terms, for example one screen each |
+| Time zones | Shared core hours; decisions recorded in writing |
+| Isolation | Regular one-to-one conversations that are not status checks |
+| Unseen blockers | A visible board and an easy way to ask for help |
+
+### Delegation that works
+
+State five things: the outcome, why it matters, the limits of authority, when you will check in and where to get help. "Sort out the supplier" is not delegation. "Agree revised delivery dates with the supplier by Friday; you may accept any date before the 20th at no extra cost; tell me Wednesday where you are" is.
+
+### Decisions in a team
+
+| Method | Strength | Weakness |
+|---|---|---|
+| Unanimity | Strong commitment | Slow, one person can block |
+| Consensus (all can support) | Good commitment | Needs facilitation |
+| Majority vote | Fast | Losers may disengage |
+| One person decides after advice | Fast and informed | Needs trust in the decider |
+
+Agree the method before the argument, not after you see who would win.
+
+---
+
 ### Worked scenarios
 
 **Scenario A.** *A new developer in a mature agile team asks you every morning what to do.* Explain how the team selects work, pair the developer with a colleague and step back. Assigning tasks yourself would teach dependence.
@@ -436,6 +487,41 @@ Which risk should be addressed first?
 | 3. The team takes her advice on safety because she knows it deeply | R. Coercive |
 | 4. He threatens poor appraisals to get overtime | S. Referent |
 
+**Question 11.** A leader tells an experienced engineer to "handle the vendor". Two weeks later the engineer has waited for approval at every step. What was most likely missing?
+
+- A. A stricter deadline
+- B. A clear outcome and the limits of the engineer's authority
+- C. More status meetings
+- D. A different engineer
+
+**Question 12.** Only one team member can perform a critical deployment. What is the **best** action?
+
+- A. Ask that person not to take leave.
+- B. Write the risk down and take no further action.
+- C. Plan pairing so that others can perform it, and allow capacity for this.
+- D. Hire a replacement immediately.
+
+**Question 13.** In a hybrid meeting, those in the office talk freely while remote members rarely speak. What should the leader try first?
+
+- A. Change the format so everyone participates on equal terms, and invite remote views.
+- B. Require remote members to travel weekly.
+- C. Stop inviting remote members.
+- D. Ask remote members to send complaints privately.
+
+**Question 14.** A team keeps reopening decisions taken by majority vote. What should the leader do?
+
+- A. Make all future decisions alone.
+- B. Forbid further discussion.
+- C. Vote again each time.
+- D. Agree with the team how decisions will be made and what support means afterwards.
+
+**Question 15.** A normally reliable member has missed two commitments. What should the project manager do **first**?
+
+- A. Move their work to others without comment.
+- B. Speak with them privately to understand what has changed.
+- C. Report the problem to their functional manager.
+- D. Raise it in the team meeting so that expectations are clear.
+
 ---
 
 ![ANSWERS AND EXPLANATIONS](../assets/answers.svg)
@@ -461,6 +547,16 @@ Which risk should be addressed first?
 **9: A and B.** Both remove barriers so the team can work. C and E take away ownership, and D misuses credit.
 
 **10: 1-S, 2-P, 3-Q, 4-R.**
+
+**11: B.** Without outcome and authority limits, a sensible person asks permission for everything.
+
+**12: C.** It reduces the single point of failure. A is unsustainable, B ignores it and D is slow and costly.
+
+**13: A.** Fix the structure that causes the imbalance. B and C punish or exclude, and D keeps their ideas out of the discussion.
+
+**14: D.** A shared decision rule, agreed in advance, reduces relitigation.
+
+**15: B.** Understand before acting. There may be a workload, skill or personal cause.
 
 ---
 

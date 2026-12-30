@@ -2,7 +2,7 @@
 
 # Manage Stakeholder Expectations
 
-**Domain I: People, Task 6** | Reading time: about 25 minutes, plus 20 minutes of practice
+**Domain I: People, Task 6** | Reading time: about 35 minutes, plus 30 minutes of practice
 
 Aligning expectations happens in a room. Keeping them aligned happens over months, while reality moves. This task is about customers, inside and outside your organization: what they expect, whether the outcomes still match, and what you do when they do not.
 
@@ -180,6 +180,134 @@ Availability is easy to misread: 99.5% of a 720-hour month still allows 3.6 hour
 
 Act on these early. Drift is cheap to correct in month three and expensive at acceptance.
 
+### Mapping what customers count on
+
+A simple register keeps customer expectations visible.
+
+| Customer | Expectation | Source | Testable form | Status | Owner |
+|---|---|---|---|---|---|
+| Clinic patients | Book without phoning | Project announcement | Online booking completed in under three minutes | On track | Product owner |
+| Reception staff | No double entry | Workshop | Booking appears in the clinic system within one minute | At risk | Integration lead |
+| Finance | Lower missed appointments | Business case | Missed rate below 6% within six months | Not yet measurable | Operations manager |
+| Regulator | Records protected | Law | Passes privacy assessment before launch | On track | Security lead |
+
+The "source" column matters. It shows which expectations arose outside the requirements, and therefore which ones are most likely to be forgotten.
+
+### Outcomes and benefits continue after delivery
+
+A project can meet every acceptance criterion and the customer still not gain the expected benefit. A **benefits realization** view states each benefit, how it is measured, the baseline, the target, when it should appear and who owns it after closure.
+
+| Benefit | Baseline | Target | When | Owner |
+|---|---|---|---|---|
+| Fewer missed appointments | 11% | 6% | Six months after launch | Operations manager |
+| Less telephone time | 30 hours a week | 12 hours | Three months after launch | Reception lead |
+
+Measure the **baseline before you change anything**. Without it, no one can prove improvement, and expectations are judged by memory.
+
+### Recovering a disappointed customer
+
+1. **Listen without defending.** Let the customer finish.
+2. **Acknowledge the effect** on them. Acknowledging is not admitting fault you have not established.
+3. **Establish facts.** What was promised, by whom, and what happened.
+4. **Offer a path**, with dates you can keep.
+5. **Keep every commitment** in the recovery, however small.
+6. **Fix the cause**, so that it does not recur.
+
+**Worked example.** A client says, "You promised the report would include regional totals." The written requirement does not mention them. Saying so first will win the argument and lose the client. Acknowledge that they expected totals, check how the expectation arose, show what the current report does, estimate the addition and take it through change control with a clear view of cost and time.
+
+### Influencing expectations honestly
+
+| Practice | Effect |
+|---|---|
+| State limits early | Fewer surprises |
+| Show work often | Corrections while cheap |
+| Give ranges for forecasts | Realistic planning by the customer |
+| Separate "now", "next" and "later" | A visible future without false dates |
+| Confirm understanding in writing | A shared record |
+
+The phrase "under-promise and over-deliver" is popular, but deliberately understating what you can do is another form of inaccuracy. Customers make plans from your statements. Aim to be right, and say how sure you are.
+
+### Contracts and service expectations
+
+With external customers, the contract sets the floor. Expectations usually sit above it. Know both: what you are obliged to deliver, and what the customer believes they are buying. When they differ, raise it. A project that is contractually correct and commercially disastrous has not succeeded.
+
+Under agreements that fix price but not detailed scope, expectations need constant management through the backlog: what is in, what is out, and what trading one item for another means.
+
+### Reading satisfaction data with care
+
+| Trap | Why it misleads | Better |
+|---|---|---|
+| Few responses | Extremes answer most | Report the response rate |
+| One score | Hides causes | Add an open question |
+| Survey after success only | Flatters | Sample at difficult moments too |
+| Averages | Hide groups | Segment |
+| Chasing the number | Staff ask for high scores | Focus on the reasons |
+
+### Saying "not yet" in agile delivery
+
+The ordered backlog is a powerful expectation tool. A customer can see that their request is recorded, where it sits and what is ahead of it. Only the product owner orders the backlog, after listening to stakeholders. A visible item near the bottom is an honest answer: recorded, not promised.
+
+---
+
+### Case walkthrough: the parking permit service
+
+*A council replaces paper parking permits with an online service. The published promise is "a permit in one day". The finance team expects fewer enquiries. The contact centre was not consulted. Four weeks after launch, permits take three days, enquiries are up and elderly residents report difficulty.*
+
+**Identify the customers.** External: residents, including those with limited digital skills, and local businesses. Internal: the contact centre, enforcement officers and finance.
+
+**Locate the gaps.**
+
+| Observation | Gap |
+|---|---|
+| Three days against a promise of one | Delivery or process falls short of the promise |
+| Proof of address is checked by hand | Specification missed a real step |
+| Contact centre unprepared | Internal customer never identified |
+| Residents struggling | Customer needs misunderstood |
+
+**Gather facts before acting.** Measure where the three days go. Suppose two of them are waiting in a manual verification queue. Listen to calls and watch three residents attempt an application.
+
+**Respond.** Tell the sponsor the facts and options: add temporary staff to verification, automate address checks, keep an assisted route by telephone or in person, and correct the published timing until performance supports it. Recommend the combination and state what each costs.
+
+**Close the loop.** Publish the revised timing, call back residents whose permits are late and give the contact centre a weekly known-issues note. Track processing time, enquiry volume and effort score for eight weeks.
+
+The wrong moves are to defend the system because it passed testing, or to add new features while the basic promise is broken.
+
+### Key terms
+
+| Term | Meaning |
+|---|---|
+| Internal customer | A recipient of the result inside the organization |
+| Acceptance criteria | Conditions an item must meet to be accepted |
+| Traceability matrix | Links requirements to source, delivery and test |
+| Service level agreement | Agreed service standard and how it is measured |
+| Baseline measure | Performance recorded before a change |
+| Benefits realization | Checking that expected benefits actually appear |
+| Gold plating | Adding what was not requested |
+
+---
+
+### Commonly confused
+
+| Pair | The difference |
+|---|---|
+| Verification and validation | Built to specification, against meets the customer's need |
+| Output and benefit | What is delivered, against the improvement it produces |
+| Commitment and forecast | A promise, against a current estimate |
+| Scope creep and gold plating | Uncontrolled additions usually driven by requests, against extras the team adds on its own |
+| Satisfaction and adoption | What people say they feel, against what they actually use |
+
+### Explain it in your own words
+
+**Why can every test pass and the customer still be unhappy?** Tests check the specification. If the specification missed a need, or a promise went beyond it, passing proves the wrong thing.
+
+**Why measure before the change?** Without a baseline there is no evidence of improvement, and each stakeholder judges from memory.
+
+**Why tell customers early when the fix is not ready?** They have plans of their own. Early notice lets them adapt and shows that your statements can be trusted.
+
+**Who decides whether an unmet expectation becomes new work?** The product owner for backlog items, or the change authority for baselined scope, informed by the sponsor where value or cost is significant.
+
+---
+
 ### Worked scenarios
 
 **Scenario A.** *A client accepts each iteration politely but usage data shows little use.* Observe users and ask what blocks them. Polite acceptance is not evidence of value.
@@ -329,6 +457,42 @@ Choose one answer unless the question says otherwise.
 | 3. How satisfied were you with this visit? | R. Net Promoter Score |
 | 4. Which screens do people actually use? | S. Customer satisfaction score |
 
+**Question 11.** A team wants to show that a new process halved handling time, but nobody measured the old process. What was missing?
+
+- A. A final survey
+- B. A baseline measurement taken before the change
+- C. A bigger sample after launch
+- D. A new contract
+
+**Question 12.** A client is angry about a feature they believed was included. It is not in the written requirements. What should the project manager do **first**?
+
+- A. Show them the signed document.
+- B. Build the feature immediately at no charge.
+- C. Refer the matter to the legal department.
+- D. Listen, acknowledge the expectation and establish how it arose.
+
+**Question 13.** A customer asks for a low-priority item to be promised for the next release. Which response is **most** appropriate?
+
+- A. Show where it sits in the backlog and explain that the product owner orders work by value.
+- B. Promise it to keep goodwill.
+- C. Remove it from the backlog.
+- D. Ask a developer to do it privately.
+
+**Question 14.** A delivery satisfies the contract, but the customer's main business goal is not being met. What should the project manager do?
+
+- A. Close the project, since obligations are met.
+- B. Add features freely until the customer is happy.
+- C. Raise the gap with the sponsor and customer and explore options.
+- D. Blame the customer's requirements.
+
+**Question 15. (Choose two.)** A satisfaction score of 4.6 out of 5 comes from 9 replies out of 600 users. What should the project manager do?
+
+- A. Report it as proof of success.
+- B. State the response rate and treat the result with caution.
+- C. Stop collecting feedback.
+- D. Gather other evidence, such as usage data and interviews.
+- E. Remove the low scores.
+
 ---
 
 ![ANSWERS AND EXPLANATIONS](../assets/answers.svg)
@@ -354,6 +518,16 @@ Choose one answer unless the question says otherwise.
 **9: A and C.** Identify their needs and prepare them.
 
 **10: 1-R, 2-P, 3-S, 4-Q.**
+
+**11: B.** Improvement needs a starting point.
+
+**12: D.** Understand before defending or conceding.
+
+**13: A.** It is honest and respects the product owner's accountability.
+
+**14: C.** Success is value, and the gap needs a decision by the right people.
+
+**15: B and D.** A tiny, self-selected sample proves little.
 
 ---
 

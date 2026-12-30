@@ -2,7 +2,7 @@
 
 # Develop a Common Vision
 
-**Domain I: People, Task 1** | Reading time: about 30 minutes, plus 20 minutes of practice
+**Domain I: People, Task 1** | Reading time: about 35 minutes, plus 30 minutes of practice
 
 | Section | What it is | Needed for the exam? |
 |---|---|---|
@@ -508,6 +508,41 @@ What does the table indicate, and what should the project manager do?
 | 3. Two people read opposite intentions into the same announcement | R. Team charter |
 | 4. The team needs agreed rules for how to work and decide | S. Five Whys |
 
+**Question 11.** A vision statement reads, "Deliver 14 reports and a data warehouse by March." What is the main weakness?
+
+- A. It describes outputs and says nothing about the better future they create.
+- B. It contains a date.
+- C. It is too short.
+- D. It was written before the plan.
+
+**Question 12.** A team is asked to choose between two features and cannot tell which the vision favours. What does this indicate?
+
+- A. The team needs more members.
+- B. The sponsor should choose every feature.
+- C. The charter should be cancelled.
+- D. The vision is not yet specific enough to guide trade-offs and should be revisited with stakeholders.
+
+**Question 13.** In a hybrid project, the hardware team and the software team have each written their own vision. What should the project manager do?
+
+- A. Keep both, since the approaches differ.
+- B. Bring the teams and key stakeholders together to agree one overarching vision with stream-specific goals.
+- C. Adopt the vision of the larger team.
+- D. Remove both and rely on the schedule.
+
+**Question 14.** A budget cut means one intended group of users can no longer be served in the first release. What should the project manager do **first**?
+
+- A. Remove the group from all documents.
+- B. Keep the plan unchanged and hope for more funding.
+- C. Assess the effect on the vision and benefits and take options to the sponsor and product owner.
+- D. Ask the team to work unpaid hours.
+
+**Question 15.** Which early win **best** supports a vision of "parents can rely on the school bus"?
+
+- A. A new logo on the buses
+- B. A completed requirements document
+- C. A kickoff celebration
+- D. One route running with live arrival times that parents confirm are accurate
+
 ---
 
 ![ANSWERS AND EXPLANATIONS](../assets/answers.svg)
@@ -534,7 +569,17 @@ What does the table indicate, and what should the project manager do?
 
 **10: 1-Q, 2-S, 3-P, 4-R.**
 
-**Score yourself:** 9–10 correct, move on. 7–8, reread the sections you missed. Below 7, read the lesson again tomorrow and retake the questions from memory of the principles, not of the letters.
+**11: A.** A vision describes the outcome. A date does not make it weak by itself.
+
+**12: D.** A usable vision helps people choose.
+
+**13: B.** One destination, with goals that suit each stream.
+
+**14: C.** Assess, then decide with those who have authority.
+
+**15: D.** It is real, noticed by users and clearly connected to the vision.
+
+**Score yourself:** 9–10 of the first ten, or 13 or more of all fifteen, move on. Otherwise reread the sections you missed. Below two thirds, read the lesson again tomorrow and retake the questions from memory of the principles, not of the letters.
 
 ---
 

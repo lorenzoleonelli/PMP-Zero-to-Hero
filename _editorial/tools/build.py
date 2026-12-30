@@ -40,7 +40,7 @@ THEME = (
     "'primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121',"
     "'secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA',"
     "'tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121',"
-    "'edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD'}}}%%\n"
+    "'edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD','xyChart':{'plotColorPalette':'#616161,#009688'}}}}%%\n"
 )
 CLASSDEF = "    classDef key fill:#009688,stroke:#009688,color:#FFFFFF\n"
 

@@ -2,7 +2,7 @@
 
 # Engage Stakeholders
 
-**Domain I: People, Task 4** | Reading time: about 30 minutes, plus 20 minutes of practice
+**Domain I: People, Task 4** | Reading time: about 35 minutes, plus 30 minutes of practice
 
 A stakeholder is anyone who can affect your project, is affected by it, or believes they are. Projects are seldom stopped by a missing task. They are stopped by a person or group nobody engaged in time.
 
@@ -243,6 +243,127 @@ A resisting stakeholder may know something you do not. Listen, find the concern 
 
 **Ethics matter.** Influence is legitimate when you would be comfortable explaining your method to the person being influenced. PMI's Code of Ethics and Professional Conduct is built on responsibility, respect, fairness and honesty.
 
+### A worked stakeholder analysis
+
+A company is moving its warehouse to a new site with an automated picking system.
+
+| Stakeholder | Power | Interest | Current | Desired | Main concern | Action and owner |
+|---|---|---|---|---|---|---|
+| Operations director (sponsor) | High | High | Supportive | Leading | Peak season risk | Fortnightly decision session, project manager |
+| Warehouse pickers | Low | High | Resistant | Neutral | Job security | Honest briefings and retraining plan, HR lead |
+| Union representative | Medium | High | Neutral | Supportive | Consultation duties | Early formal consultation, HR lead |
+| Finance director | High | Low | Neutral | Supportive | Capital spend | Short monthly figures, finance analyst |
+| Local residents | Low | Medium | Unaware | Neutral | Night traffic | Notice and contact point, facilities lead |
+| Courier company | Medium | Medium | Unaware | Supportive | Loading times | Joint design review, logistics lead |
+
+Three lessons come from the table. Each action has a named owner. The desired level differs from person to person. And the pickers, with little formal power, carry the largest adoption risk.
+
+### Engagement is not communication
+
+Communication transfers understanding. Engagement gives people a part.
+
+| Level of involvement | What you promise |
+|---|---|
+| Inform | We will tell you |
+| Consult | We will listen and say what we did with your view |
+| Involve | We will work with you so your concerns shape options |
+| Collaborate | We will develop the solution together |
+| Empower | You decide |
+
+This spectrum follows the one published by the International Association for Public Participation. The damage comes from mismatch: inviting people to "collaborate" on something already decided costs more trust than plainly informing them.
+
+### When a stakeholder turns against you
+
+1. Stop defending and find out what changed. Attitudes usually move for a reason: a broken promise, a new manager, a rumour, a real effect discovered late.
+2. Meet, ideally in person, and listen fully.
+3. Separate what you can change, what you can mitigate and what you cannot.
+4. Make one specific commitment and keep it.
+5. Update the register, the engagement plan and, if needed, the risk register.
+
+### Engaging in adaptive work
+
+The product owner is a bridge to many stakeholders, but not a wall. Developers benefit from seeing users directly, and reviews work best when real users try the increment rather than watch slides. Invite feedback on working results, record it in the backlog and show at the next review what happened to it.
+
+A common anti-pattern is the **proxy chain**: a user tells a manager, who tells an analyst, who tells the product owner. Each link edits the message. Shorten the chain whenever you can.
+
+### Stakeholder fatigue
+
+Too many surveys, workshops and newsletters make people stop answering. Combine requests, ask only what you will use, and give something back each time you take someone's hour.
+
+| Question before inviting someone | If the answer is no |
+|---|---|
+| Is there something for them to decide or contribute? | Send a note |
+| Will their answer change anything? | Do not ask |
+| Have they been asked this already? | Reuse what they said |
+
+### Measuring whether engagement works
+
+| Indicator | What it suggests |
+|---|---|
+| Attendance by the right people | Relevance |
+| Questions and feedback received | Safety and interest |
+| Time from question to answer | Reliability |
+| Movement from current to desired level | Effect of actions |
+| Late objections | Gaps in earlier engagement |
+
+---
+
+### Case walkthrough: the clinic booking system
+
+*A private clinic group is introducing online booking across six sites. The sponsor is the chief operating officer. Six months in, one site manager refuses to take part in testing, doctors say they were never asked about appointment lengths, and patients with no internet access have complained to a local newspaper.*
+
+**Step 1: Identify.** Three groups need attention. The site manager is known but disengaged. The doctors were listed as "users" but never treated as a distinct group. Patients without internet access were missed: the team identified "patients" as one block.
+
+**Step 2: Analyze.**
+
+| Group | Power | Interest | Legitimacy and urgency | Current to desired |
+|---|---|---|---|---|
+| Site manager | High at that site | High, negative | Both | Resistant to supportive |
+| Doctors | High | Medium | Both | Neutral to supportive |
+| Offline patients | Low, rising through the press | High | Both | Resistant to neutral |
+
+**Step 3: Find the concern.** The manager's previous site rollout left reception doing double entry for months. Doctors fear fixed ten-minute slots. Offline patients fear losing telephone booking. None of these is opposition to online booking as such.
+
+**Step 4: Tailor and act.** Give the manager a named integration check and a say in the go-live date. Run a short working session with doctors on slot rules, with real diaries. Confirm publicly that telephone booking stays, if that is true; if it is not decided, take it to the sponsor before anyone promises it.
+
+**Step 5: Check.** Within a month, look for the manager attending, doctors commenting on a prototype and complaint volume. Update the register and add the press interest to the risk register.
+
+The mistake to avoid is treating all three with one newsletter.
+
+### Key terms
+
+| Term | Meaning |
+|---|---|
+| Stakeholder register | Record of stakeholders, their interests, influence and engagement |
+| Engagement plan | Actions for involving stakeholders effectively |
+| Salience | Priority judged by power, legitimacy and urgency |
+| Champion | A stakeholder who actively promotes the project |
+| Negative stakeholder | One who stands to lose or wants the project to fail |
+| Influence | Ability to affect decisions or behaviour, with or without authority |
+
+---
+
+### Commonly confused
+
+| Pair | The difference |
+|---|---|
+| Stakeholder register and engagement plan | Who they are and what they want, against what we will do with them |
+| Power and influence | Ability to impose, against ability to sway |
+| Engagement and communication | Giving people a part, against transferring understanding |
+| Resistant and neutral | Actively against, against neither for nor against |
+
+### Explain it in your own words
+
+Answer aloud before reading the model answer.
+
+**Why is identification repeated?** Because people join, leave and change position, and each phase or change can affect a group that was untouched before.
+
+**Why can a low-power group deserve close attention?** A legitimate, urgent claim can gain power through allies, law or publicity, and the group may be the one whose adoption decides success.
+
+**What makes a desired level of "neutral" sensible?** Some stakeholders only need not to obstruct. Pushing everyone to "leading" wastes effort and can irritate.
+
+---
+
 ### Worked scenarios
 
 **Scenario A.** *A regional manager skips every review, then rejects the result.* Find out why they did not attend. Offer a form of involvement that fits, such as a short monthly session, and confirm their expectations in writing. Update the engagement plan.
@@ -392,6 +513,42 @@ Which gap should worry the project manager **most**, given that the sponsor must
 | 3. Judge attention by power, legitimacy and urgency | R. Stakeholder engagement plan |
 | 4. Describe the actions for involving people | S. Stakeholder register |
 
+**Question 11.** A project manager invites residents to "design the solution together", but the design is already contracted. What is the main risk?
+
+- A. The meeting will run too long.
+- B. Residents will lose trust when they find their input cannot change the design.
+- C. The contract will lapse.
+- D. The residents will become team members.
+
+**Question 12.** A previously supportive department head has become hostile. What should the project manager do **first**?
+
+- A. Lower their rating in the register and reduce contact.
+- B. Ask the sponsor to overrule them.
+- C. Meet them to learn what has changed.
+- D. Send the original business case.
+
+**Question 13.** In an agile project, user needs reach developers through three intermediaries and features often miss the mark. What should be done?
+
+- A. Give developers and users more direct contact, such as joint reviews, with the product owner involved.
+- B. Add a fourth role to check the messages.
+- C. Ask users to write longer requirements.
+- D. Stop collecting user feedback.
+
+**Question 14.** Stakeholders have stopped answering the project's frequent surveys. What is the **best** response?
+
+- A. Make the surveys compulsory.
+- B. Send reminders daily.
+- C. Assume they are satisfied.
+- D. Reduce and combine requests, and show what earlier answers changed.
+
+**Question 15. (Choose two.)** A new regulator takes an interest in the project. Which actions come first?
+
+- A. Record the regulator and analyze its requirements and influence.
+- B. Wait for a formal audit.
+- C. Plan early engagement with a named owner.
+- D. Ask the team to avoid contact.
+- E. Remove features until it loses interest.
+
 ---
 
 ![ANSWERS AND EXPLANATIONS](../assets/answers.svg)
@@ -417,6 +574,16 @@ Which gap should worry the project manager **most**, given that the sponsor must
 **9: B and C.** Honesty and reliability build trust. A and D will be found out, and E breeds rumour.
 
 **10: 1-S, 2-P, 3-Q, 4-R.**
+
+**11: B.** The promised level of involvement must match reality.
+
+**12: C.** Find the cause before choosing a response. A and B deepen hostility, and D answers a question nobody asked.
+
+**13: A.** Shortening the chain reduces distortion. B lengthens it.
+
+**14: D.** This treats fatigue and closes the loop.
+
+**15: A and C.** Identify, analyze and engage. The others invite trouble.
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Plan and Manage Communication
 
-**Domain I: People, Task 8** | Reading time: about 30 minutes, plus 20 minutes of practice
+**Domain I: People, Task 8** | Reading time: about 35 minutes, plus 30 minutes of practice
 
 Communication is how a project stays one project. The aim is not to send information. It is to make sure the right people understand it in time to act.
 
@@ -230,6 +230,144 @@ Direct and indirect styles differ. "That may be difficult" can mean "no". Ask, g
 
 If no decision, problem-solving or connection is needed, send a note instead.
 
+### Building a communications plan: a worked example
+
+A company is moving 300 staff to a new office.
+
+| Audience | What they need | Method | Frequency | Sender | Feedback route |
+|---|---|---|---|---|---|
+| Sponsor | Cost, risks, decisions | Meeting and one page | Fortnightly | Project manager | Discussion |
+| All staff | Dates, what changes for them | Intranet page plus short email | Monthly, weekly near the move | Communications lead | Question form |
+| Team managers | Seating, their team's tasks | Briefing | Fortnightly | Project lead | Open session |
+| People with access needs | Specific arrangements | One-to-one | As needed | HR partner | Direct contact |
+| Landlord | Works schedule, permits | Formal letter and site meeting | Per contract | Facilities manager | Minutes |
+
+The plan states who sends each message. A message with no named sender is often not sent.
+
+### What goes wrong, and why
+
+| Symptom | Likely cause | Remedy |
+|---|---|---|
+| "Nobody told me" | Audience missed or wrong channel | Revisit stakeholder analysis |
+| Rumours | Silence or delay | Regular updates, including "no change yet" |
+| Unread reports | Not linked to any decision | Redesign around the reader |
+| Conflicting messages | Several sources | One source of truth and agreed spokesperson |
+| Questions repeated | No visible answers | Publish questions and answers |
+| Meetings multiply | No pull source | A board or page people trust |
+
+### Presenting numbers honestly
+
+Reports often use charts. Read and draw them with care.
+
+| Chart | Shows | Watch for |
+|---|---|---|
+| Burndown | Work remaining over time | Added scope hidden in a flat line |
+| Burnup | Work done against total scope | The clearest way to show scope change |
+| Cumulative flow diagram | Items in each state over time | A widening band means work is piling up |
+| Milestone chart | Key dates, plan against forecast | Dates moved without explanation |
+
+```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD','xyChart':{'plotColorPalette':'#616161,#009688'}}}}%%
+xychart-beta
+    title "Burnup: scope rose in week 4"
+    x-axis [W1, W2, W3, W4, W5, W6]
+    y-axis "Story points" 0 --> 140
+    line [100, 100, 100, 120, 120, 120]
+    bar [15, 32, 48, 61, 78, 92]
+```
+
+The line is total scope and the bars are completed work. The team delivered steadily; the finish moved because scope grew. A burndown alone could have made the team look slow.
+
+State what a figure means, against what it is compared and how certain it is. Never change the axis or the definition to make a trend look better.
+
+### Escalation
+
+An escalation is a communication with a purpose: someone with more authority must act. Make it complete:
+
+1. The situation in one sentence
+2. The impact and when it bites
+3. What has been tried
+4. Options and your recommendation
+5. The decision needed, from whom, by when
+
+**Worked example.** "The test environment will not be available until 14 May, two weeks late. System testing and the June release are at risk. We have asked operations to reprioritize and they cannot. Options are to rent an environment for a stated cost, or move the release two weeks. I recommend renting. I need your decision by Friday."
+
+### Meetings in agile delivery
+
+| Event | Communication purpose |
+|---|---|
+| Sprint planning | Agree why, what and how |
+| Daily Scrum | Developers inspect progress toward the Sprint Goal and adapt |
+| Sprint review | Show results to stakeholders and discuss what next |
+| Retrospective | Improve how the team works |
+
+The daily event is for the developers. It is not a status report to the project manager.
+
+### AI assistance in communication
+
+Drafting and summarizing tools can save time. A person remains responsible for accuracy, tone and confidentiality. Check names, dates and figures, and do not send what you have not read.
+
+---
+
+### Case walkthrough: the payroll change
+
+*A company is changing its pay date and payroll system. Finance wants a single announcement. Many employees are on shifts without work email. A union must be consulted. The sponsor asks for weekly status and the system supplier reports in its own format.*
+
+**Start with obligations.** Consultation duties and any notice period for changing pay dates come first, confirmed with HR and legal. These set the earliest date anything can be announced.
+
+**Plan by audience.**
+
+| Audience | Message | Method | Check |
+|---|---|---|---|
+| Union | Proposal and reasons | Formal meetings, written papers | Minutes agreed |
+| Office staff | New date, effect on them, help available | Email and intranet | Questions received |
+| Shift staff | The same facts | Team briefings at shift change, printed notice, text message | Supervisors report back |
+| Sponsor | Readiness, risks, decisions | One page weekly | Decisions recorded |
+| Supplier | Milestones and defects | Agreed template | Definitions matched |
+
+**Sequence.** Consult, then brief managers, then tell all staff on the same day, so that nobody hears it second-hand.
+
+**Offer a way to respond.** A change to pay affects rent and bills. Give a named contact and a published answer list, and take hardship cases to the sponsor.
+
+**Verify.** Before the change, sample employees: can they state the new pay date and what it means for their first month?
+
+The single email fails on three counts: it misses people without email, it ignores consultation and it offers no way to answer back.
+
+### Key terms
+
+| Term | Meaning |
+|---|---|
+| Communications management plan | Who needs what, when, how and from whom |
+| Push, pull, interactive | Three communication methods |
+| Information radiator | A visible, current display of status |
+| Feedback loop | Checking understanding and responding |
+| Threshold | A limit that triggers reporting or escalation |
+| Single source of truth | One agreed current version |
+
+---
+
+### Commonly confused
+
+| Pair | The difference |
+|---|---|
+| Communications plan and engagement plan | Information flow, against actions to involve people |
+| Status and forecast | Where we are, against where we expect to finish |
+| Risk report and issue report | What might happen, against what has happened |
+| Push and pull | Sent to you, against fetched by you |
+| Transparency and publishing everything | Accurate and accessible to those entitled, against ignoring confidentiality |
+
+### Explain it in your own words
+
+**Why is sending not the same as communicating?** The message may not arrive, may be decoded differently or may not be read. Only feedback or action shows that it was understood.
+
+**Why put decisions near the top of a report?** Senior readers often have little time. The part that needs them should not depend on their reaching page nine.
+
+**Why does the number of channels matter?** It grows much faster than the team. Larger groups need deliberate structure, such as smaller teams and clear sources of truth.
+
+**When should you break the reporting calendar?** When a threshold is crossed, a legal time limit applies or a decision cannot wait for the next meeting.
+
+---
+
 ### Worked scenarios
 
 **Scenario A.** *A new stakeholder asks for weekly detailed updates not in the plan.* Ask what they need to do with the information, agree a suitable form and frequency, and update the plan.
@@ -381,6 +519,41 @@ What is the best change?
 | 3. Pull communication | R. Information absorbed by working in the same space |
 | 4. Osmotic communication | S. Green on the surface, red underneath |
 
+**Question 11.** A burndown chart looks flat for two weeks although the team finished many items. Stakeholders think work has stopped. Which chart would explain this **best**?
+
+- A. A burnup chart showing completed work and total scope
+- B. A network diagram
+- C. An organization chart
+- D. A fishbone diagram
+
+**Question 12.** A cumulative flow diagram shows the "in testing" band widening steadily. What does it suggest?
+
+- A. Testing is ahead of demand.
+- B. Scope has been removed.
+- C. Work is accumulating in testing, a likely bottleneck.
+- D. The team has finished.
+
+**Question 13.** A project manager needs a sponsor's decision on a blocker. Which message is **best**?
+
+- A. "Things are difficult with the environment."
+- B. "Please see the attached forty-page log."
+- C. "We may be late. Thoughts?"
+- D. A short statement of the issue, impact, options, recommendation, decision needed and date.
+
+**Question 14.** Managers attend the Daily Scrum and developers now report to them one by one. What should be done?
+
+- A. Cancel the event.
+- B. Restore its purpose as the developers' planning event and give managers another way to see progress.
+- C. Make the report longer.
+- D. Let managers run it.
+
+**Question 15.** During an organizational change, there is no news for several weeks and rumours spread. What should the project manager recommend?
+
+- A. Wait until everything is decided.
+- B. Deny all rumours.
+- C. Communicate regularly what is known, what is not yet decided and when the next update comes.
+- D. Forbid discussion.
+
 ---
 
 ![ANSWERS AND EXPLANATIONS](../assets/answers.svg)
@@ -406,6 +579,16 @@ What is the best change?
 **9: B and D.** Accurate, useful and decision-focused. Omission and delay mislead governance.
 
 **10: 1-Q, 2-S, 3-P, 4-R.**
+
+**11: A.** A burnup separates progress from scope change.
+
+**12: C.** A growing band means items enter faster than they leave.
+
+**13: D.** It gives the decision maker everything needed to act.
+
+**14: B.** The event belongs to the developers.
+
+**15: C.** Regular, honest updates leave less room for invention.
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Align Stakeholder Expectations
 
-**Domain I: People, Task 5** | Reading time: about 25 minutes, plus 20 minutes of practice
+**Domain I: People, Task 5** | Reading time: about 35 minutes, plus 30 minutes of practice
 
 Engagement gets people to the table. Alignment gets them to expect the same project. An expectation is what someone believes will happen, whether or not anyone promised it.
 
@@ -205,6 +205,143 @@ A facilitator who has a strong stake in the outcome should say so, or ask someon
 - Revisit the "won't have" list; some items may become sensible later.
 - Ask at each review, "What are you now expecting that you were not before?"
 
+### Categorizing in practice: a worked example
+
+A town is replacing its waste collection service with new routes, new bins and a reporting app.
+
+| Stakeholder | Position | Relationship to result | Attitude | What kind of attention |
+|---|---|---|---|---|
+| Elected committee | Internal | Funds it | Champion | Decisions and public risk |
+| Collection crews | Internal | Operate it | Sceptic | Involvement in route design |
+| Residents | External | Use it, bear effects | Neutral | Clear information, easy feedback |
+| Housing managers | External | Use it | Unaware | Early consultation on bin space |
+| App supplier | External | Builds it | Supporter | Contract and backlog |
+
+One person can hold two places. A crew member who also lives in the town is an operator and a user, and may answer differently in each role. Ask which role is speaking.
+
+### Expectations hide in assumptions
+
+Most mismatched expectations come from an assumption nobody said aloud.
+
+| Stated | Assumed by one party | Assumed by another |
+|---|---|---|
+| "Training will be provided" | A week in a classroom | A short video |
+| "The data will be migrated" | All history | Last two years |
+| "Phase one in June" | Fully working in June | Pilot starts in June |
+| "Support is included" | Around the clock | Office hours |
+
+A useful habit is the **example test**. For each important promise ask, "Give me an example of what you expect to happen on a normal day, and on a bad one." Concrete examples expose differences that agreement on abstract words conceals.
+
+### Requirements workshops and prototypes
+
+A **user story** records who wants what and why: *As a resident, I want to report a missed collection so that it is picked up without phoning.* Its conditions of satisfaction turn expectation into something testable.
+
+**Prototypes** work because people find it easier to correct something than to describe it. A paper sketch can reveal a disagreement that twenty pages of text did not. Say clearly what a prototype is not, or it will create a new expectation that the finished product already exists.
+
+**Story mapping**, popularized by Jeff Patton, lays activities out in order along the top and features beneath them by priority. A line drawn across the map shows what the first release will and will not include, which makes it an excellent alignment tool.
+
+### Aligning expectations about uncertainty
+
+People can agree on features and still disagree about certainty.
+
+| Statement type | Meaning | How to say it |
+|---|---|---|
+| Commitment | We will do this | "The statutory report will be live on 1 April." |
+| Forecast | Our current best view | "We expect route changes between May and July." |
+| Aspiration | We hope to | "We would like to add bulky-item booking later." |
+
+Label them. Estimates early in a project carry wide ranges that narrow as the team learns, often drawn as the **cone of uncertainty**. A single date quoted at the start will be heard as a promise.
+
+### Trade-off sliders
+
+A quick way to align leaders is to ask them to rank what may flex. Only one item can be fixed hardest.
+
+| Dimension | Fixed | Some flexibility | Most flexible |
+|---|---|---|---|
+| Date | X | | |
+| Budget | | X | |
+| Scope | | | X |
+| Quality | X | | |
+
+The conversation about the table is the valuable part. A sponsor who insists that all four are fixed has not yet faced the trade-off, and the project manager's job is to show what that would cost.
+
+### Mentoring in more depth
+
+A good mentoring arrangement has a light structure.
+
+| Stage | What happens |
+|---|---|
+| Agree | Goals, how often to meet, confidentiality, how to end |
+| Explore | Real situations from the person's work |
+| Stretch | A task slightly beyond current comfort, with support |
+| Reflect | What happened, what was learned |
+| Close | Review progress, and part or renew |
+
+**Reverse mentoring**, where a junior person mentors a senior one on a skill or a perspective, is also useful.
+
+Watch for three failures: the mentor who only tells war stories, the mentor who solves every problem, and the meeting that is always postponed. The measure of success is that the person needs less help.
+
+Opportunities also run outward. A project manager can offer mentoring to people in operations or a partner organization who will carry the work forward, which builds understanding and sets realistic expectations at the same time.
+
+---
+
+### Case walkthrough: the loyalty programme
+
+*A retail chain is building a loyalty programme. Marketing expects personalised offers at launch. Legal expects minimal data collection. Store managers expect no extra steps at the till. The chief executive has told investors it will launch before the holiday season. A junior product analyst is handling the workshops.*
+
+**Categorize.** The chief executive funds and champions. Marketing and legal are internal with strong influence. Store managers operate the result. Customers use it and have not been asked.
+
+**Elicit.** Ask each for examples. Marketing's "personalised" means offers based on purchase history. Legal's "minimal" allows purchase history if customers consent. The store managers' "no extra steps" means a scan of no more than a few seconds. What sounded like a three-way conflict is narrower than it looked.
+
+**Surface the hidden item.** The public date. Ask what "launch" means to investors: all stores, or a first group?
+
+**Facilitate.**
+
+| Must | Should | Could | Won't, this time |
+|---|---|---|---|
+| Consent and points collection | Simple history-based offers | App wallet | Real-time individual pricing |
+| Till scan in a few seconds | Store reporting | Partner rewards | |
+
+**Decide and record.** The chief executive accepts a first release in pilot stores before the season, with the wording of the public statement adjusted accordingly.
+
+**Grow the analyst.** Before the workshop, agree one skill to practise, such as handling a dominant participant. Afterwards, ask what worked before offering your view.
+
+### Key terms
+
+| Term | Meaning |
+|---|---|
+| Expectation | What a stakeholder believes will happen |
+| MoSCoW | Must, should, could, won't prioritization |
+| Affinity diagram | Grouping many ideas by natural relationship |
+| Nominal group technique | Individual idea generation, sharing, discussion and ranking |
+| Delphi technique | Anonymous expert input over several rounds |
+| Fist of five | Quick consensus check on a zero-to-five scale |
+| Mentoring | Development through a longer relationship drawing on experience |
+
+---
+
+### Commonly confused
+
+| Pair | The difference |
+|---|---|
+| Alignment and agreement | A shared picture that people support, against a yes in a meeting |
+| Consensus and unanimity | Everyone can support it, against everyone prefers it |
+| Should have and could have | Important but not vital this time, against desirable if capacity allows |
+| Prototype and increment | A model to learn from, against usable product |
+| Mentor and line manager | Development without appraisal, against responsibility for performance |
+
+### Explain it in your own words
+
+**Why state exclusions?** People fill silence with their own assumptions. A visible "won't have" list stops them expecting what will not come, and gives a place to record ideas for later.
+
+**Why write before discussing?** The first opinion spoken anchors the rest, especially when it comes from someone senior. Writing first preserves the differences you need to see.
+
+**Why is mentoring part of a project manager's work?** People who grow take on more, reduce single points of failure and understand the project well enough to set realistic expectations for others.
+
+**When is a vote the wrong tool?** When the losing group must still make the result work, or when a serious objection may point to a real risk. Explore the objection first.
+
+---
+
 ### Worked scenarios
 
 **Scenario A.** *Two departments each believe their items are first in the release.* Bring them together with the product owner or sponsor, order the work against value and objectives, and publish one roadmap.
@@ -354,6 +491,41 @@ What should the facilitator do?
 | 3. Options | R. What would success look like for you? |
 | 4. Will | S. What has happened so far? |
 
+**Question 11.** A sponsor states that date, budget, scope and quality are all fixed, while estimates show they cannot all be met. What should the project manager do?
+
+- A. Accept and hope estimates were pessimistic.
+- B. Show the consequences and help the sponsor choose what can flex.
+- C. Silently reduce quality.
+- D. Refuse to plan until one is removed.
+
+**Question 12.** A project manager shows a clickable mock-up and stakeholders start asking when they can begin using it next week. What should have been done?
+
+- A. Avoid prototypes altogether.
+- B. Show the mock-up only to developers.
+- C. Explain clearly what the prototype is for and what is not yet built.
+- D. Deliver the mock-up as the product.
+
+**Question 13.** Two groups agree that "data will be migrated" but later disagree about how much. Which practice would have exposed this earlier?
+
+- A. Asking each group for concrete examples of what they expect
+- B. Holding a shorter meeting
+- C. Increasing the number of signatures
+- D. Removing the statement
+
+**Question 14.** A stakeholder quotes an early rough estimate as a firm delivery date. What should the project manager do?
+
+- A. Adopt the date as a commitment.
+- B. Stop estimating.
+- C. Tell others the stakeholder is mistaken.
+- D. Clarify privately that it is a forecast with a range, and agree how updates will be shared.
+
+**Question 15.** Which is the clearest sign that a mentoring relationship is succeeding?
+
+- A. The person asks the mentor to decide more often.
+- B. Meetings become longer.
+- C. The person handles similar situations with growing independence.
+- D. The mentor writes the person's plans.
+
 ---
 
 ![ANSWERS AND EXPLANATIONS](../assets/answers.svg)
@@ -379,6 +551,16 @@ What should the facilitator do?
 **9: B.** It develops the person and protects the work.
 
 **10: 1-R, 2-S, 3-P, 4-Q.**
+
+**11: B.** Make the trade-off visible and let the right person decide.
+
+**12: C.** A prototype shapes expectations, so frame it.
+
+**13: A.** Examples reveal hidden assumptions.
+
+**14: D.** Correct the expectation with care and set a rhythm for updates.
+
+**15: C.** Growing independence is the aim.
 
 ---
 

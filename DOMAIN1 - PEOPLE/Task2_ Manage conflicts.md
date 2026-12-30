@@ -2,7 +2,7 @@
 
 # Manage Conflicts
 
-**Domain I: People, Task 2** | Reading time: about 30 minutes, plus 20 minutes of practice
+**Domain I: People, Task 2** | Reading time: about 35 minutes, plus 30 minutes of practice
 
 Conflict is not proof that a project is failing. It usually shows that people care and that a decision matters. Your job is not to remove disagreement but to keep it about the work, and to turn it into a better decision.
 
@@ -278,6 +278,54 @@ Three points to remember:
 
 ---
 
+### Negotiating a resolution
+
+Much conflict work is negotiation, even inside one team. Fisher and Ury's approach, often called principled negotiation, rests on four moves.
+
+| Move | In practice |
+|---|---|
+| Separate the people from the problem | Acknowledge frustration, then put the problem on the table where both can look at it |
+| Focus on interests, not positions | Ask what the demand protects |
+| Invent options for mutual gain | Generate before judging |
+| Use objective criteria | Standards, data, contract terms, test results |
+
+Two ideas help you prepare. Your **BATNA** is what you will do if talks fail. The **zone of possible agreement** is the overlap between the least one side will accept and the most the other will give. If there is no overlap, more talking about the same terms will not create one; change the options or escalate.
+
+**Worked example.** A testing lead wants ten days. The release manager offers five. Splitting the difference gives seven and a half, which may satisfy neither interest. Ask what each protects. The tester fears an undetected payment defect; the manager fears missing a marketing event. A better option: test payment flows fully in seven days, release other functions behind a feature switch, and agree the criteria that would stop the launch.
+
+### Emotions and difficult conversations
+
+People rarely reason well while they feel attacked.
+
+1. **Choose the moment and place.** Private, unhurried, not at the end of a long day.
+2. **State the purpose** and your good intent.
+3. **Describe what you observed**, without labels.
+4. **Ask and listen.** Paraphrase until the other person says, "Yes, that is it."
+5. **Agree one next step** and a time to check it.
+
+If voices rise, pause: "This matters and we are not at our best. Can we continue at two o'clock?" That is deliberate withdrawal, not avoidance, because it has a return time.
+
+Daniel Goleman's emotional intelligence domains apply directly: notice your own reaction, manage it, read the others and then act on the relationship.
+
+### When conflict is healthy
+
+Teams that never disagree may be missing risks. Patrick Lencioni's model of team dysfunctions places **fear of conflict** just above absence of trust, because people who will not argue about ideas rarely commit to decisions.
+
+| Healthy | Unhealthy |
+|---|---|
+| About ideas, data and trade-offs | About character and motives |
+| Open, in the agreed forum | In side channels |
+| Ends in a decision | Recurs without end |
+| People speak to each other | People speak about each other |
+
+Your aim is not the lowest possible level of conflict. It is the highest level of honest disagreement the team can use well.
+
+### Conflict in remote and mixed teams
+
+Distance removes tone. A short message written in a hurry reads as contempt. Set a rule that a disagreement goes to a live call after two or three written exchanges, keep decisions in one shared log and give people who work in a second language time to prepare.
+
+---
+
 ### Worked scenarios
 
 **Scenario A.** *Two senior designers have argued about a layout for a week. Both send you long emails.* Do not reply with a ruling. Speak with each, agree the question to be answered and the criteria, then bring them together. The exam rewards a direct, facilitated conversation over a written verdict.
@@ -433,6 +481,42 @@ What should happen in week 5?
 | 3. A major design issue with time to work on it | R. Smooth |
 | 4. A legal breach is happening now | S. Withdraw |
 
+**Question 11.** Two leads have agreed to "split the difference" on testing time, but both remain unhappy and the dispute returns. What should the project manager do?
+
+- A. Explore what each lead is trying to protect and look for options that serve both.
+- B. Insist the compromise stands.
+- C. Average the dates again.
+- D. Remove one lead from the decision.
+
+**Question 12.** During a heated meeting, two members begin attacking each other's motives. What is the **best** immediate action?
+
+- A. Let it run so that feelings are released.
+- B. Take a vote on the disputed point.
+- C. Pause the discussion, restate the ground rules and agree when to continue.
+- D. End the project phase.
+
+**Question 13.** A team has had no visible disagreement for months, yet defects show that several members had doubts they never raised. What should the project manager do?
+
+- A. Praise the team for its harmony.
+- B. Invite dissent openly and respond well when someone raises it.
+- C. Add more sign-off signatures.
+- D. Ask the sponsor to attend every meeting.
+
+**Question 14. (Choose two.)** Which criteria are most useful as objective standards in a dispute over a design?
+
+- A. Measured performance from a prototype
+- B. The seniority of each designer
+- C. An applicable technical standard
+- D. Who spoke first
+- E. Which option the loudest person prefers
+
+**Question 15.** A distributed team's written thread about an interface has grown hostile. What should the project manager do first?
+
+- A. Delete the thread.
+- B. Escalate to both functional managers.
+- C. Ask everyone to stop discussing the interface.
+- D. Arrange a live conversation with those involved.
+
 ---
 
 ![ANSWERS AND EXPLANATIONS](../assets/answers.svg)
@@ -458,6 +542,16 @@ What should happen in week 5?
 **9: D.** Co-ownership restores commitment. A repeats information, B forces disclosure and C removes ownership.
 
 **10: 1-S, 2-R, 3-P, 4-Q.**
+
+**11: A.** A compromise that leaves both interests unmet tends to reopen. B and C repeat it, and D removes knowledge without resolving anything.
+
+**12: C.** A short, purposeful pause protects people and keeps the issue alive. A does harm, B settles nothing about behaviour and D is absurdly disproportionate.
+
+**13: B.** Silence was hiding risk. Safety has to be built by invitation and response.
+
+**14: A and C.** Both are independent of who is arguing.
+
+**15: D.** Tone is restored faster in a richer channel. A hides the record, B escalates early and C leaves the problem.
 
 ---
 

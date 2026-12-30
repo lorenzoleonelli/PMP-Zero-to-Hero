@@ -2,7 +2,7 @@
 
 # Help Ensure Knowledge Transfer
 
-**Domain I: People, Task 7** | Reading time: about 25 minutes, plus 20 minutes of practice
+**Domain I: People, Task 7** | Reading time: about 35 minutes, plus 30 minutes of practice
 
 Every project depends on things that somebody knows. Some are written down. The most valuable often are not. Your job is to find what matters, get it out of single heads and into the team, and keep it moving after the project ends.
 
@@ -193,6 +193,146 @@ Tools can transcribe interviews, summarize records and help people search a repo
 
 The column that matters most is **evidence of transfer**.
 
+### Data, information, knowledge
+
+A common ladder helps separate what a repository holds from what people can do.
+
+| Level | Meaning | Example |
+|---|---|---|
+| Data | Raw facts | 14 failed deployments |
+| Information | Data in context | Most failures happen on Fridays |
+| Knowledge | Understanding that guides action | Friday releases skip a check because the reviewer is away |
+| Wisdom | Judgement about what to do | Change the review rota rather than ban Fridays |
+
+Storing data is not managing knowledge. Ask of every record: who will act differently because of it?
+
+### Running a knowledge audit
+
+1. **List the critical activities** of the project and of the future operation.
+2. **For each, name who knows** how to do it.
+3. **Note where it is recorded**, if anywhere, and whether the record is current.
+4. **Rate the impact** of losing it and the likelihood of losing it.
+5. **Plan transfer** for the highest scores first.
+
+**Worked example.**
+
+| Activity | Holders | Recorded? | Impact | Chance of loss | Score |
+|---|---|---|---|---|---|
+| Year-end reconciliation | 1 | Partly | 5 | 4 | 20 |
+| User account setup | 4 | Yes | 3 | 2 | 6 |
+| Legacy report changes | 1 | No | 4 | 3 | 12 |
+
+Scores are impact multiplied by likelihood, each from 1 to 5. Start with year-end reconciliation.
+
+### Writing things people will use
+
+| Weak record | Useful record |
+|---|---|
+| "Communicate better with suppliers" | "Confirm delivery dates in writing two weeks ahead; the buyer owns this" |
+| "Testing was rushed" | "Test environment arrived three weeks late; order it at project start" |
+| "System unstable" | "Service restarts after the nightly import exceeds 2 GB; split the file" |
+
+A good lesson records the **situation, what happened, why, the recommendation and where it applies**. It has an owner who turns it into a change: a checklist item, a template line, a test or a training step.
+
+### Lessons from earlier work
+
+Knowledge transfer also flows **into** your project. Before planning, read relevant lessons, talk to people who did similar work and look at the organization's repository. These are **organizational process assets**: templates, procedures and historical information your organization makes available. At the end, you return the favour by updating them.
+
+A **peer assist** invites experienced people from elsewhere to help a team *before* it starts a difficult piece of work. It is often the cheapest transfer of all.
+
+### Onboarding
+
+New joiners are a test of your knowledge environment.
+
+| First days | First weeks | First months |
+|---|---|---|
+| Purpose, vision, people, access | A small real task with a partner | Ownership of a piece of work |
+| Working agreements | How decisions are made | Feedback on the onboarding itself |
+
+Ask the newest member what was confusing. They can still see the gaps that everyone else has stopped noticing.
+
+### Knowledge across organizations
+
+Partners and suppliers may hesitate to share, for commercial reasons. Settle what must be shared in the agreement, protect confidential material, and share only what is needed. When a supplier's work ends, check that knowledge has moved **before** the final payment, where the contract allows.
+
+### Keeping knowledge alive
+
+Records decay. Give each important document an owner and a review date, remove or mark outdated versions, and link records to where people work, such as inside the ticket or beside the code. One current source is better than five that disagree.
+
+### Measuring transfer
+
+| Measure | What it shows |
+|---|---|
+| Tasks with at least two capable people | Resilience |
+| Faults resolved by operations without the project team | Real handover |
+| Time for a newcomer to complete a first task | Quality of onboarding |
+| Lessons turned into process changes | Learning, not filing |
+
+### A short case
+
+A software supplier delivers a system and offers a two-hour demonstration as "training". A better plan asks support staff to resolve seeded faults with the supplier watching, records the sessions, keeps a shared list of open questions and closes the support period only when the team solves three real incidents unaided. It costs more days and removes months of dependence.
+
+---
+
+### Case walkthrough: the closing support team
+
+*A company is moving its customer support from an outsourced provider to an in-house team in four months. The provider's agents resolve many problems with workarounds that are not written anywhere. The new team has not been hired in full.*
+
+**Identify.** Ticket history shows the most frequent and most costly problem types. Twenty types account for most contacts. For several, the recorded resolution is just "fixed". Those are the critical, fragile items.
+
+**Check the contract.** What must the provider hand over, by when, and is there any incentive? Raise gaps with procurement now, while there is still time to negotiate.
+
+**Gather.** Combine methods.
+
+| Knowledge | Method |
+|---|---|
+| Frequent workarounds | Recorded sessions of provider agents solving live cases |
+| Escalation judgement | Scenario interviews: "When do you stop trying and pass it on?" |
+| Customer quirks | Short notes attached to the account record |
+| System procedures | Updated articles, tested by a new hire |
+
+**Foster.** The provider's staff are losing this work and have little reason to help. Treat them with respect, be honest about the timeline, include transfer time in the agreement and recognize individuals who teach well.
+
+**Prove it.** Phase the handover. The new team takes simple cases first with the provider watching, then harder ones. Closure happens when the new team meets the agreed resolution rate on its own.
+
+**Plan the risk.** If hiring runs late, what is the fallback? An extension option in the contract is cheaper to arrange before it is needed.
+
+### Key terms
+
+| Term | Meaning |
+|---|---|
+| Explicit knowledge | Knowledge that can be written or recorded |
+| Tacit knowledge | Skill and judgement held through experience |
+| Organizational process assets | Templates, procedures and historical information |
+| Lessons learned register | Record of lessons and actions during a project |
+| Peer assist | Experienced people help a team before it starts |
+| Community of practice | People sharing a craft and learning together |
+| Bus factor | How many absences would stop the work |
+
+---
+
+### Commonly confused
+
+| Pair | The difference |
+|---|---|
+| Knowledge transfer and documentation | Receivers become able, against something is written |
+| Lessons learned and retrospective | A record used across the project and beyond, against a team event that improves its own way of working |
+| Shadowing and pairing | Watching the work, against doing it together |
+| Training and coaching | Building a defined skill, against improving performance through guided reflection |
+| Repository and community of practice | Where content is stored, against people who learn from each other |
+
+### Explain it in your own words
+
+**Why not capture everything?** Capture costs time and unread material hides the important items. Choose by impact and by how easily the knowledge could be lost.
+
+**Why does fear block transfer?** If people believe that being the only one who knows protects their job, sharing looks like a threat. Recognition, honesty and a visible next role change that calculation.
+
+**When is transfer complete?** When the receivers can perform the work, including the awkward cases, without the previous holder.
+
+**What should happen to a lesson after it is recorded?** Someone turns it into a change in a process, template, checklist or training, and checks that it is used.
+
+---
+
 ### Worked scenarios
 
 **Scenario A.** *A contractor's contract ends next month and only they can configure the system.* Start paired work now, make documentation and demonstration deliverables, and record the risk.
@@ -343,6 +483,41 @@ Which should be addressed first?
 | 3. Several documents are organized into one guide | R. Socialization |
 | 4. A trainee practises with the guide until it is instinct | S. Externalization |
 
+**Question 11.** A lessons register holds hundreds of entries such as "improve planning", and the same problems recur. What should change?
+
+- A. Collect even more entries.
+- B. Record causes and specific actions with owners, and build them into processes and templates.
+- C. Delete the register.
+- D. Review it only at closure.
+
+**Question 12.** Before starting a difficult data migration, what is a **good** way to gain knowledge from others in the organization?
+
+- A. Wait for problems and then ask.
+- B. Ask the team to work it out alone.
+- C. Arrange a peer assist with people who have done similar migrations and review their lessons.
+- D. Copy an unrelated project plan.
+
+**Question 13.** A supplier's contract ends in two weeks and the support team has attended only a slide presentation. What is the **greatest** concern?
+
+- A. There is no evidence that the team can operate and support the system.
+- B. The slides may be too long.
+- C. The supplier will send a final invoice.
+- D. The team attended in person.
+
+**Question 14.** Which measure **best** shows that dependence on one person has reduced?
+
+- A. The number of pages written
+- B. The number of meetings held
+- C. The size of the repository
+- D. The number of critical tasks that at least two people can perform
+
+**Question 15.** A new team member says the onboarding material is confusing and partly wrong. What should the project manager do?
+
+- A. Tell them to ask less.
+- B. Treat it as useful feedback and assign an owner to correct the material.
+- C. Wait for a second complaint.
+- D. Remove the onboarding material.
+
 ---
 
 ![ANSWERS AND EXPLANATIONS](../assets/answers.svg)
@@ -368,6 +543,16 @@ Which should be addressed first?
 **9: B.** Recognition, involvement and protected time.
 
 **10: 1-R, 2-S, 3-P, 4-Q.**
+
+**11: B.** A lesson is learned when behaviour or process changes.
+
+**12: C.** Transfer before the work starts is the cheapest.
+
+**13: A.** Attendance is not capability.
+
+**14: D.** It measures resilience directly.
+
+**15: B.** Newcomers see gaps that others no longer notice.
 
 ---
 
