@@ -277,6 +277,98 @@ A short value statement in each status report keeps the question alive: what is 
 
 ---
 
+### Why value slips away
+
+Projects rarely lose value in one dramatic moment. It leaks.
+
+| Leak | Sign | Response |
+|---|---|---|
+| The need changed | Stakeholders stop attending reviews | Revisit the business case |
+| Benefits depend on behaviour nobody planned | "They will just use it" | Add adoption work |
+| Scope trimmed until useless | What remains serves no user | Check the minimum that still delivers |
+| Delay erodes the advantage | A window or season will be missed | Compare cost of delay with other options |
+| Running costs ignored | Operations cannot afford it | Life-cycle view |
+
+### Adoption is part of value
+
+A delivered system that people avoid produces no benefit. Plan for adoption as deliberately as for construction: involve users early, train at the point of need, support the first weeks and measure use. **ADKAR**, a model from Prosci, lists what an individual needs in order to change: awareness, desire, knowledge, ability and reinforcement. If people know how but do not want to, more training will not help.
+
+### Cost of delay
+
+Cost of delay asks what is lost for each week something is not available: revenue not earned, cost not saved, penalty incurred or opportunity missed.
+
+**Example.** Feature A saves 4,000 a week and takes four weeks. Feature B saves 3,000 a week and takes one week. One team does them in turn.
+
+| Order | Delay cost while waiting |
+|---|---|
+| A then B | B waits 5 weeks in total: 15,000. A waits 4 weeks: 16,000. Total 31,000 |
+| B then A | B waits 1 week: 3,000. A waits 5 weeks: 20,000. Total 23,000 |
+
+Doing the smaller, quick item first loses less, even though A is worth more each week. This is the reasoning behind weighted shortest job first.
+
+### Value and risk together
+
+Early work can buy information as well as features. If the largest uncertainty is whether customers will trust an online identity check, test that first, even though a profile page would be easier to show. A backlog ordered only by visible value can postpone the discovery that the whole idea fails.
+
+### Who decides when value is disputed
+
+| Level | Decides |
+|---|---|
+| Team | How to build |
+| Product owner | What comes next within the product |
+| Sponsor | Whether the investment still makes sense |
+| Portfolio or governance | Which investments continue |
+
+The project manager supplies evidence to each and keeps the question at the right level.
+
+### Value in predictive projects
+
+A bridge cannot be released in halves, yet value thinking still applies. Phase the works so that a temporary route opens early. Sequence to reduce disruption. Use value engineering, which looks for ways to provide the same function at lower life-cycle cost, without reducing what users need. Review the business case at every gate.
+
+---
+
+### Judgement drills: value
+
+**The favourite feature.** A sponsor wants an animated welcome screen first. Ask what it is meant to achieve and compare it openly with the items it would delay. The sponsor may still choose it. Your duty is to make the trade visible.
+
+**The finished but unused.** A new expenses tool is live and most staff still email spreadsheets. Do not report success. Find out why through observation and questions, then address the barrier, whether it is usability, habit, access or an unmet need.
+
+**The shrinking case.** Halfway through, the forecast benefit has fallen by half because a policy changed. Update the business case and put continue, change and stop options to the sponsor. Waiting for the next gate may waste a quarter's spending.
+
+**The early release that hurts.** A team wants to release a payment feature with a known error that affects a few customers. Value is not only speed. Money errors damage trust and may breach rules. Fix first, or release a narrower slice that avoids the fault.
+
+**The benefit with no data.** The plan promises "improved collaboration". Ask what people would do differently and measure that: fewer duplicated files, faster approval, fewer meetings to reconcile versions. If nothing observable can be named, the benefit is not yet defined.
+
+**Two good projects.** One has a higher NPV; the other meets a legal deadline. Compliance with a deadline may be a constraint that comes before comparison. Fund the obligation in its least costly adequate form, then compare the rest.
+
+**The loud customer.** One large client demands features that few others want. Weigh that client's importance against the wider market, show both and let the product owner decide, informed by strategy.
+
+**The last tenth.** The remaining backlog holds only low-value items and the budget is not exhausted. It can be right to finish early and release the money. Spending everything is not an objective.
+
+---
+
+### Extended example: value across a year
+
+A regional clinic network funds a project to reduce missed appointments, which run at 14%.
+
+**Value components.** Patients want easy rescheduling. Clinicians want full lists. Finance wants the cost of empty slots reduced. The equality lead wants to be sure that people without smartphones are not disadvantaged.
+
+**Measures and baseline.** Missed appointment rate by clinic and by patient group, recorded for three months before any change. Target: 9% within six months of rollout.
+
+**Options.** Text reminders are cheap and quick. Online rescheduling takes longer. A predictive model to overbook is expensive and carries fairness risk.
+
+**Order.** Reminders first, in two clinics. They test the largest assumption, that people miss appointments because they forget.
+
+**What happens.** The rate falls to 11%. Follow-up calls show many of the remaining misses are people who knew about the appointment and could not get there. The assumption was partly right.
+
+**Respond.** Online and telephone rescheduling moves up. The predictive model moves down and may never be built. A transport problem appears that software cannot solve, and it is passed to the sponsor as information, not absorbed silently into the project.
+
+**Demonstrate.** Each month the report shows the rate by group against baseline, the cost to date and what was learned. In month eight the rate is 9.4%. The remaining work would cost more than it is likely to recover, and the team recommends stopping and handing monitoring to operations.
+
+Stopping short of the full plan, with the benefit nearly achieved, is a success.
+
+---
+
 ### Case walkthrough: the archive
 
 *A county archive will digitize records over three years. The original plan opens the online search when everything is scanned. Funding is reviewed each year.*

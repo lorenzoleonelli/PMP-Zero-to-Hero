@@ -290,6 +290,110 @@ Trace in both directions. **Forward**, from need to design to test, shows that n
 
 ---
 
+### Scope in depth: finding the need behind the request
+
+People usually ask for solutions. "We need a dashboard." "Add a button." "Buy a second printer." Your job, with the team and product owner, is to find the need underneath, because the need can often be met better.
+
+| Request | Question to ask | Possible real need |
+|---|---|---|
+| "A monthly report" | What do you decide with it? | An alert when a figure crosses a limit |
+| "A bigger meeting room" | When is it short? | A better booking system |
+| "An export to spreadsheet" | What happens to the file next? | A calculation the system could do |
+
+This is not permission to overrule the stakeholder. You test your understanding, offer options and let the person with authority choose.
+
+### Root causes of weak scope
+
+| Cause | What happens later | Prevention |
+|---|---|---|
+| A stakeholder group missed | Late, expensive requirements | Stakeholder analysis before elicitation |
+| Solution written as need | Wrong product built correctly | Ask why |
+| No exclusions | Endless "I assumed" | An explicit out-of-scope list |
+| Untestable wording | Disputes at acceptance | Measurable criteria |
+| No owner for requirements | Conflicts never settle | Named decision maker |
+| Signed but not understood | Surprise at first demonstration | Walk-throughs and prototypes |
+
+### Conflicting requirements
+
+Conflicts are normal: one group wants speed and another wants checks. Surface the conflict, restate both needs, look for a design that serves both and, if a choice remains, take it to whoever has authority over priorities, with the consequences of each option. Do not settle it silently by building what the more senior or more frequent voice asked for.
+
+### Scope and the other constraints
+
+Scope, schedule, cost, quality, resources and risk push against one another. Adding scope without touching anything else usually means quality or people pay.
+
+| Change to scope | Ask what moves |
+|---|---|
+| Add a deliverable | Date, budget, or what is removed |
+| Remove a deliverable | Which benefits fall, which contracts change |
+| Raise a standard | Test effort, rework risk, lead time |
+
+In agile delivery with fixed time and team, adding an item means something of similar size moves down the backlog.
+
+### A requirements example from start to finish
+
+*A library wants self-service returns.*
+
+| Step | Result |
+|---|---|
+| Business requirement | Free two staff hours a day |
+| Observation | Staff spend time clearing damaged and reserved items by hand |
+| Stakeholder need | Borrowers want a receipt; staff want reserved books separated |
+| Functional requirement | The machine identifies reserved items and directs them to a separate bin |
+| Non-functional | A return takes under 20 seconds; usable from a wheelchair |
+| Transition | Staffed returns remain for six weeks |
+| Exclusion | Payment of fines |
+| Acceptance | 50 consecutive test returns routed correctly |
+
+Notice that observation revealed the reserved-item problem, which no one had mentioned.
+
+### Scope reviews in agile delivery
+
+**Backlog refinement** splits, clarifies and estimates upcoming items. The **sprint review** shows the increment and adjusts the backlog with what was learned. Neither is a change control board, but both change what will be built. Where a contract or baseline sits above the backlog, the team needs to know the line: within it the product owner decides, beyond it governance does.
+
+---
+
+### Judgement drills: scope
+
+Cover the answer, decide what you would do, then compare.
+
+**The helpful engineer.** A developer finds that adding a search filter takes only an hour and does it without telling anyone. The filter works well. Is there a problem? Yes. It now needs testing, documentation and support, and nobody decided it was worth that. Thank them for the idea, put it in front of the product owner and agree how ideas are raised in future.
+
+**The silent stakeholder.** A department head skipped every requirements session and, at the first demonstration, says the product misses their main need. Do not argue about attendance. Capture the need, assess its effect and take it to whoever decides. Then fix the cause: find out why they were absent and how they want to take part.
+
+**The regulation.** A new legal requirement appears after the baseline. It is not optional, but it is still a change. Assess the impact, raise the change request, and present options for meeting the date, including what else could be deferred. Mandatory does not mean undocumented.
+
+**The two versions.** Two teams work from different copies of the requirements. Stop the divergence first: agree which version is authoritative, compare the differences, resolve them with the decision maker and put the document under configuration control.
+
+**The vanishing exclusion.** A customer says an excluded item was "obviously included". Show the recorded exclusion and its approval, then listen. If the need is real, handle it as a change. The document settles what was agreed; it does not settle what would now be valuable.
+
+**The endless refinement.** A team spends weeks detailing items planned for next year. Redirect effort to items that will be worked soon. Distant detail is likely to be thrown away.
+
+**The unclear owner.** Nobody can say who approves changes to a report's content. Raise it with the sponsor and record the answer. A requirement without a decision maker will be decided by whoever asks last.
+
+---
+
+### Extended example: scoping a volunteer platform
+
+A food charity asks for "an app for volunteers". Follow the reasoning from that sentence to an agreed scope.
+
+**Start with the problem.** Coordinators spend two evenings a week telephoning to fill shifts, and about one shift in eight still runs short. The aim is fewer unfilled shifts and less coordinator time. An app is one possible answer.
+
+**Find who is affected.** Volunteers, coordinators, warehouse leads, the safeguarding officer and the families who receive parcels. The safeguarding officer was not on the first list, and turns out to hold a firm requirement: some shifts may be booked only by vetted people.
+
+**Elicit.** Interviews with coordinators, a short survey of volunteers and two evenings watching the telephoning. Observation shows that many volunteers do not install apps but do read text messages.
+
+**State requirements.** Volunteers can see and claim open shifts from a phone without installing anything. Restricted shifts are visible only to vetted volunteers. Coordinators see unfilled shifts seven days ahead. Personal data is held only as long as the charity's policy allows.
+
+**Draw the boundary.** In: web sign-up, text reminders, coordinator view, vetting flag. Out: donations, payroll, route planning for deliveries. The exclusions are read aloud at the approval meeting, and a trustee asks for donations. It is recorded as a separate idea with its own case.
+
+**Break it down.** Deliverables: sign-up service, reminder service, coordinator view, data migration, training, privacy documentation. The 100% rule prompts the question nobody had asked: who moves the existing list of 600 volunteers, and with what consent?
+
+**Plan the change route.** The product owner, a senior coordinator, orders the backlog. Anything that affects cost, the privacy position or the launch date goes to the trustees.
+
+The result differs from the request. It is smaller in one way, with no installed app, and larger in others, with vetting, migration and privacy work. That is what defining scope is for.
+
+---
+
 ### Case walkthrough: the clinic waiting room
 
 *A clinic wants a "modern check-in". Reception wants a kiosk. Clinicians want arrival alerts. Patients want shorter queues. The budget covers one release this year.*

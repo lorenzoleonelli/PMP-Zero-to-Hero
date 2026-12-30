@@ -220,6 +220,98 @@ A **post-implementation review**, some months later, asks whether benefits are a
 
 ---
 
+### Closure in depth: why it is skipped
+
+At the end, energy is low, the next project is calling and the remaining tasks look like paperwork. The costs of skipping them arrive later and land on other people: an operations team with no manual, a licence still billing, a supplier claim with no records, a repeat of the same mistake next year. Plan closure effort and keep named people on it.
+
+### Acceptance, examined
+
+| Situation | Sound action |
+|---|---|
+| Acceptor changed during the project | Brief the new one on the agreed criteria early |
+| Acceptor wants new features before signing | Separate new requests from criteria; use change control |
+| Several acceptors disagree | Return to who holds authority; escalate |
+| Product meets criteria but not expectations | Discuss openly; record lessons; consider a follow-on |
+
+### Handing over knowledge
+
+Documents are necessary and not sufficient. Add shadowing, rehearsals, a period where the receiver does the work while the team watches, and a named contact for a limited time. Ask the receivers to write or correct the procedures themselves: they will find the gaps.
+
+### Financial closure checklist
+
+| Item | Done when |
+|---|---|
+| Open purchase orders | Received, or formally cancelled |
+| Outstanding invoices | Paid or disputed with an owner |
+| Retentions | Release date recorded |
+| Charge codes | Closed to further booking |
+| Assets | Recorded with an owner |
+| Remaining funds | Returned or reallocated by authority |
+| Grant claims | Submitted with evidence |
+
+### Contract closure and termination
+
+Confirm delivery, acceptance, warranties and licences; recover property and access; settle claims; record performance. After termination, also confirm what partial work is delivered, who owns it and what is paid under the clause used.
+
+### The final review meeting
+
+1. Restate objectives and what was delivered.
+2. Walk through the timeline with facts.
+3. Collect what helped and hindered, silently first.
+4. Discuss causes, not culprits.
+5. Choose a few actions with owners.
+6. Thank people specifically.
+
+### An early ending, handled well
+
+A sponsor cancels a half-built internal tool because a purchased product now does the job. The project manager records the reason, stops commitments, settles the contractor under the notice clause, stores the code and research, lists what the purchased product still lacks, holds a short review and writes to the functional managers about each person's contribution. The organization keeps what it paid to learn.
+
+---
+
+### Judgement drills: closure
+
+**The informal thanks.** The customer says "great job" in a corridor. Kind words are not acceptance. Present the criteria and evidence and ask for the recorded decision.
+
+**The departing team.** Members are reassigned before documentation is written. Negotiate their time now, prioritise the knowledge only they hold and record what will not be covered.
+
+**The endless extra.** After go-live, small requests keep arriving and the project never closes. Agree the closure criteria, pass new requests to the operational backlog and close.
+
+**The open claim.** All work is done but a supplier disputes a payment. Either resolve it or transfer it formally to a named owner with budget, as governance allows, and say so in the final report.
+
+**The disappointing project.** The result delivered less than promised. Write the final report honestly, with causes. A softened account teaches the organization to repeat it.
+
+**The unused data.** The old system holds records with a legal retention period. Migrate or archive them securely before switching it off.
+
+**The forgotten access.** Contractors still have system access weeks after leaving. Removing access belongs on the closure checklist, with an owner and a date.
+
+**The benefit review.** Nobody has set a date to check benefits. Set one with the operational owner before the team disperses, and give them the baseline figures.
+
+---
+
+### Extended example: closing a service move
+
+A company has moved its payroll to a new provider.
+
+**Criteria agreed at the start.** Two consecutive pay runs correct, data reconciled, staff able to view payslips, old provider's data returned, support route working.
+
+**First pay run.** Eleven errors, all traced to one allowance code. Corrected the same day.
+
+**Second pay run.** Clean. The criteria say two consecutive correct runs, so the count starts again. The sponsor asks to close anyway. You show the criterion and propose one more month of supervised running, with its cost. The sponsor agrees.
+
+**Third and fourth runs.** Both correct.
+
+**Readiness.** The payroll team runs month-end without the project team present. They find that nobody has documented how to handle a late starter. It is added.
+
+**Accept.** The finance director signs acceptance, with one open item: a report format, owned and dated.
+
+**Settle.** The old provider returns the data and confirms deletion after the retention copy is verified. Its final invoice is paid. The implementation contract is closed.
+
+**Keep and release.** The reconciliation method goes into the organization's templates. The lesson that allowance codes need parallel testing is added to the checklist for system changes. Team members receive written thanks, copied to their managers.
+
+**Later.** A review date is set in six months to check the benefit, fewer manual corrections, against the baseline of 40 a month.
+
+---
+
 ### Case walkthrough: the intranet
 
 *A new intranet is live. The sponsor considers it done; the help desk receives calls it cannot answer; the old system still runs, costing money.*

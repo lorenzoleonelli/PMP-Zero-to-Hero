@@ -363,6 +363,22 @@ The prototype has the lower expected cost. The sponsor's tolerance for the worst
 
 ---
 
+### When the plan meets the first week
+
+A plan is tested the moment work starts. Expect three things. Someone will not have read it. An assumption will turn out wrong. Two people will interpret one sentence differently. None of this shows that planning was wasted. It shows why the plan needs a kick-off that explains it, an owner for each part and a short, regular occasion to correct it. A good test of an integrated plan is whether a team member can answer, from it, what they must deliver next, to whom and by when.
+
+---
+
+### Judgement drills: integration
+
+**The separate plans.** Each lead offers an excellent plan and none mentions the others. Hold one dependency session before any baseline, with the leads drawing what they need from each other.
+
+**The inherited plan.** You take over mid-project and the plan does not match what people are doing. Learn what is actually happening, compare, and update through the proper route. Neither force the team back blindly nor discard the plan.
+
+**The fashionable method.** A director asks for agile on a regulated installation. Explain which parts could gain from short cycles and which need planned assurance, and propose a hybrid with reasons.
+
+---
+
 ### Case walkthrough: the museum
 
 *A museum will refit two galleries and launch a digital guide before an anniversary. Building work needs heritage permits. Curators have not decided what visitors want from the guide.*

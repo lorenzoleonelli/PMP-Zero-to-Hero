@@ -290,6 +290,104 @@ Review them in the meetings where action is decided, not in a separate ritual.
 
 ---
 
+### Status in depth: a report that drives decisions
+
+A useful status report fits its reader and answers, in this order: what has changed, where we will end up, what is at risk, what decision is needed.
+
+| Section | Content |
+|---|---|
+| Headline | One or two sentences in plain words |
+| Forecast | Finish date and final cost, against baseline |
+| Since last report | Achieved and missed |
+| Top risks and issues | With owner and next step |
+| Decisions needed | What, by whom, by when |
+| Changes | Approved and pending |
+
+If the report needs no decision, say so. Readers learn to open reports that respect their time.
+
+### Gathering data without distorting it
+
+| Practice | Effect |
+|---|---|
+| Take data from the work itself | Less opinion, less effort |
+| Agree definitions once | Comparable over time |
+| Do not punish bad numbers | People report early |
+| Separate progress reporting from performance appraisal | Less inflation |
+| Record the data date | No mixing of old and new |
+
+### A forecast comparison
+
+BAC 300,000, PV 150,000, EV 120,000, AC 140,000.
+
+| Assumption | EAC |
+|---|---|
+| Past variance will not recur | 140,000 + 180,000 = 320,000 |
+| Cost performance continues (CPI 0.857) | about 350,000 |
+| Cost and schedule both affect (SPI 0.80) | 140,000 + 180,000 / (0.857 × 0.80) = about 402,500 |
+
+The spread is 82,500. The choice of formula is a claim about the future, so say which claim you are making and why.
+
+### Value of earned value, and its limits
+
+Earned value combines scope, time and cost in one view, and gives early warning. It depends on a sound baseline and honest progress rules. It says nothing about quality or benefits, and its schedule index weakens near the end. Use it with milestone forecasts, quality measures and benefit measures.
+
+### Flow status in agile teams
+
+| Observation on a cumulative flow diagram | Likely meaning |
+|---|---|
+| "In test" band widening | Testing is the constraint |
+| "Done" line flat | Nothing is finishing |
+| Bands steady and parallel | Stable flow |
+| Scope line stepping up | Items added |
+
+Act on the constraint: help testing rather than starting more work.
+
+### Artifact retention and control
+
+Know which records must be kept and for how long, which are confidential and who may change them. Keep superseded versions where audit requires it, clearly marked. Remove access when people leave the project.
+
+---
+
+### Judgement drills: status
+
+**The reassuring average.** Five workstreams are on plan and one is far behind, so the combined figure looks fine. Report the failing stream. Averages hide what needs a decision.
+
+**The chart with no date.** A dashboard is shown in a meeting and nobody knows when its data was taken. Date every view and name its source.
+
+**The private tracker.** A lead keeps their own spreadsheet because the official tool is awkward. Find out what the tool lacks, fix it if possible and return to one source.
+
+**The report nobody wants.** A monthly forty-page pack takes three days to build. Ask each reader what they decide with it and cut to that, keeping whatever obligation requires.
+
+**The awkward number.** The sponsor will dislike the forecast. Tell them before the meeting, with cause and options. Surprise damages trust more than bad news.
+
+**The metric that is gamed.** Closed tickets rise while customers still wait, because tickets are split. Measure the outcome, such as time to resolve a customer's problem, alongside counts.
+
+**The missing decision.** A meeting reviews status for an hour and ends with nothing agreed. Put the decisions needed first, with the owner of each.
+
+**The stale register.** Risks have not changed in two months. That rarely means the risk picture is stable. Review it with the team and retire or revise entries.
+
+---
+
+### Extended example: one month's status, assembled
+
+A project to open a new service desk is in month six of ten.
+
+**Collect.** Schedule tool: three of four milestones met. Finance: spend 540,000. Earned value from completed work packages: 500,000. Planned value: 560,000. Quality log: 14 open defects, two severe. Risk register: recruitment risk now an issue.
+
+**Reconcile.** Finance shows 540,000 but 30,000 of completed partner work is not yet invoiced. Actual cost is 570,000.
+
+**Calculate.** CV = −70,000. SV = −60,000. CPI = 0.88. SPI = 0.89.
+
+**Interpret.** The cost gap is mostly the partner's extra days on integration. The schedule gap is recruitment: training cannot start without staff.
+
+**Forecast.** BAC 1,000,000. If cost performance continues, about 1,140,000. A bottom-up review of the remaining work suggests 1,080,000. Opening date: two weeks late unless four temporary staff are hired.
+
+**Decide.** The report's first lines: "Forecast opening is two weeks late and cost 8% over. Approving temporary staff by the 10th recovers the date for an added 24,000. Decision needed from the service director."
+
+**Tailor.** The director receives that page. The team sees the defect list and integration tasks. Finance gets the accrual correction. The same facts, three views.
+
+---
+
 ### Case walkthrough: the training rollout
 
 *Forty courses are planned over ten months at 2,000 each. At month five, twenty were planned, sixteen delivered and 36,000 spent.*

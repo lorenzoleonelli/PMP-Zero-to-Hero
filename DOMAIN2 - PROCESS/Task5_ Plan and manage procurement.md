@@ -303,6 +303,96 @@ Emergencies may permit faster procedures, but not unrecorded ones. Use the organ
 
 ---
 
+### Procurement in depth: reading a bid critically
+
+A low price can be excellent value or a warning. Check in this order.
+
+| Check | Question |
+|---|---|
+| Compliance | Did they answer everything asked? |
+| Scope | What do the exclusions and assumptions remove? |
+| Change pricing | What will extras cost? |
+| Capacity | Can they do it when promised? |
+| References | Have they delivered similar work? |
+| Financial health | Will they survive the contract? |
+| Life-cycle cost | What will running and maintaining cost? |
+
+Where bids rest on different assumptions, issue clarification questions to all bidders and allow revised prices under the procurement rules. Never negotiate one bidder's price down using another's confidential offer.
+
+### Weighted evaluation traps
+
+Weights set after reading bids can be bent toward a favourite. Scores given without written reasons cannot be defended. A criterion that everyone passes adds nothing. Separate pass or fail requirements, such as a mandatory certificate, from scored ones, so that a high score elsewhere cannot compensate for a missing essential.
+
+### Agile contracting more closely
+
+| Arrangement | How it works | Watch for |
+|---|---|---|
+| Master agreement plus short orders | General terms once; small statements of work | Admin if orders are very small |
+| Capped time and materials | Rates up to a limit | Buyer must actively steer |
+| Fixed price per increment | Each increment priced | Defining "done" for each |
+| Shared pain and gain | Over and under runs split | Needs trust and open books |
+| Money for nothing, change for free | Buyer may stop early for a fee, or swap items of equal size | Requires clear sizing |
+
+The last two names appear in agile literature, associated with Jeff Sutherland's writing on contracts.
+
+### Managing several suppliers
+
+Where suppliers depend on each other, hold a joint integration meeting, publish a shared schedule and make each contract require cooperation and timely information. Name the integrator. If it is your own team, budget the time for it.
+
+### Warning signs of supplier trouble
+
+| Sign | What to do |
+|---|---|
+| Key staff replaced without notice | Check contract terms; ask for a handover plan |
+| Invoices ahead of progress | Verify against milestones before paying |
+| Vague status reports | Ask for evidence; visit |
+| Requests for early payment | Consider financial risk; involve finance |
+| Rising number of change claims | Review clarity of scope together |
+
+### The project manager's limits
+
+You can steer, record, verify and recommend. You usually cannot amend a contract, waive a right or commit money unless that authority has been delegated to you. When a supplier asks "can you just approve it?", know the answer before you are asked.
+
+---
+
+### Judgement drills: procurement
+
+**The friendly favour.** A supplier offers you event tickets during evaluation. Decline, and report it as your organization requires. Even the appearance of influence can undo the award.
+
+**The extra question.** A bidder asks for clarification by telephone. Answer through the formal channel and share the answer with all bidders, without revealing what is confidential to the one who asked.
+
+**The signature request.** A supplier sends a change order and asks you to sign today so work can continue. If you lack authority, say so and route it to who has it, stating the deadline and consequence.
+
+**The perfect but late.** A supplier's quality is excellent and deliveries are always a week late. Review the pattern with them, look for the cause, including your own approvals, and agree a measurable recovery. Use contract remedies if it persists.
+
+**The sole expert.** Only one firm can maintain an old system. Record the dependency as a risk, negotiate service terms and knowledge access, and plan the path away from it.
+
+**The free start.** A supplier offers to begin before the contract is signed. It creates unclear rights and obligations. Wait, or use an authorized interim agreement with a stated limit.
+
+**The missing documents.** Equipment arrives and works, but certificates and manuals do not. Delivery is not complete. Withhold acceptance or the related payment as the contract permits, and agree a date.
+
+---
+
+### Extended example: from need to closed contract
+
+A school trust wants new heating controls in five buildings.
+
+**Make or buy.** No in-house skill to design or install, so buy. Keep monitoring in-house, which shapes the requirement: the system must give the trust its own access to data.
+
+**Strategy.** One supplier for design and installation, to avoid a gap between them. Fixed price, because the buildings are surveyed and the need is stable. A separate three-year support agreement.
+
+**Documents.** A request for proposal, since suppliers may solve it in different ways. It states the outcomes, the data access requirement, working hours around lessons, safeguarding rules for people on site and the acceptance tests.
+
+**Evaluate.** Criteria and weights are published. A mandatory requirement, pass or fail, is that staff on site hold the required safeguarding checks. The cheapest bid fails it.
+
+**Negotiate.** The preferred bidder wants half on order. The trust offers 15% on order, payments per building on acceptance and 5% retained until the first heating season ends. Both can live with that.
+
+**Manage.** In building three the installer finds asbestos. The contract states that unknown hazards are a change. The supplier gives written notice, the trust's specialist confirms, and a variation is approved by the person with authority.
+
+**Verify and close.** Each building is tested against the acceptance tests in cold weather where possible. Documents, training and data access are checked. The retention is released after the season, the supplier's performance is recorded and the support agreement takes over.
+
+---
+
 ### Case walkthrough: the website and the hosting
 
 *A college buys a website design from one firm and hosting from another. The design is paid fixed price. Pages load slowly at enrolment, and each supplier blames the other.*

@@ -286,6 +286,106 @@ Do not move costs between codes or periods to hide performance, split purchases 
 
 ---
 
+### Finance in depth: following one amount through the project
+
+Take 50,000 for equipment. At planning it is an **estimate**, part of a work package and the cost baseline. When the order is placed it becomes a **commitment**. When the equipment arrives it is **accrued**. When the invoice is paid it is **cash out**. When the asset enters use it may be **capitalised** and depreciated. One amount appears in five forms on five dates, and reports that mix them will disagree.
+
+### Funding arrangements
+
+| Arrangement | Feature | Project effect |
+|---|---|---|
+| Full approval upfront | Stable | Change control guards it |
+| Stage-gate release | Money per phase | Evidence needed at each gate |
+| Annual allocation | May not carry over | Timing risk |
+| Incremental or per increment | Funds follow value | Can stop early |
+| Grant in arrears | Spend first, claim later | Cash bridge needed |
+| Customer milestone payments | Income follows delivery | Delay hits cash |
+
+### Forecasting cash simply
+
+List expected payments by month and expected receipts by month, then carry the balance forward. Update as dates move. A one-month slip in a single milestone can move a large sum across a period end, so the cash forecast must be tied to the schedule.
+
+| Month | Receipts | Payments | Balance |
+|---|---|---|---|
+| Opening | | | 100 |
+| April | 0 | 180 | −80 |
+| May | 150 | 40 | 30 |
+
+April is the problem, although May ends positive.
+
+### Comparing options over a life
+
+| | Machine A | Machine B |
+|---|---|---|
+| Purchase | 40,000 | 60,000 |
+| Running cost a year | 12,000 | 6,000 |
+| Life | 5 years | 5 years |
+| Total, undiscounted | 100,000 | 90,000 |
+
+B costs more today and less in all. Discounting would narrow the gap, because B's savings arrive later; at high interest rates the answer could change.
+
+### When the money is cut
+
+A funder reduces the budget by 15%. Do not spread the cut evenly across every line, which tends to leave everything underpowered. Revisit priorities with the product owner and sponsor, identify what can be removed or deferred with the least loss of value, keep essential quality and compliance, re-estimate and submit the revised baseline through change control.
+
+### Reserve drawdown rules
+
+| Rule | Reason |
+|---|---|
+| Each draw names the risk | Traceability |
+| Balance reported with open exposure | Shows adequacy |
+| Release when the risk window closes | Money returns to the organization |
+| No silent transfers between reserves and lines | Honest performance data |
+
+### Working with finance colleagues
+
+Meet them early. Learn the coding, approval limits, period-end dates and what counts as capital. Share the schedule. They often know about timing and rules that the project plan has never heard of.
+
+---
+
+### Judgement drills: finance
+
+**The year-end spend.** Funds will lapse next week and someone suggests paying for work not yet done. Paying or recording work that has not happened misstates the accounts. Ask finance what is legitimately possible, such as carry-over approval or bringing real deliveries forward.
+
+**The invoice surprise.** A large invoice appears for work nobody forecast. Verify that the work was authorized and done, correct the accrual process and update the forecast. Then find out how it escaped.
+
+**The hidden overrun.** A lead proposes booking hours to another project "for now". Refuse. It distorts two sets of figures and may be misconduct.
+
+**The currency gain.** Exchange movement leaves money unspent. It is not automatically free to use. Report it and follow the organization's rules.
+
+**The optimistic recovery.** The forecast is kept at budget because the team "will catch up", although cost performance has been poor for five months. Base the forecast on evidence. If recovery actions exist, state them and what they are expected to save.
+
+**The missing operating budget.** The product is nearly ready and no one has budgeted its hosting. Raise it now with the operational owner and sponsor. A benefit cannot appear from a system nobody can afford to run.
+
+**The threshold.** A variance is just under the reporting limit and rising. Mention it. A threshold sets when you must escalate, not when you may first be honest.
+
+**The approval split.** Someone divides a purchase into two so that each falls under an approval limit. This circumvents control. Submit it as one.
+
+---
+
+### Extended example: a budget from the bottom up
+
+A small organization plans a nine-month move to a new customer system.
+
+| Item | Amount |
+|---|---|
+| Internal team time | 120,000 |
+| Implementation partner | 90,000 |
+| Licences during the project | 18,000 |
+| Data cleaning | 22,000 |
+| Training | 15,000 |
+| **Estimates** | **265,000** |
+
+Risks with figures: data quality worse than sampled (40% × 30,000 = 12,000), partner consultant replaced (20% × 15,000 = 3,000), parallel running extended (30% × 20,000 = 6,000). Contingency: **21,000**. Cost baseline: **286,000**. Management reserve set by the organization at 5% of the baseline: 14,300. Budget: **300,300**.
+
+**Phase it.** Spending is light in months one to three and heavy in months five to seven, when the partner and data work overlap. The finance year ends after month six, so finance confirms that unspent approval carries forward.
+
+**Track.** At month five, PV is 160,000, EV 145,000 and AC 158,000. CPI is 0.92 and SPI 0.91. The cause is data cleaning.
+
+**Respond.** The data risk has occurred: draw from contingency and record it. Forecast the effect on the total, BAC / CPI = 286,000 / 0.918, about 311,600, if the same performance continued. But the cleaning problem is confined to one data set, so a bottom-up estimate of the remaining work is more honest than the ratio. It gives 298,000: above the baseline, within the budget. Report both figures and why you chose one.
+
+---
+
 ### Case walkthrough: the sports hall
 
 *A school builds a hall funded 60% by a donor in two instalments and 40% from reserves. The roof supplier wants payment in advance.*

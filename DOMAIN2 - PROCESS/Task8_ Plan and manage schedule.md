@@ -307,6 +307,104 @@ A schedule with broken logic cannot tell you what a delay means.
 
 ---
 
+### Schedule in depth: what a date is worth
+
+A date produced by adding durations is not a promise. It carries assumptions: people available, approvals on time, suppliers as quoted. Say which assumptions carry the most weight. "12 June, assuming the permit arrives by 1 April" is far more useful than "12 June", because it tells the listener what to watch.
+
+### Estimation biases
+
+| Bias | Effect | Counter |
+|---|---|---|
+| Optimism | Too short | Reference data |
+| Anchoring | First number sticks | Estimate independently first |
+| Planning fallacy | Ignores past overruns | Compare with finished projects |
+| Padding | Hidden buffers | Visible, shared contingency |
+| Student syndrome | Starting late despite slack | Short checkpoints |
+| Parkinson's law | Work expands to fill time | Timeboxes, clear done |
+
+**Student syndrome** is a term used by Goldratt; **Parkinson's law** comes from C. Northcote Parkinson.
+
+### Buffers in critical chain
+
+Rather than padding each task, critical chain places a **project buffer** at the end and **feeding buffers** where side paths join the chain. Teams watch how fast the buffer is consumed compared with progress on the chain.
+
+### Fast tracking example
+
+Design takes six weeks and build eight, in sequence: 14 weeks. Start building stable parts after week four: the finish can move to week 12. The two weeks saved carry the risk that late design changes force rework. Overlap the parts least likely to change.
+
+### Crashing example
+
+| Option | Days saved | Extra cost | Cost per day |
+|---|---|---|---|
+| Second crew on framing | 3 | 3,000 | 1,000 |
+| Overtime on wiring | 2 | 1,200 | 600 |
+| Weekend delivery | 1 | 900 | 900 |
+
+All three are on the critical path. To save three days, take wiring (2 days, 1,200) and delivery (1 day, 900), total 2,100, which is cheaper than framing at 3,000. Look at combinations as well as unit cost, and check that no other path becomes critical.
+
+### Hybrid schedules
+
+Tie iterations to predictive milestones by dates, not by hope. A simple device is a table of "needed by" points.
+
+| Milestone | Needed from the agile team | Iteration |
+|---|---|---|
+| Installation start | Device configuration | 6 |
+| Acceptance test | Reporting screens | 10 |
+
+### When the date cannot be met
+
+Say so early and bring choices: reduce scope, add resource with its cost, overlap with its risk, move the date, or release in two parts. Each option needs its effect on value. A sponsor can manage bad news received in March. The same news in June leaves them with none of the choices.
+
+---
+
+### Judgement drills: schedule
+
+**The optimistic update.** Every task is "nearly done". Ask for remaining effort and observable completion points, and record actual dates.
+
+**The new fixed date.** A regulator brings a deadline forward by a month. Identify what must be true by then, separate it from what can follow and present options with their risks.
+
+**The float owner.** Two teams each plan to use the same float. Float belongs to the path, not to whoever takes it first. Agree its use openly.
+
+**The missing link.** A task has no successor, so its delay appears harmless. Check the logic: something almost certainly needs its output.
+
+**The holiday.** A forecast ignores a two-week shutdown at a supplier. Add calendars to the model and reforecast, then tell those affected.
+
+**The second critical path.** Recovery of one path leaves another equally long. Watch and manage both; further gains need action on each.
+
+**The unstable velocity.** A team's velocity swings widely. Look for causes such as large items, interruptions or changing membership, and forecast with a wider range until it settles.
+
+**The demand for certainty.** A director says "give me one date". Give the date you would commit to, say its confidence and name the two assumptions that could break it.
+
+---
+
+### Extended example: building and defending a schedule
+
+A community hall refurbishment has these activities, in weeks.
+
+| Activity | Duration | Predecessor |
+|---|---|---|
+| Survey (S) | 2 | none |
+| Design (D) | 4 | S |
+| Permit (P) | 6 | D |
+| Order materials (M) | 5 | D |
+| Build (B) | 8 | P, M |
+| Fit out (F) | 3 | B |
+
+Paths: S-D-P-B-F = 2 + 4 + 6 + 8 + 3 = **23**. S-D-M-B-F = **22**. The permit is critical; materials have one week of float.
+
+The trustees want to open in 20 weeks. Options:
+
+- Crash building by two weeks with a larger crew, at a known price
+- Fast track: order long-lead materials during late design
+- Ask the permit authority about phased approval
+- Open the main room first and the kitchen later
+
+Crashing two weeks of building gives 21. Phased approval, if granted, might also save two weeks on the permit path, which would fall to 19. Materials would then be the longest path, at 20 weeks. Each gain on one path exposes the next.
+
+The honest answer to the trustees is a table of options with cost, risk and the date each supports, and a statement that 20 weeks depends on an approval the project does not control.
+
+---
+
 ### Case walkthrough: the exhibition
 
 *Stands must be built before an immovable opening. The lighting supplier will be five days late. Lighting has two days of float.*

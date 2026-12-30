@@ -240,6 +240,94 @@ Sustainability belongs here too: order what is needed, reuse where standards all
 
 ---
 
+### Resources in depth: the difference a plan makes
+
+Imagine two project managers with the same team. The first lists names against tasks. The second asks of each task what skill it needs, how sure the estimate is, who else wants that person and what happens if they are ill. The first discovers conflicts when they occur. The second discovers them while there are still choices. Planning resources is mostly the act of finding conflicts early.
+
+### Developing capability
+
+Acquiring people is only the start. Where a skill is missing, compare the options.
+
+| Option | Time to effect | Lasting value | Risk |
+|---|---|---|---|
+| Train existing staff | Medium | High | Learning curve on live work |
+| Pair with an expert | Medium | High | Expert's time |
+| Hire | Slow | High | Recruitment fails or is late |
+| Contract | Fast | Low unless knowledge transfers | Cost and dependence |
+| Redesign the work | Varies | Varies | May reduce scope |
+
+### Acquiring late or losing early
+
+If a promised person does not arrive, assess which activities are affected, whether they are critical, and what can proceed meanwhile. Update the risk or issue log, and speak to the person who made the promise before going over their head. If someone leaves mid-project, the urgent task is knowledge: what did only they know, what was in progress and who takes each part.
+
+### Ethical and legal limits
+
+Working-time law, safety rules and qualifications constrain plans. A schedule that requires illegal hours or an unqualified signature is not a schedule. Raise it. Consider also wellbeing: a sustainable pace protects quality and retention, and tired people make expensive mistakes.
+
+### Material and equipment planning
+
+| Question | Why it matters |
+|---|---|
+| Lead time, including approvals | Order dates come before use dates |
+| Storage and protection | Damage and theft cost money |
+| Transport and access | The item may not fit through the route |
+| Commissioning | Delivered is not ready |
+| Return or disposal | Hire charges and environmental duties |
+
+**Buffer or just-in-time?** Hold stock where a shortage would stop critical work and supply is uncertain. Deliver close to use where supply is reliable and storage is costly or harmful to the item.
+
+### Practice with a histogram
+
+| Week | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Engineer days needed | 4 | 9 | 7 | 3 | 2 |
+
+Capacity is five days a week. Total demand is 25 days and total capacity is 25 days, so the work fits in principle. Whether it fits in practice depends on the logic and float of each activity: week 2 and 3 work must be able to move into weeks 4 and 5. If it cannot, a total that balances is no comfort.
+
+### Signals to report
+
+Report resource risks in terms a sponsor can act on: "Without a second certified tester by 1 May, system testing will finish three weeks late. Options are a contractor at a stated cost or moving the release." That is a decision request, not a complaint.
+
+---
+
+### Judgement drills: resources
+
+**The borrowed expert.** A colleague from another team helps informally every Friday, and your schedule now depends on it. Make it explicit: agree the time with that person's manager, or plan without it.
+
+**The new starter on the critical path.** A newly hired specialist is assigned to the most urgent task. Pair them with someone who knows the context, or give them a meaningful task with some float first. Learning time is real effort.
+
+**The idle team.** A contracted crew arrives and the site is not ready. Record the cause, redirect them to any useful ready work within the contract, and fix the readiness check so that the next booking is confirmed against prerequisites.
+
+**The quiet overload.** One person says yes to every request. Make their work visible, agree an order of priority and protect them from direct requests. It is a risk to them and to the project.
+
+**The conflict over a room.** Two teams want the only laboratory. Start with the two leads and the dates. If they cannot agree, take it to whoever allocates the room, with the consequences for each project.
+
+**The departure.** A key member resigns with four weeks' notice. Plan the handover immediately: list what they own, pair a successor, record decisions and access. Update the risk and schedule view, and thank them.
+
+**The tool that is late.** Licences for an essential tool wait on a purchasing approval. Follow up with the approver with the date the work stops, look for a permitted temporary option and do not use unlicensed copies.
+
+**The bargain hire.** A cheaper contractor lacks a required certification. Cost does not outweigh a legal or safety requirement. Choose a qualified resource or make the plan include certification before the work.
+
+---
+
+### Extended example: a resource plan under strain
+
+A museum has twelve weeks to install an exhibition. Needed: a curator, two mount makers, a lighting technician, an electrician and hired display cases.
+
+**Map demand.** Mount makers are needed in weeks three to eight, the technician in weeks seven to eleven, the electrician for six days spread across weeks five to ten. Cases must arrive by week six.
+
+**Check calendars.** One mount maker has booked leave in week five. The electrician is shared with the estates team. The case supplier quotes eight weeks, which means ordering at once.
+
+**Find the pressure.** Week five: one mount maker away, and demand for two. Float analysis shows that mounts for the final gallery can wait until week seven.
+
+**Act.** Move those mounts within float. Agree the electrician's six days in writing with the estates manager, attaching the dates. Order the cases before design detail is complete, having confirmed the sizes that are already fixed, and record the risk that one late change may need an adjustment.
+
+**Cover the single points.** Only the technician knows the lighting control system. A second person shadows the programming, and the settings are documented.
+
+**When it breaks.** In week six the electrician is pulled to an urgent building fault for three days. The agreement lets you raise it with the estates manager as a known commitment. A contractor covers one critical day; the rest moves within float. Nothing was prevented, but every consequence had already been thought about.
+
+---
+
 ### Case walkthrough: the event venue
 
 *A conference team needs audio engineers, a rented stage and a registration system. The only in-house engineer is shared with the building team.*

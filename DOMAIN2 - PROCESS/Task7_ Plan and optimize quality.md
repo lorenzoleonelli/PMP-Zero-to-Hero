@@ -282,6 +282,106 @@ Deming urged organizations to **stop depending on inspection** to achieve qualit
 
 ---
 
+### Quality in depth: where defects come from
+
+Most defects are designed, not made: an unclear requirement, an interface nobody owned, a process that makes the error easy. That is why effort early in the life cycle pays. A widely used rule of thumb says a defect becomes more expensive to fix the later it is found, because more has been built on it. The exact multiple varies by field, so treat precise figures with caution.
+
+### Root cause analysis
+
+**Five Whys**, associated with Toyota, asks why repeatedly until reaching a cause the team can act on.
+
+| Why? | Answer |
+|---|---|
+| Parcels arrived damaged | Boxes crushed |
+| Why crushed? | Heavy items stacked on top |
+| Why stacked so? | Loading order follows the route only |
+| Why? | The system has no weight field |
+| Why? | Weight was never a requirement |
+
+The fix is in the requirement, not in asking loaders to be careful. Stop when the answer is actionable; five is not a law.
+
+A **fishbone diagram** helps when there may be several causes. Common headings are people, method, machine, material, measurement and environment.
+
+### Inspection plans
+
+| Question | Choice |
+|---|---|
+| What is inspected? | Critical characteristics first |
+| How many? | All, or a sample sized to risk |
+| Who selects the sample? | Not the person whose work is judged |
+| When? | Before further work hides it |
+| What happens on failure? | Widen sampling, isolate, investigate |
+
+The last row is often missing. A sample that finds defects should trigger more inspection, not just repair of the sampled items.
+
+### Quality in services and knowledge work
+
+Quality applies where nothing is welded. For a training course: clear outcomes, accurate content, accessible materials and evidence that learners can do the task afterwards. For a policy document: correct, reviewed by those affected and understandable. Define the measure before writing.
+
+### Balancing speed and quality
+
+A team under pressure can gain apparent speed by skipping tests and reviews. The cost returns as rework, support calls and fear of change. Present it that way: "We can ship two weeks earlier without the load test. If it fails in the busy period, the likely cost is this. Which risk do you choose?" Some requirements, such as safety and law, are not offered for choice at all.
+
+### Customer satisfaction models
+
+| Model | Idea |
+|---|---|
+| Kano | Basic needs cause anger if missing; delighters surprise |
+| Fitness for use (Juran) | Quality is judged by the user's purpose |
+| Conformance to requirements (Crosby) | Quality is meeting what was agreed |
+
+The last two differ: something can meet the specification and still not serve. That gap is a requirements problem, to be fixed through change, not by arguing.
+
+### Handover of quality evidence
+
+Keep test results, certificates, concessions and known defects as deliverables. The people who operate the product need to know what was accepted with reservations.
+
+---
+
+### Judgement drills: quality
+
+**The deadline pass.** A manager asks you to mark tests as passed to meet a gate. Decline and report the true state with options. A false record is worse than a late one.
+
+**The gold standard.** An engineer wants tolerances far tighter than required. Extra precision costs money and time. Meet the requirement, and take any case for a higher standard to those who own scope.
+
+**The rework habit.** A team quietly fixes the same error every week. Make it visible, count its cost and analyze the cause. Quiet heroics hide a broken process.
+
+**The supplier's certificate.** A supplier holds a quality certification, so someone proposes skipping incoming checks. Certification shows a system exists, not that this batch is good. Set checks by risk.
+
+**The customer's complaint.** A product meets every specification and the customer is unhappy. Investigate the use they intended. If the requirement was wrong, agree a change and learn for the next elicitation.
+
+**The test environment.** Tests pass in a setup unlike live use. Treat the results as limited evidence, state the gap and close it or plan a controlled trial.
+
+**The review nobody reads.** Code reviews are approved in seconds. Smaller changes, shared expectations and time set aside make reviews real. A ritual is not a control.
+
+**The concession.** An item is slightly out of tolerance and replacement would delay a month. Only the authority for that requirement can accept it, in writing, with the implications recorded.
+
+---
+
+### Extended example: quality in a training programme
+
+A company must train 400 staff in handling personal data before an audit.
+
+**Requirements.** Legal content confirmed by the privacy specialist. Accessible to staff with visual or hearing impairments. Completion recorded per person. Understanding demonstrated, not merely attendance.
+
+**Metrics.** Pass rate on a scenario test of at least 85% at first attempt; completion of 98% of staff by the date.
+
+**Prevent.** Pilot with fifteen people from different roles before building the rest. Peer review each module.
+
+**Appraise.** The pilot pass rate is 62%. Analysis by question shows that two questions cause most failures.
+
+**Analyze.** Interviews show that the wording is clear but the examples are all from head office, and warehouse staff cannot map them to their work.
+
+**Act.** Rewrite examples by role and retest with a new small group. Pass rate 88%.
+
+**Control.** During rollout, plot pass rate weekly. A sudden drop in one site leads to the discovery that sessions there run during the busiest shift.
+
+**Evidence.** Records of content approval, test results and completion are kept for the auditor.
+
+The product here is learning, and it is treated like any other deliverable: defined, measured, tested and improved.
+
+---
+
 ### Case walkthrough: the call centre script
 
 *Customers are being given wrong delivery dates by a new system.*
