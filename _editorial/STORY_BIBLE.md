@@ -60,3 +60,14 @@ Business chapters: governance thresholds, battery safety rules, change control, 
 - Status colours follow a written rule; hull two tracked as 12 blocks.
 - First vessel: Estuary One. Old vessel Northern Star is spare until vessel two has run 30 days, then sold. Retention held for 30 punch-list items.
 - Still open for Domain III: Sam's card, crew futures, tariff on imported cells, governance thresholds, battery safety rules.
+
+## Established in Domain III (story complete)
+- Thresholds: Nadia up to EUR 100k and 2 weeks within baseline; Priya owns backlog; board (now with a Northbank seat) above, public service promise and grant conditions.
+- Night battery drill passed before vessel two entered service; watchkeeper on charging vessels.
+- Emergency fender replacement; Marek's cable move regularized; yard change form one page.
+- Substation delay for second Northbank connector; shore battery at Northbank instead.
+- Ferries slow over the outer mussel beds at low spring tides; Aled keeps readings.
+- Lessons turned into 16 embedded changes; board by the engine room door.
+- Crew: a role for everyone employed for at least 3 years, paid retraining, no pay cut for 2. Sam's card paid off.
+- Tariff: cells shipped early in March. Barrier rule: pipe run moved. Bridge: watched.
+- Vessel three in service month 31, one month late.

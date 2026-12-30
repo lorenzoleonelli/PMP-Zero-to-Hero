@@ -4,7 +4,7 @@
 
 A study book for the PMP certification exam, built on the Examination Content Outline that applies from July 2026. Each chapter has a lesson, original exam-style questions with explanations and a one-page recap, framed by a running story that is kept separate from the theory.
 
-**Status: work in progress.** Domains I and II are written. Domain III, the foundations, the toolkit and the mock exam are still to come.
+**Status: work in progress.** All three domains are written. The foundations, the toolkit and the mock exam are still to come.
 
 ## Contents
 
@@ -38,7 +38,16 @@ A study book for the PMP certification exam, built on the Examination Content Ou
 
 ### Domain III: Business Environment (26% of the exam)
 
-Coming next.
+| # | Chapter |
+|---|---|
+| 1 | [Define and establish project governance](DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task1_%20Define%20and%20establish%20project%20governance.md) |
+| 2 | [Plan and manage project compliance](DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task2_%20Plan%20and%20manage%20project%20compliance.md) |
+| 3 | [Manage and control changes](DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task3_%20Manage%20and%20control%20changes.md) |
+| 4 | [Remove impediments and manage issues](DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task4_%20Remove%20impediments%20and%20manage%20issues.md) |
+| 5 | [Plan and manage risk](DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task5_%20Plan%20and%20manage%20risk.md) |
+| 6 | [Continuous improvement](DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task6_%20Continuous%20improvement.md) |
+| 7 | [Support organizational change](DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task7_%20Support%20organizational%20change.md) |
+| 8 | [Evaluate external environment changes](DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task8_%20Evaluate%20external%20environment%20changes.md) |
 
 ---
 

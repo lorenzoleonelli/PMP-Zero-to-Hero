@@ -583,5 +583,5 @@ Can the project be fully closed?
 **You have finished Domain II.** One vessel is in service, two are building, and the project is still running. Domain III looks at the environment around it: governance, compliance, change, risk and the world outside.
 
 <!-- nav -->
-Previous: [Task 9: Evaluate project status](Task9_%20Evaluate%20project%20status.md) | [Contents](../README.md)
+Previous: [Task 9: Evaluate project status](Task9_%20Evaluate%20project%20status.md) | [Contents](../README.md) | Next: [Task 1: Define and establish project governance](../DOMAIN3%20-%20BUSINESS%20ENVIRONMENT/Task1_%20Define%20and%20establish%20project%20governance.md)
 <!-- /nav -->

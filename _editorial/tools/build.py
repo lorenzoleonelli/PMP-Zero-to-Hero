@@ -13,8 +13,8 @@ ASSETS = ROOT / "assets"
 TEAL, INK, DARK, MID, LIGHT, PALE = "#009688", "#212121", "#616161", "#BDBDBD", "#EEEEEE", "#FAFAFA"
 FONT = "Segoe UI, Helvetica Neue, Arial, sans-serif"
 
-FOLDERS = {1: "DOMAIN1 - PEOPLE", 2: "DOMAIN2 - PROCESS"}
-DOMAINS = {1: ("I", "PEOPLE", "33%"), 2: ("II", "PROCESS", "41%")}
+FOLDERS = {1: "DOMAIN1 - PEOPLE", 2: "DOMAIN2 - PROCESS", 3: "DOMAIN3 - BUSINESS ENVIRONMENT"}
+DOMAINS = {1: ("I", "PEOPLE", "33%"), 2: ("II", "PROCESS", "41%"), 3: ("III", "BUSINESS ENVIRONMENT", "26%")}
 CHAPTERS = [
     (1, 1, "Develop a common vision", "Develop a common vision"),
     (1, 2, "Manage conflicts", "Manage conflicts"),
@@ -34,6 +34,14 @@ CHAPTERS = [
     (2, 8, "Plan and manage schedule", "Plan and manage schedule"),
     (2, 9, "Evaluate project status", "Evaluate project status"),
     (2, 10, "Manage project closure", "Manage project closure"),
+    (3, 1, "Define and establish project governance", "Define and establish project governance"),
+    (3, 2, "Plan and manage project compliance", "Plan and manage project compliance"),
+    (3, 3, "Manage and control changes", "Manage and control changes"),
+    (3, 4, "Remove impediments and manage issues", "Remove impediments and manage issues"),
+    (3, 5, "Plan and manage risk", "Plan and manage risk"),
+    (3, 6, "Continuous improvement", "Continuous improvement"),
+    (3, 7, "Support organizational change", "Support organizational change"),
+    (3, 8, "Evaluate external environment changes", "Evaluate external environment changes"),
 ]
 
 SECTIONS = {  # marker: (label, fill, text colour, border)

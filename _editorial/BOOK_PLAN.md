@@ -44,7 +44,7 @@ The part budgets add up to 185,000 words at most; trim toward 170,000 as chapter
 9. Evaluate project status
 10. Manage project closure
 
-### Domain III — Business Environment
+### Domain III — Business Environment (all eight written)
 
 1. Define and establish project governance
 2. Plan and manage project compliance
