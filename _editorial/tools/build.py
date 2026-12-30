@@ -1,0 +1,135 @@
+"""Applies the book's visual design. Safe to run again at any time.
+
+Chapters use plain markers ({{banner}}, {{story}}, ...) that this script turns
+into SVG images, and Mermaid diagrams get the teal and grey theme.
+Run from anywhere:  python _editorial/tools/build.py
+"""
+import re
+from pathlib import Path
+from urllib.parse import quote
+
+ROOT = Path(__file__).resolve().parents[2]
+ASSETS = ROOT / "assets"
+TEAL, INK, DARK, MID, LIGHT, PALE = "#009688", "#212121", "#616161", "#BDBDBD", "#EEEEEE", "#FAFAFA"
+FONT = "Segoe UI, Helvetica Neue, Arial, sans-serif"
+
+FOLDERS = {1: "DOMAIN1 - PEOPLE"}
+DOMAINS = {1: ("I", "PEOPLE", "33%")}
+CHAPTERS = [
+    (1, 1, "Develop a common vision", "Develop a common vision"),
+    (1, 2, "Manage conflicts", "Manage conflicts"),
+    (1, 3, "Lead the project team", "Lead the project team"),
+    (1, 4, "Engage stakeholders", "Engage stakeholders"),
+    (1, 5, "Align stakeholder expectations", "Align stakeholder expectations"),
+    (1, 6, "Manage stakeholder expectations", "Manage stakeholder expectations"),
+    (1, 7, "Help ensure knowledge transfer", "Help ensure knowledge transfer"),
+    (1, 8, "Plan and manage communication", "Plan and manage communication"),
+]
+
+SECTIONS = {  # marker: (label, fill, text colour, border)
+    "story": ("STORY  |  FICTION", DARK, "#FFFFFF", DARK),
+    "lesson": ("LESSON  |  EXAM CONTENT", TEAL, "#FFFFFF", TEAL),
+    "after": ("STORY CONTINUED  |  FICTION", DARK, "#FFFFFF", DARK),
+    "practice": ("PRACTICE QUESTIONS", "#FFFFFF", INK, TEAL),
+    "answers": ("ANSWERS AND EXPLANATIONS", LIGHT, INK, MID),
+    "recap": ("ONE-PAGE RECAP", INK, "#FFFFFF", INK),
+}
+
+THEME = (
+    "%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial',"
+    "'primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121',"
+    "'secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA',"
+    "'tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121',"
+    "'edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD'}}}%%\n"
+)
+CLASSDEF = "    classDef key fill:#009688,stroke:#009688,color:#FFFFFF\n"
+
+
+def svg(width, height, body, title):
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+            f'viewBox="0 0 {width} {height}" role="img" aria-label="{title}">'
+            f'<title>{title}</title>{body}</svg>\n')
+
+
+def text(x, y, content, size, colour, weight=400, spacing=0):
+    return (f'<text x="{x}" y="{y}" font-family="{FONT}" font-size="{size}" fill="{colour}" '
+            f'font-weight="{weight}" letter-spacing="{spacing}">{content}</text>')
+
+
+def slug(domain, task):
+    return f"d{domain}t{task:02d}"
+
+
+def filename(domain, task, name):
+    return f"Task{task}_ {name}.md"
+
+
+def build_assets():
+    ASSETS.mkdir(exist_ok=True)
+    for key, (label, fill, colour, border) in SECTIONS.items():
+        pill = len(label) * 9 + 40
+        body = (f'<rect x="0" y="17" width="900" height="2" fill="{MID}"/>'
+                f'<rect x="1" y="4" width="{pill}" height="28" rx="4" fill="{fill}" stroke="{border}" stroke-width="2"/>'
+                + text(16, 23, label.replace("|", "&#183;"), 13, colour, 600, 1.2))
+        (ASSETS / f"{key}.svg").write_text(svg(900, 36, body, label), encoding="utf-8")
+    cover = (f'<rect width="900" height="240" rx="8" fill="{INK}"/><rect width="10" height="240" fill="{TEAL}"/>'
+             + text(44, 62, "CERTIFICATION STUDY BOOK", 13, MID, 600, 3)
+             + text(44, 134, "PMP Zero to Hero", 54, "#FFFFFF", 600)
+             + f'<rect x="44" y="158" width="64" height="4" fill="{TEAL}"/>'
+             + text(44, 198, "Exam Content Outline, July 2026", 18, MID))
+    (ASSETS / "cover.svg").write_text(svg(900, 240, cover, "PMP Zero to Hero"), encoding="utf-8")
+    for domain, task, title, _ in CHAPTERS:
+        numeral, name, weight = DOMAINS[domain]
+        body = (f'<rect width="900" height="176" rx="8" fill="{INK}"/>'
+                f'<rect x="0" y="0" width="10" height="176" fill="{TEAL}"/>'
+                + text(44, 46, f"DOMAIN {numeral}  &#183;  {name}  &#183;  {weight} OF THE EXAM", 13, MID, 600, 2)
+                + text(44, 108, title, 38, "#FFFFFF", 600)
+                + f'<rect x="44" y="130" width="64" height="4" fill="{TEAL}"/>'
+                + text(44, 158, "PMP ZERO TO HERO", 12, MID, 400, 3)
+                + text(740, 122, f"{task:02d}", 92, TEAL, 700))
+        (ASSETS / f"{slug(domain, task)}.svg").write_text(
+            svg(900, 176, body, f"Task {task}: {title}"), encoding="utf-8")
+
+
+def link(entry):
+    domain, task, title, name = entry
+    return f"[Task {task}: {title}]({quote(filename(domain, task, name))})"
+
+
+def apply(path, index):
+    domain, task, title, _ = CHAPTERS[index]
+    page = path.read_text(encoding="utf-8")
+    page = page.replace("{{banner}}", f"![Task {task}: {title}](../assets/{slug(domain, task)}.svg)")
+    for key, (label, *_rest) in SECTIONS.items():
+        page = page.replace("{{%s}}" % key, f"![{label.replace('  |  ', ' - ')}](../assets/{key}.svg)")
+    nav = []
+    if index > 0:
+        nav.append("Previous: " + link(CHAPTERS[index - 1]))
+    nav.append("[Contents](../README.md)")
+    if index + 1 < len(CHAPTERS) and (ROOT / FOLDERS[domain] / filename(*CHAPTERS[index + 1][:2], CHAPTERS[index + 1][3])).exists():
+        nav.append("Next: " + link(CHAPTERS[index + 1]))
+    block = "<!-- nav -->\n" + " | ".join(nav) + "\n<!-- /nav -->"
+    if "<!-- nav -->" in page:
+        page = re.sub(r"<!-- nav -->.*?<!-- /nav -->", lambda m: block, page, flags=re.S)
+    else:
+        page = page.replace("{{nav}}", block)
+
+    def theme(match):
+        code = match.group(1)
+        if not code.startswith("%%{init"):
+            code = THEME + code
+        if ":::key" in code and "classDef key" not in code:
+            code += CLASSDEF
+        return "```mermaid\n" + code + "```"
+
+    page = re.sub(r"```mermaid\n(.*?)```", theme, page, flags=re.S)
+    path.write_text(page, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    build_assets()
+    for i, (domain, task, _, name) in enumerate(CHAPTERS):
+        chapter = ROOT / FOLDERS[domain] / filename(domain, task, name)
+        if chapter.exists():
+            apply(chapter, i)
+    print("design applied")

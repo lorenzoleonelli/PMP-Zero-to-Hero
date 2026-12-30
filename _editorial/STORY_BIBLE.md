@@ -23,6 +23,10 @@ Port Selby and Northbank face each other across a wide estuary. Three old diesel
 | Sam Reyes | Deck crew representative (they) | Safe, secure jobs | Crew cuts |
 | Colin Pryce | Mayor of Northbank (he) | A real link for his town | Being the junior partner |
 | Inga Solheim | Maritime safety inspector (she) | Compliance | Untested battery fire procedures |
+| Leo Brandt | Project coordinator, first project job (he) | To run a workshop | Asking a stupid question |
+| Bert Hollis | Chief engineer of the old fleet, retires in Domain I (he) | The boats looked after | His knowledge being ignored |
+| Aled Price | Mussel farmer, Northbank (he) | His beds left alone in May and June | Finding out last |
+| Ffion | Marine electrician, owns the vessel-to-app data interface (she) | Clear specifications | — |
 | Yusuf Demir | Retired project manager, Nadia's mentor (he) | Her to think for herself | — |
 
 ## Story arc by chapter
@@ -33,3 +37,14 @@ Port Selby and Northbank face each other across a wide estuary. Three old diesel
 7–8. Knowledge and communication: a retiring chief engineer; a leaked report.
 Process chapters: plan, scope (the café-deck request), value (early release of live departures), resources, shipyard procurement, grant finance, weld quality, berth schedule, status reporting, handover to operations.
 Business chapters: governance thresholds, battery safety rules, change control, a grid-connection blocker, risk (cell supply), lessons learned, crew retraining, a new tariff on imported cells.
+
+## Established in Domain I (keep consistent)
+- Vision: "Every crossing, dependable".
+- Hulls: aluminium with composite superstructure.
+- Occupancy figure updates every 20 seconds.
+- Northbank dredging starts in April at the far end, near section done before May, silt curtain.
+- No cafe: heated enclosed cabin; vending machine is optional.
+- Winter peak frequency is 22 minutes (promised 20), using a second Northbank charging connector. The 05:40 departure is unchanged.
+- Berth ramp hinge moved on paper after Bert's easterly-wind knowledge; Bert has a retainer of six call-outs a year.
+- Monthly report opens with plain-language half page; crews briefed fortnightly; public web page (six-month trial).
+- Sam's card ("And the people who make it dependable?") now hangs in the crew room: pay it off in Domain III.

@@ -1,21 +1,21 @@
-# Domain I, Task 1: Develop a Common Vision
+![Task 1: Develop a common vision](../assets/d1t01.svg)
 
-**Domain:** People (33% of the exam)  
-**Reading time:** about 30 minutes, plus 20 minutes of practice
+# Develop a Common Vision
 
-How this chapter works:
+**Domain I: People, Task 1** | Reading time: about 30 minutes, plus 20 minutes of practice
 
-| Section | What it is | Do you need it for the exam? |
+| Section | What it is | Needed for the exam? |
 |---|---|---|
-| 📖 Story: the situation | Fiction | It makes the lesson stick |
-| 📘 Lesson | Theory | **Yes** |
-| 📖 Story: what happened next | Fiction | It shows the lesson in action |
-| 📝 Practice and answers | Exam-style questions | **Yes** |
-| 🧾 Recap | One-page summary | **Yes** |
+| Story | Fiction | No, but it makes the lesson stick |
+| Lesson | Theory | **Yes** |
+| Practice and answers | Exam-style questions | **Yes** |
+| Recap | One-page summary | **Yes** |
 
 ---
 
-## 📖 Story: the situation
+![STORY - FICTION](../assets/story.svg)
+
+## The situation
 
 > *The Crossing, episode 1: Three words*
 >
@@ -49,7 +49,9 @@ How this chapter works:
 
 ---
 
-## 📘 Lesson
+![LESSON - EXAM CONTENT](../assets/lesson.svg)
+
+## Lesson
 
 ### What the exam tests
 
@@ -65,13 +67,15 @@ The outline lists four examples of work (called *enablers*) under this task:
 Think of them as a loop, not four steps done once.
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD'}}}%%
 flowchart LR
-    A["1.1 Create it together"] --> B["1.2 Promote it"]
+    A["1.1 Create it together"]:::key --> B["1.2 Promote it"]
     B --> C["1.3 Keep it current"]
     C --> D{"Are people<br/>interpreting it<br/>the same way?"}
     D -- Yes --> B
-    D -- No --> E["1.4 Find the root cause"]
+    D -- No --> E["1.4 Find the root cause"]:::key
     E --> A
+    classDef key fill:#009688,stroke:#009688,color:#FFFFFF
 ```
 
 ### What a vision is, and what it is not
@@ -168,6 +172,7 @@ The vision says where. The **team charter** (also called a social contract or wo
 Edgar Schein described culture in three layers:
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD'}}}%%
 flowchart TB
     A["<b>Artifacts</b><br/>what you can see: dress, layout, rituals, tools"]
     B["<b>Espoused values</b><br/>what people say matters"]
@@ -254,6 +259,7 @@ A quick lens with three questions:
 #### The vertical check
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD'}}}%%
 flowchart TB
     S["<b>Strategy</b><br/>why the organization invests"] --> V["<b>Vision</b><br/>what success looks like here"]
     V --> E["<b>Execution</b><br/>what teams deliver this month"]
@@ -297,6 +303,7 @@ Notice these before the damage shows:
 Chris Argyris described how people climb from facts to action, usually in seconds and without noticing:
 
 ```mermaid
+%%{init: {'theme':'base','themeVariables':{'fontFamily':'Segoe UI, Arial','primaryColor':'#FFFFFF','primaryBorderColor':'#009688','primaryTextColor':'#212121','secondaryColor':'#EEEEEE','secondaryBorderColor':'#9E9E9E','tertiaryColor':'#FAFAFA','tertiaryBorderColor':'#BDBDBD','lineColor':'#757575','textColor':'#212121','edgeLabelBackground':'#FFFFFF','clusterBkg':'#FAFAFA','clusterBorder':'#BDBDBD'}}}%%
 flowchart BT
     A["1. Observable data"] --> B["2. Data I select"]
     B --> C["3. Meaning I add"]
@@ -371,7 +378,9 @@ These are study heuristics, not official scoring rules. Read the scenario first.
 
 ---
 
-## 📖 Story: what happened next
+![STORY CONTINUED - FICTION](../assets/after.svg)
+
+## What happened next
 
 > *The Crossing, episode 1: The thing we would say no to*
 >
@@ -407,7 +416,9 @@ These are study heuristics, not official scoring rules. Read the scenario first.
 
 ---
 
-## 📝 Practice
+![PRACTICE QUESTIONS](../assets/practice.svg)
+
+## Practice
 
 Choose one answer unless the question says otherwise. Allow about 80 seconds per question.
 
@@ -499,7 +510,9 @@ What does the table indicate, and what should the project manager do?
 
 ---
 
-## ✅ Answers
+![ANSWERS AND EXPLANATIONS](../assets/answers.svg)
+
+## Answers
 
 **1: B.** The divergence is about purpose, so build understanding among the people who disagree. A repeats a message that already failed to create alignment. C escalates before you have tried to resolve it. D turns a vision problem into a scope problem.
 
@@ -525,7 +538,9 @@ What does the table indicate, and what should the project manager do?
 
 ---
 
-## 🧾 Recap
+![ONE-PAGE RECAP](../assets/recap.svg)
+
+## Recap
 
 **In one line:** build the vision with people, use it in decisions, check that it is still true, and when people diverge, find out why.
 
@@ -555,5 +570,9 @@ What does the table indicate, and what should the project manager do?
 - PMP Examination Content Outline, July 2026: available from PMI at <https://www.pmi.org>
 
 ---
+
+<!-- nav -->
+[Contents](../README.md) | Next: [Task 2: Manage conflicts](Task2_%20Manage%20conflicts.md)
+<!-- /nav -->
 
 *PMP and PMBOK are registered marks of the Project Management Institute, Inc. This book is independent and is not endorsed by PMI. The story, its characters and all practice questions are fictional and original.*
